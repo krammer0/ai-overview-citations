@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://krammer0.github.io/ai-overview-citations/sitemap.xml
