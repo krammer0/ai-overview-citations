@@ -1,8 +1,9 @@
 #!/usr/bin/env python3
 """Build the static AI Overview citation leaderboard into docs/.
 
-Reads every week in data/raw/*.json plus data/queries.txt (the total number
-of tracked questions). Rebuilds docs/ from scratch. Standard library only.
+Reads data/verticals.json plus data/<slug>/raw/*.json and
+data/<slug>/queries.txt for every vertical. Rebuilds docs/ from scratch.
+Standard library only.
 
 Outputs are deterministic: the week label comes from the raw file name and no
 timestamps are written, so two runs on the same input give byte-equal files.
@@ -16,19 +17,21 @@ from pathlib import Path
 from urllib.parse import urlsplit
 
 ROOT = Path(__file__).resolve().parent.parent
-RAW_DIR = ROOT / "data" / "raw"
-QUERIES_FILE = ROOT / "data" / "queries.txt"
+DATA_DIR = ROOT / "data"
+VERTICALS_FILE = DATA_DIR / "verticals.json"
 DOCS = ROOT / "docs"
 SITE = "https://krammer0.github.io/ai-overview-citations"
-ACTOR = (
-    "https://apify.com/krammer/google-ai-overview-scraper"
-    "?utm_source=aio-leaderboard&utm_medium=pages"
-)
+ACTOR_BASE = "https://apify.com/krammer/google-ai-overview-scraper"
+ACTOR_PARAMS = "?utm_source=aio-leaderboard&utm_medium=pages&utm_campaign={}"
 MCP_CMD = (
     'claude mcp add --transport http aio '
     '"https://mcp.apify.com/?tools=krammer/google-ai-overview-scraper"'
 )
 TOP_N = 20
+HOME_TITLE = (
+    "Which sites does Google AI Overview cite? Weekly leaderboards by topic"
+)
+REDIRECT_SLUG = "finance"
 
 
 def norm_domain(url):
@@ -138,6 +141,135 @@ def fmt_pos(value):
     return f"{value:.2f}"
 
 
+# ------------------------------------------------------------------ verticals
+
+
+def load_verticals():
+    """Read data/verticals.json. Raise ValueError on a missing or bad file."""
+    if not VERTICALS_FILE.exists():
+        raise ValueError(f"missing {VERTICALS_FILE}")
+    raw = json.loads(VERTICALS_FILE.read_text(encoding="utf-8"))
+    if not isinstance(raw, list):
+        raise ValueError("verticals.json must be a JSON array")
+    if not raw:
+        raise ValueError("no verticals")
+    out = []
+    for item in raw:
+        if not isinstance(item, dict):
+            raise ValueError("each vertical must be an object")
+        for key in ("slug", "label", "env"):
+            value = item.get(key)
+            if not isinstance(value, str) or not value:
+                raise ValueError(f"vertical missing {key}: {item!r}")
+        out.append({"slug": item["slug"], "label": item["label"],
+                    "env": item["env"]})
+    return out
+
+
+def vertical_paths(v):
+    return {
+        "queries": DATA_DIR / v["slug"] / "queries.txt",
+        "raw": DATA_DIR / v["slug"] / "raw",
+        "docs": DOCS / v["slug"],
+    }
+
+
+def count_tracked(path):
+    if not path.exists():
+        return 0
+    return sum(1 for line in path.read_text(encoding="utf-8").splitlines()
+               if line.strip())
+
+
+def actor_url(campaign):
+    return ACTOR_BASE + ACTOR_PARAMS.format(campaign)
+
+
+def vertical_nav():
+    return (
+        '<nav><a href="../index.html">Home</a>'
+        '<a href="index.html">Leaderboard</a>'
+        '<a href="questions.html">Questions</a>'
+        '<a href="domain.html">By domain</a></nav>'
+    )
+
+
+def hub_nav(verticals_data):
+    links = "".join(
+        f'<a href="{html.escape(v["slug"])}/index.html">'
+        f'{html.escape(v["label"])}</a>'
+        for v in verticals_data
+    )
+    return f"<nav>{links}</nav>"
+
+
+def footer_html(campaign):
+    return (
+        "<footer>\n<h2>Run it yourself</h2>\n"
+        "<p>This leaderboard is built from a public Apify actor that scrapes "
+        f'Google AI Overviews. Run it on your own questions: '
+        f'<a href="{html.escape(actor_url(campaign))}" rel="nofollow">'
+        "krammer/google-ai-overview-scraper on Apify</a>.</p>\n"
+        "<p>Or add it as an MCP tool to Claude Code:</p>\n"
+        f"<code>{html.escape(MCP_CMD)}</code>\n"
+        "<p>Code is MIT licensed. Data in <code>data/</code> is CC BY 4.0.</p>\n"
+        "</footer>"
+    )
+
+
+def page(title, description, body, canonical, nav, campaign):
+    return (
+        "<!doctype html>\n"
+        '<html lang="en">\n<head>\n<meta charset="utf-8">\n'
+        '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
+        f"<title>{html.escape(title)}</title>\n"
+        f'<meta name="description" content="{html.escape(description)}">\n'
+        f'<link rel="canonical" href="{html.escape(canonical)}">\n'
+        '<meta property="og:title" content="' + html.escape(title) + '">\n'
+        '<meta property="og:description" content="' + html.escape(description) + '">\n'
+        '<meta property="og:type" content="website">\n'
+        f"<style>\n{STYLE}</style>\n</head>\n<body>\n<main>\n"
+        f"{nav}\n{body}\n{footer_html(campaign)}\n</main>\n</body>\n</html>\n"
+    )
+
+
+def stats_html(stats):
+    return (
+        '<ul class="stats">\n'
+        f'<li><b>{stats["covered"]}</b>questions with an AI Overview</li>\n'
+        f'<li><b>{stats["covered"]}/{stats["tracked"]}</b>of tracked questions</li>\n'
+        f'<li><b>{stats["domains"]}</b>distinct domains cited</li>\n'
+        f'<li><b>{stats["avg_cites"]}</b>citations per question (avg)</li>\n'
+        "</ul>"
+    )
+
+
+def hub_stats_html(stats):
+    return (
+        '<ul class="stats">\n'
+        f'<li><b>{stats["covered"]}</b>questions with an AI Overview</li>\n'
+        f'<li><b>{stats["domains"]}</b>distinct domains cited</li>\n'
+        f'<li><b>{stats["avg_cites"]}</b>citations per question (avg)</li>\n'
+        "</ul>"
+    )
+
+
+def excerpt(text, limit=300):
+    text = " ".join(text.split())
+    return text if len(text) <= limit else text[:limit].rstrip() + "…"
+
+
+def slug(text):
+    """Stable anchor id for a question (ASCII alphanumerics plus dashes)."""
+    out = []
+    for ch in text.lower():
+        if ch.isalnum() and ch.isascii():
+            out.append(ch)
+        elif out and out[-1] != "-":
+            out.append("-")
+    return "".join(out).strip("-") or "question"
+
+
 # ---------------------------------------------------------------- HTML parts
 
 STYLE = """\
@@ -176,77 +308,17 @@ input[type=search]{font:inherit;padding:.55rem .7rem;border:1px solid var(--line
  .hide-sm{display:none}}
 """
 
-NAV = """\
-<nav><a href="index.html">Leaderboard</a><a href="questions.html">Questions</a>\
-<a href="domain.html">By domain</a></nav>"""
 
-
-def page(title, description, body, canonical):
-    return (
-        "<!doctype html>\n"
-        '<html lang="en">\n<head>\n<meta charset="utf-8">\n'
-        '<meta name="viewport" content="width=device-width, initial-scale=1">\n'
-        f"<title>{html.escape(title)}</title>\n"
-        f'<meta name="description" content="{html.escape(description)}">\n'
-        f'<link rel="canonical" href="{html.escape(canonical)}">\n'
-        '<meta property="og:title" content="' + html.escape(title) + '">\n'
-        '<meta property="og:description" content="' + html.escape(description) + '">\n'
-        '<meta property="og:type" content="website">\n'
-        f"<style>\n{STYLE}</style>\n</head>\n<body>\n<main>\n"
-        f"{NAV}\n{body}\n{footer_html()}\n</main>\n</body>\n</html>\n"
-    )
-
-
-def footer_html():
-    return (
-        "<footer>\n<h2>Run it yourself</h2>\n"
-        "<p>This leaderboard is built from a public Apify actor that scrapes "
-        f'Google AI Overviews. Run it on your own questions: '
-        f'<a href="{html.escape(ACTOR)}" rel="nofollow">'
-        "krammer/google-ai-overview-scraper on Apify</a>.</p>\n"
-        "<p>Or add it as an MCP tool to Claude Code:</p>\n"
-        f"<code>{html.escape(MCP_CMD)}</code>\n"
-        "<p>Code is MIT licensed. Data in <code>data/</code> is CC BY 4.0.</p>\n"
-        "</footer>"
-    )
-
-
-def stats_html(stats):
-    return (
-        '<ul class="stats">\n'
-        f'<li><b>{stats["covered"]}</b>questions with an AI Overview</li>\n'
-        f'<li><b>{stats["covered"]}/{stats["tracked"]}</b>of tracked questions</li>\n'
-        f'<li><b>{stats["domains"]}</b>distinct domains cited</li>\n'
-        f'<li><b>{stats["avg_cites"]}</b>citations per question (avg)</li>\n'
-        "</ul>"
-    )
-
-
-def excerpt(text, limit=300):
-    text = " ".join(text.split())
-    return text if len(text) <= limit else text[:limit].rstrip() + "…"
-
-
-def slug(text):
-    """Stable anchor id for a question (ASCII alphanumerics plus dashes)."""
-    out = []
-    for ch in text.lower():
-        if ch.isalnum() and ch.isascii():
-            out.append(ch)
-        elif out and out[-1] != "-":
-            out.append("-")
-    return "".join(out).strip("-") or "question"
-
-
-def build_index(week, weekdata):
+def build_vertical_index(week, weekdata, v):
     stats = weekdata["stats"]
     rows = weekdata["ranking"][:TOP_N]
+    label = html.escape(v["label"])
     out = [
-        f'<h1>Which sites does Google AI Overview cite for personal finance '
+        f'<h1>Which sites does Google AI Overview cite for {label} '
         f"questions?</h1>",
         f'<p class="lede">Weekly leaderboard for the week of '
         f"{html.escape(week)} (UTC). AI Overviews collected from Google "
-        f"search results for a fixed set of {stats['tracked']} personal finance "
+        f"search results for a fixed set of {stats['tracked']} {label} "
         f"questions.</p>",
         stats_html(stats),
         f"<h2>Top {min(TOP_N, len(rows))} cited domains</h2>",
@@ -272,16 +344,18 @@ def build_index(week, weekdata):
         "position per question. Change compares with the previous week.</p>"
     )
     return page(
-        "Which sites does Google AI Overview cite for personal finance "
+        f"Which sites does Google AI Overview cite for {v['label']} "
         "questions? (weekly)",
         "Weekly ranking of the domains Google AI Overview cites for "
-        f"{stats['tracked']} personal finance questions. Updated every Monday.",
+        f"{stats['tracked']} {v['label']} questions. Updated every Monday.",
         "\n".join(out),
-        f"{SITE}/index.html",
+        f"{SITE}/{v['slug']}/index.html",
+        vertical_nav(),
+        v["slug"],
     )
 
 
-def build_questions(week, weekdata):
+def build_vertical_questions(week, weekdata, v):
     stats = weekdata["stats"]
     out = [
         "<h1>Questions and their cited sources</h1>",
@@ -308,11 +382,13 @@ def build_questions(week, weekdata):
             f'<ol class="cites">\n{body}\n</ol></section>'
         )
     return page(
-        "Google AI Overview sources for personal finance questions (weekly)",
-        "Each personal finance question, a short AI Overview summary, and the "
+        f"Google AI Overview sources for {v['label']} questions (weekly)",
+        f"Each {v['label']} question, a short AI Overview summary, and the "
         "cited sources in display order.",
         "\n".join(out),
-        f"{SITE}/questions.html",
+        f"{SITE}/{v['slug']}/questions.html",
+        vertical_nav(),
+        v["slug"],
     )
 
 
@@ -353,7 +429,7 @@ DOMAIN_JS = """\
 """
 
 
-def build_domain(week, weekdata):
+def build_vertical_domain(week, weekdata, v):
     body = (
         "<h1>Which questions cite a domain?</h1>\n"
         f'<p class="lede">Type a domain (for example <code>fidelity.com</code>) '
@@ -367,16 +443,145 @@ def build_domain(week, weekdata):
         f"<script>\n{DOMAIN_JS}</script>"
     )
     return page(
-        "Look up a domain in Google AI Overview citations",
-        "See which personal finance questions cited a given domain in Google "
+        f"Look up a domain in Google AI Overview citations for {v['label']}",
+        f"See which {v['label']} questions cited a given domain in Google "
         "AI Overviews, and at which positions.",
         body,
-        f"{SITE}/domain.html",
+        f"{SITE}/{v['slug']}/domain.html",
+        vertical_nav(),
+        v["slug"],
     )
 
 
-def build_sitemap():
-    urls = ["index.html", "questions.html", "domain.html"]
+def cross_topic_rows(per_vertical_top20):
+    """Domains ranked in the top 20 of every vertical, ordered by rank sum."""
+    slugs = sorted(per_vertical_top20)
+    if len(slugs) < 2:
+        return []
+    first = per_vertical_top20[slugs[0]]
+    rows = []
+    for domain in sorted(first):
+        if not all(domain in per_vertical_top20[s] for s in slugs):
+            continue
+        ranks = {s: per_vertical_top20[s][domain] for s in slugs}
+        rows.append({
+            "domain": domain,
+            "ranks": ranks,
+            "total": sum(ranks.values()),
+        })
+    rows.sort(key=lambda r: (r["total"], r["domain"]))
+    return rows
+
+
+def build_hub(verticals_data):
+    out = [f"<h1>{html.escape(HOME_TITLE)}</h1>"]
+    for entry in verticals_data:
+        v = entry["vertical"]
+        stats = entry["stats"]
+        rows = entry["ranking"][:10]
+        label = html.escape(v["label"])
+        out.append(
+            f'<h2>{label} <span class="muted">week of '
+            f'{html.escape(entry["week"])}</span></h2>'
+        )
+        out.append(hub_stats_html(stats))
+        out.append("<table>")
+        out.append(
+            '<thead><tr><th class="num">Rank</th><th>Domain</th>'
+            '<th class="num">Questions</th></tr></thead>'
+        )
+        out.append("<tbody>")
+        for r in rows:
+            dom = html.escape(r["domain"])
+            out.append(
+                f'<tr><td class="num">{r["rank"]}</td>'
+                f'<td><a href="{html.escape(v["slug"])}/domain.html#{dom}">'
+                f'{dom}</a></td>'
+                f'<td class="num">{r["questions"]}</td></tr>'
+            )
+        out.append("</tbody>\n</table>")
+        out.append(
+            f'<p><a href="{html.escape(v["slug"])}/index.html">'
+            "Full leaderboard</a></p>"
+        )
+
+    per_vertical_top20 = {
+        entry["vertical"]["slug"]: {
+            r["domain"]: r["rank"] for r in entry["ranking"][:TOP_N]
+        }
+        for entry in verticals_data
+    }
+    cross = cross_topic_rows(per_vertical_top20)
+    if cross:
+        link_slug = verticals_data[0]["vertical"]["slug"]
+        out.append("<h2>Cited across topics</h2>")
+        out.append("<table>")
+        heads = "".join(
+            f"<th>{html.escape(entry['vertical']['label'])}</th>"
+            for entry in verticals_data
+        )
+        out.append(f"<thead><tr><th>Domain</th>{heads}</tr></thead>")
+        out.append("<tbody>")
+        for row in cross:
+            dom = html.escape(row["domain"])
+            cells = "".join(
+                f'<td class="num">{row["ranks"][entry["vertical"]["slug"]]}</td>'
+                for entry in verticals_data
+            )
+            out.append(
+                f'<tr><td><a href="{html.escape(link_slug)}/domain.html#{dom}">'
+                f'{dom}</a></td>{cells}</tr>'
+            )
+        out.append("</tbody>\n</table>")
+        out.append(
+            '<p class="muted">Domains ranked in the top 20 of every topic, '
+            "ordered by the sum of their ranks.</p>"
+        )
+
+    return page(
+        HOME_TITLE,
+        "Weekly rankings of the domains Google AI Overview cites, by topic. "
+        "Updated every Monday.",
+        "\n".join(out),
+        f"{SITE}/index.html",
+        hub_nav([e["vertical"] for e in verticals_data]),
+        "hub",
+    )
+
+
+def build_redirect(target_name, keep_hash):
+    target = f"{REDIRECT_SLUG}/{target_name}"
+    canonical = f"{SITE}/{target}"
+    lines = [
+        "<!doctype html>",
+        '<html lang="en">',
+        "<head>",
+        '<meta charset="utf-8">',
+        '<meta name="viewport" content="width=device-width, initial-scale=1">',
+        f'<link rel="canonical" href="{html.escape(canonical)}">',
+    ]
+    if keep_hash:
+        lines.append(
+            f'<script>if(location.hash)location.replace("{target}"'
+            "+location.hash);</script>"
+        )
+    lines.append(f'<meta http-equiv="refresh" content="0; url={target}">')
+    lines.append("</head>")
+    lines.append("<body>")
+    lines.append(
+        f'<p>This page moved. <a href="{target}">Continue to '
+        f"{html.escape(target)}</a>.</p>"
+    )
+    lines.append("</body>")
+    lines.append("</html>")
+    return "\n".join(lines) + "\n"
+
+
+def build_sitemap(slugs):
+    urls = ["index.html"]
+    for s in slugs:
+        for name in ("index.html", "questions.html", "domain.html"):
+            urls.append(f"{s}/{name}")
     lines = [
         '<?xml version="1.0" encoding="UTF-8"?>',
         '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">',
@@ -393,21 +598,10 @@ ROBOTS = (
 )
 
 
-# --------------------------------------------------------------------- main
-
-
-def main():
-    raw_files = sorted(RAW_DIR.glob("*.json"))
-    if not raw_files:
-        print(f"no raw data in {RAW_DIR}", file=sys.stderr)
-        return 1
-    tracked = 0
-    if QUERIES_FILE.exists():
-        tracked = sum(
-            1
-            for line in QUERIES_FILE.read_text(encoding="utf-8").splitlines()
-            if line.strip()
-        )
+def build_vertical(v, raw_files):
+    """Build one vertical. Return its summary dict."""
+    paths = vertical_paths(v)
+    tracked = count_tracked(paths["queries"])
 
     weeks = {}
     history = {}
@@ -432,17 +626,18 @@ def main():
     latest_week = max(weeks)
     latest = weeks[latest_week]
 
-    if DOCS.exists():
-        shutil.rmtree(DOCS)
-    (DOCS / "data").mkdir(parents=True)
+    docs_dir = paths["docs"]
+    (docs_dir / "data").mkdir(parents=True, exist_ok=True)
 
-    (DOCS / "index.html").write_text(build_index(latest_week, latest), encoding="utf-8")
-    (DOCS / "questions.html").write_text(
-        build_questions(latest_week, latest), encoding="utf-8"
+    (docs_dir / "index.html").write_text(
+        build_vertical_index(latest_week, latest, v), encoding="utf-8"
     )
-    (DOCS / "domain.html").write_text(build_domain(latest_week, latest), encoding="utf-8")
-    (DOCS / "sitemap.xml").write_text(build_sitemap(), encoding="utf-8")
-    (DOCS / "robots.txt").write_text(ROBOTS, encoding="utf-8")
+    (docs_dir / "questions.html").write_text(
+        build_vertical_questions(latest_week, latest, v), encoding="utf-8"
+    )
+    (docs_dir / "domain.html").write_text(
+        build_vertical_domain(latest_week, latest, v), encoding="utf-8"
+    )
 
     latest_json = {
         "week": latest_week,
@@ -464,9 +659,9 @@ def main():
             index.setdefault(c["domain"], []).append(
                 {"query": q["query"], "position": [c["position"]]}
             )
-    for dom, hits in index.items():
+    for dom in sorted(index):
         merged = {}
-        for hit in hits:
+        for hit in index[dom]:
             merged.setdefault(hit["query"], []).extend(hit["position"])
         latest_json["domains"][dom] = [
             {"query": q, "slug": slug(q), "position": sorted(p)}
@@ -478,15 +673,64 @@ def main():
         # "<script>" sequence; this stays valid JSON with identical values.
         text = json.dumps(obj, ensure_ascii=False, indent=1, sort_keys=True)
         text = text.replace("<", "\\u003c")
-        (DOCS / "data" / name).write_text(text + "\n", encoding="utf-8")
+        (docs_dir / "data" / name).write_text(text + "\n", encoding="utf-8")
 
     dump("latest.json", latest_json)
     for week in sorted(weeks):
         dump(f"{week}.json", weeks[week])
     dump("history.json", history)
 
-    print(f"built {len(weeks)} week(s); latest {latest_week}; "
-          f"{latest['stats']['domains']} domains")
+    return {
+        "vertical": v,
+        "week": latest_week,
+        "stats": latest["stats"],
+        "ranking": latest["ranking"],
+    }
+
+
+# --------------------------------------------------------------------- main
+
+
+def main():
+    try:
+        verticals = load_verticals()
+    except (ValueError, OSError) as exc:
+        print(f"bad verticals.json: {exc}", file=sys.stderr)
+        return 1
+
+    with_data = []
+    for v in verticals:
+        raw_files = sorted(vertical_paths(v)["raw"].glob("*.json"))
+        if not raw_files:
+            print(f"skip {v['slug']}: no data", file=sys.stderr)
+            continue
+        with_data.append((v, raw_files))
+
+    if not with_data:
+        print("no data for any vertical", file=sys.stderr)
+        return 1
+
+    if DOCS.exists():
+        shutil.rmtree(DOCS)
+    DOCS.mkdir(parents=True)
+
+    built = [build_vertical(v, raw_files) for v, raw_files in with_data]
+
+    (DOCS / "index.html").write_text(build_hub(built), encoding="utf-8")
+    (DOCS / "questions.html").write_text(
+        build_redirect("questions.html", keep_hash=False), encoding="utf-8"
+    )
+    (DOCS / "domain.html").write_text(
+        build_redirect("domain.html", keep_hash=True), encoding="utf-8"
+    )
+    (DOCS / "sitemap.xml").write_text(
+        build_sitemap([e["vertical"]["slug"] for e in built]), encoding="utf-8"
+    )
+    (DOCS / "robots.txt").write_text(ROBOTS, encoding="utf-8")
+
+    latest = ", ".join(f"{e['vertical']['slug']} {e['week']}" for e in built)
+    print(f"built {len(built)} vertical(s); latest {latest}; "
+          f"{sum(e['stats']['domains'] for e in built)} domains")
     return 0
 
 

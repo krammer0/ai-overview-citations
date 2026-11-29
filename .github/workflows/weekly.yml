@@ -23,9 +23,12 @@ jobs:
           python-version: "3.12"
 
       - name: Fetch latest dataset from Apify
+        id: fetch
+        continue-on-error: true
         env:
           APIFY_TOKEN: ${{ secrets.APIFY_TOKEN }}
-          TASK_ID: ${{ vars.TASK_ID }}
+          TASK_ID_FINANCE: ${{ vars.TASK_ID_FINANCE }}
+          TASK_ID_SAAS: ${{ vars.TASK_ID_SAAS }}
         run: python scripts/fetch.py
 
       - name: Build docs/
@@ -35,10 +38,14 @@ jobs:
         run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add docs data/raw
+          git add docs data
           if git diff --cached --quiet; then
             echo "no changes"
           else
             git commit -m "Weekly update: AI Overview citation leaderboard"
             git push
           fi
+
+      - name: Fail if any vertical failed
+        if: steps.fetch.outcome == 'failure'
+        run: exit 1

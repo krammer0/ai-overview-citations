@@ -1,6 +1,10 @@
 <?xml version="1.0" encoding="UTF-8"?>
 <urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">
   <url><loc>https://krammer0.github.io/ai-overview-citations/index.html</loc></url>
-  <url><loc>https://krammer0.github.io/ai-overview-citations/questions.html</loc></url>
-  <url><loc>https://krammer0.github.io/ai-overview-citations/domain.html</loc></url>
+  <url><loc>https://krammer0.github.io/ai-overview-citations/finance/index.html</loc></url>
+  <url><loc>https://krammer0.github.io/ai-overview-citations/finance/questions.html</loc></url>
+  <url><loc>https://krammer0.github.io/ai-overview-citations/finance/domain.html</loc></url>
+  <url><loc>https://krammer0.github.io/ai-overview-citations/saas/index.html</loc></url>
+  <url><loc>https://krammer0.github.io/ai-overview-citations/saas/questions.html</loc></url>
+  <url><loc>https://krammer0.github.io/ai-overview-citations/saas/domain.html</loc></url>
 </urlset>

@@ -1,0 +1,4 @@
+[
+  {"slug": "finance", "label": "personal finance", "env": "TASK_ID_FINANCE"},
+  {"slug": "saas", "label": "B2B SaaS", "env": "TASK_ID_SAAS"}
+]

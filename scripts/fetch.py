@@ -1,9 +1,13 @@
 #!/usr/bin/env python3
-"""Download the last successful weekly dataset from an Apify actor task.
+"""Download the last successful weekly dataset for every vertical.
 
-Reads APIFY_TOKEN and TASK_ID from the environment and writes the dataset
-items to data/raw/<YYYY-MM-DD>.json, where the date is the run's startedAt
-date in UTC. Standard library only.
+Reads data/verticals.json, then for each vertical reads its own task-id
+environment variable (for example TASK_ID_FINANCE) and writes the dataset
+items to data/<slug>/raw/<YYYY-MM-DD>.json, where the date is the run's
+startedAt date in UTC. Standard library only.
+
+A failure in one vertical prints a GitHub Actions warning to stdout and does
+not stop the other verticals. The exit code is 1 if any vertical failed.
 """
 
 import json
@@ -17,7 +21,30 @@ from pathlib import Path
 
 API = "https://api.apify.com/v2"
 ROOT = Path(__file__).resolve().parent.parent
-RAW_DIR = ROOT / "data" / "raw"
+DATA_DIR = ROOT / "data"
+VERTICALS_FILE = DATA_DIR / "verticals.json"
+
+
+def load_verticals():
+    """Read data/verticals.json. Raise ValueError on a missing or bad file."""
+    if not VERTICALS_FILE.exists():
+        raise ValueError(f"missing {VERTICALS_FILE}")
+    raw = json.loads(VERTICALS_FILE.read_text(encoding="utf-8"))
+    if not isinstance(raw, list):
+        raise ValueError("verticals.json must be a JSON array")
+    if not raw:
+        raise ValueError("no verticals")
+    out = []
+    for item in raw:
+        if not isinstance(item, dict):
+            raise ValueError("each vertical must be an object")
+        for key in ("slug", "label", "env"):
+            value = item.get(key)
+            if not isinstance(value, str) or not value:
+                raise ValueError(f"vertical missing {key}: {item!r}")
+        out.append({"slug": item["slug"], "label": item["label"],
+                    "env": item["env"]})
+    return out
 
 
 def _get_json(url, token):
@@ -38,12 +65,12 @@ def run_date(started_at):
     return dt.astimezone(timezone.utc).strftime("%Y-%m-%d")
 
 
-def main():
-    token = os.environ.get("APIFY_TOKEN", "")
-    task_id = os.environ.get("TASK_ID", "")
-    if not token or not task_id:
-        print("APIFY_TOKEN and TASK_ID must be set", file=sys.stderr)
-        return 1
+def fetch_vertical(v, token):
+    """Fetch one vertical. Return (ok, reason)."""
+    slug = v["slug"]
+    task_id = os.environ.get(v["env"], "")
+    if not task_id:
+        return False, f"missing env {v['env']}"
 
     task = urllib.parse.quote(task_id, safe="")
     try:
@@ -54,32 +81,49 @@ def main():
         start = data["startedAt"]
         dataset_id = data["defaultDatasetId"]
         day = run_date(start)
-        out = RAW_DIR / f"{day}.json"
+        out = DATA_DIR / slug / "raw" / f"{day}.json"
         if out.exists():
-            print("exists")
-            return 0
+            print(f"{slug}: exists")
+            return True, ""
         items = _get_json(
             f"{API}/datasets/{urllib.parse.quote(dataset_id, safe='')}"
             "/items?clean=true&format=json",
             token,
         )
     except urllib.error.HTTPError as exc:
-        print(f"HTTP {exc.code}", file=sys.stderr)
-        return 1
+        return False, f"HTTP {exc.code}"
     except urllib.error.URLError as exc:
         reason = getattr(exc, "reason", exc)
-        print(f"URLError {reason}", file=sys.stderr)
-        return 1
-    except (KeyError, ValueError) as exc:
-        print(f"bad response: {type(exc).__name__}: {exc}", file=sys.stderr)
-        return 1
+        return False, f"URLError {reason}"
+    except (KeyError, ValueError, TypeError) as exc:
+        return False, f"bad response: {type(exc).__name__}: {exc}"
 
-    RAW_DIR.mkdir(parents=True, exist_ok=True)
+    out.parent.mkdir(parents=True, exist_ok=True)
     out.write_text(
         json.dumps(items, ensure_ascii=False, indent=1) + "\n", encoding="utf-8"
     )
-    print(f"wrote {out.relative_to(ROOT)} ({len(items)} items)")
-    return 0
+    print(f"{slug}: wrote {out.relative_to(ROOT)} ({len(items)} items)")
+    return True, ""
+
+
+def main():
+    token = os.environ.get("APIFY_TOKEN", "")
+    if not token:
+        print("APIFY_TOKEN must be set", file=sys.stderr)
+        return 1
+    try:
+        verticals = load_verticals()
+    except (ValueError, OSError) as exc:
+        print(f"bad verticals.json: {exc}", file=sys.stderr)
+        return 1
+
+    failed = []
+    for v in verticals:
+        ok, reason = fetch_vertical(v, token)
+        if not ok:
+            print(f"::warning::{v['slug']}: {reason}")
+            failed.append(v["slug"])
+    return 1 if failed else 0
 
 
 if __name__ == "__main__":
