@@ -212,7 +212,7 @@ def footer_html(campaign):
         "krammer/google-ai-overview-scraper on Apify</a>.</p>\n"
         "<p>Or add it as an MCP tool to Claude Code:</p>\n"
         f"<code>{html.escape(MCP_CMD)}</code>\n"
-        "<p>Code is MIT licensed. Data in <code>data/</code> is CC BY 4.0.</p>\n"
+        "<p>Code is MIT licensed. Data in the repo&#x27;s data/ folder is CC BY 4.0.</p>\n"
         "</footer>"
     )
 
