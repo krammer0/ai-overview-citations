@@ -3,7 +3,7 @@
   "53.com": [
    {
     "position": [
-     5
+     3
     ],
     "query": "what is a balance transfer credit card",
     "slug": "what-is-a-balance-transfer-credit-card"
@@ -12,37 +12,10 @@
   "aba.com": [
    {
     "position": [
-     5
+     4
     ],
     "query": "how to improve credit score fast",
     "slug": "how-to-improve-credit-score-fast"
-   }
-  ],
-  "abbank.com": [
-   {
-    "position": [
-     5
-    ],
-    "query": "should i lease or buy a car",
-    "slug": "should-i-lease-or-buy-a-car"
-   }
-  ],
-  "ace.aaa.com": [
-   {
-    "position": [
-     8
-    ],
-    "query": "should i lease or buy a car",
-    "slug": "should-i-lease-or-buy-a-car"
-   }
-  ],
-  "americanexpress.com": [
-   {
-    "position": [
-     3
-    ],
-    "query": "how does a high yield savings account work",
-    "slug": "how-does-a-high-yield-savings-account-work"
    }
   ],
   "arthurstatebank.com": [
@@ -66,14 +39,14 @@
   "bankofamerica.com": [
    {
     "position": [
-     1
+     3
     ],
     "query": "how to open a bank account online",
     "slug": "how-to-open-a-bank-account-online"
    },
    {
     "position": [
-     4
+     3
     ],
     "query": "what is a heloc",
     "slug": "what-is-a-heloc"
@@ -82,14 +55,7 @@
   "bankrate.com": [
    {
     "position": [
-     10
-    ],
-    "query": "how to open a bank account online",
-    "slug": "how-to-open-a-bank-account-online"
-   },
-   {
-    "position": [
-     4
+     1
     ],
     "query": "how to refinance a mortgage",
     "slug": "how-to-refinance-a-mortgage"
@@ -121,7 +87,7 @@
   "bettermoneyhabits.bankofamerica.com": [
    {
     "position": [
-     2
+     1
     ],
     "query": "what is a balance transfer credit card",
     "slug": "what-is-a-balance-transfer-credit-card"
@@ -134,28 +100,10 @@
     "slug": "what-is-a-cd-account"
    }
   ],
-  "blackrock.com": [
-   {
-    "position": [
-     9
-    ],
-    "query": "what is an index fund",
-    "slug": "what-is-an-index-fund"
-   }
-  ],
-  "bomninchevrolet.com": [
-   {
-    "position": [
-     10
-    ],
-    "query": "should i lease or buy a car",
-    "slug": "should-i-lease-or-buy-a-car"
-   }
-  ],
   "broadviewfcu.com": [
    {
     "position": [
-     5
+     4
     ],
     "query": "what is a good credit score",
     "slug": "what-is-a-good-credit-score"
@@ -173,59 +121,57 @@
   "capitalone.com": [
    {
     "position": [
-     2
+     6
     ],
     "query": "how do credit card interest rates work",
     "slug": "how-do-credit-card-interest-rates-work"
    },
    {
     "position": [
-     5
+     3
     ],
     "query": "what is apr vs apy",
     "slug": "what-is-apr-vs-apy"
    }
   ],
-  "cars.usnews.com": [
-   {
-    "position": [
-     6
-    ],
-    "query": "should i lease or buy a car",
-    "slug": "should-i-lease-or-buy-a-car"
-   }
-  ],
   "chase.com": [
    {
     "position": [
-     3
+     2
     ],
     "query": "how to improve credit score fast",
     "slug": "how-to-improve-credit-score-fast"
    },
    {
     "position": [
+     5
+    ],
+    "query": "is it better to pay off debt or save",
+    "slug": "is-it-better-to-pay-off-debt-or-save"
+   },
+   {
+    "position": [
      4
+    ],
+    "query": "what is a checking account overdraft fee",
+    "slug": "what-is-a-checking-account-overdraft-fee"
+   },
+   {
+    "position": [
+     1
     ],
     "query": "what is a good credit score",
     "slug": "what-is-a-good-credit-score"
    },
    {
     "position": [
-     5
+     7
     ],
     "query": "what is an index fund",
     "slug": "what-is-an-index-fund"
    }
   ],
   "citi.com": [
-   {
-    "position": [
-     11
-    ],
-    "query": "how do credit card interest rates work",
-    "slug": "how-do-credit-card-interest-rates-work"
-   },
    {
     "position": [
      3
@@ -251,28 +197,21 @@
    },
    {
     "position": [
-     8
+     7
     ],
     "query": "how to refinance a mortgage",
     "slug": "how-to-refinance-a-mortgage"
    },
    {
     "position": [
-     8
-    ],
-    "query": "what is a balance transfer credit card",
-    "slug": "what-is-a-balance-transfer-credit-card"
-   },
-   {
-    "position": [
-     8
+     6
     ],
     "query": "what is a cd account",
     "slug": "what-is-a-cd-account"
    },
    {
     "position": [
-     6
+     5
     ],
     "query": "what is a good credit score",
     "slug": "what-is-a-good-credit-score"
@@ -283,13 +222,15 @@
     ],
     "query": "what is a money market account",
     "slug": "what-is-a-money-market-account"
-   },
+   }
+  ],
+  "clearviewfcu.org": [
    {
     "position": [
-     6
+     5
     ],
-    "query": "what is apr vs apy",
-    "slug": "what-is-apr-vs-apy"
+    "query": "should i lease or buy a car",
+    "slug": "should-i-lease-or-buy-a-car"
    }
   ],
   "cnb.com": [
@@ -304,25 +245,16 @@
   "cnbc.com": [
    {
     "position": [
-     5
+     4
     ],
     "query": "how do personal loans work",
     "slug": "how-do-personal-loans-work"
    }
   ],
-  "cnn.com": [
-   {
-    "position": [
-     4
-    ],
-    "query": "how much house can i afford",
-    "slug": "how-much-house-can-i-afford"
-   }
-  ],
   "consumer.ftc.gov": [
    {
     "position": [
-     3
+     5
     ],
     "query": "how does a home equity loan work",
     "slug": "how-does-a-home-equity-loan-work"
@@ -331,7 +263,7 @@
   "consumerfinance.gov": [
    {
     "position": [
-     2
+     3
     ],
     "query": "how does compound interest work",
     "slug": "how-does-compound-interest-work"
@@ -345,17 +277,24 @@
    },
    {
     "position": [
-     3
+     2
     ],
     "query": "should i lease or buy a car",
     "slug": "should-i-lease-or-buy-a-car"
    },
    {
     "position": [
-     6
+     4
     ],
     "query": "what is a cd account",
     "slug": "what-is-a-cd-account"
+   },
+   {
+    "position": [
+     1
+    ],
+    "query": "what is a checking account overdraft fee",
+    "slug": "what-is-a-checking-account-overdraft-fee"
    },
    {
     "position": [
@@ -382,7 +321,7 @@
   "consumerreports.org": [
    {
     "position": [
-     2
+     1
     ],
     "query": "should i lease or buy a car",
     "slug": "should-i-lease-or-buy-a-car"
@@ -409,7 +348,7 @@
   "curisfinancial.org": [
    {
     "position": [
-     8
+     5
     ],
     "query": "what is a heloc",
     "slug": "what-is-a-heloc"
@@ -418,23 +357,16 @@
   "efcu.org": [
    {
     "position": [
-     8
+     6
     ],
     "query": "how much should i have in an emergency fund",
     "slug": "how-much-should-i-have-in-an-emergency-fund"
-   },
-   {
-    "position": [
-     9
-    ],
-    "query": "how to choose a credit card",
-    "slug": "how-to-choose-a-credit-card"
    }
   ],
-  "employeefiduciary.com": [
+  "empower.com": [
    {
     "position": [
-     4
+     38
     ],
     "query": "what is a 401k match",
     "slug": "what-is-a-401k-match"
@@ -450,35 +382,40 @@
    },
    {
     "position": [
-     2
+     1
     ],
     "query": "how to improve credit score fast",
     "slug": "how-to-improve-credit-score-fast"
-   }
-  ],
-  "esfcu.org": [
+   },
    {
     "position": [
-     12
+     2
     ],
-    "query": "how does a high yield savings account work",
-    "slug": "how-does-a-high-yield-savings-account-work"
+    "query": "what is a good credit score",
+    "slug": "what-is-a-good-credit-score"
    }
   ],
   "experian.com": [
    {
     "position": [
-     3
+     1
     ],
     "query": "how do credit card interest rates work",
     "slug": "how-do-credit-card-interest-rates-work"
    },
    {
     "position": [
-     3
+     5
     ],
     "query": "how do personal loans work",
     "slug": "how-do-personal-loans-work"
+   },
+   {
+    "position": [
+     3
+    ],
+    "query": "how much should i save for retirement",
+    "slug": "how-much-should-i-save-for-retirement"
    },
    {
     "position": [
@@ -489,27 +426,34 @@
    },
    {
     "position": [
-     1
+     4
+    ],
+    "query": "how to choose a credit card",
+    "slug": "how-to-choose-a-credit-card"
+   },
+   {
+    "position": [
+     5
     ],
     "query": "how to improve credit score fast",
     "slug": "how-to-improve-credit-score-fast"
    },
    {
     "position": [
-     4
-    ],
-    "query": "should i lease or buy a car",
-    "slug": "should-i-lease-or-buy-a-car"
-   },
-   {
-    "position": [
-     1
+     8
     ],
     "query": "what is a good credit score",
     "slug": "what-is-a-good-credit-score"
    }
   ],
   "facebook.com": [
+   {
+    "position": [
+     11
+    ],
+    "query": "how does compound interest work",
+    "slug": "how-does-compound-interest-work"
+   },
    {
     "position": [
      6
@@ -519,16 +463,29 @@
    },
    {
     "position": [
-     9
+     4
     ],
-    "query": "what is a heloc",
-    "slug": "what-is-a-heloc"
+    "query": "is it better to pay off debt or save",
+    "slug": "is-it-better-to-pay-off-debt-or-save"
+   },
+   {
+    "position": [
+     29,
+     32,
+     33,
+     35,
+     36,
+     41,
+     45
+    ],
+    "query": "what is a 401k match",
+    "slug": "what-is-a-401k-match"
    }
   ],
   "familycu.com": [
    {
     "position": [
-     7
+     5
     ],
     "query": "how much should i have in an emergency fund",
     "slug": "how-much-should-i-have-in-an-emergency-fund"
@@ -537,10 +494,16 @@
   "fdic.gov": [
    {
     "position": [
+     5
+    ],
+    "query": "what is a checking account overdraft fee",
+    "slug": "what-is-a-checking-account-overdraft-fee"
+   },
+   {
+    "position": [
      1,
      2,
-     3,
-     9
+     6
     ],
     "query": "what is fdic insurance",
     "slug": "what-is-fdic-insurance"
@@ -549,7 +512,7 @@
   "federalreserve.gov": [
    {
     "position": [
-     2
+     3
     ],
     "query": "how to refinance a mortgage",
     "slug": "how-to-refinance-a-mortgage"
@@ -565,43 +528,42 @@
    },
    {
     "position": [
-     4
+     7
     ],
     "query": "how much should i have in an emergency fund",
     "slug": "how-much-should-i-have-in-an-emergency-fund"
    },
    {
     "position": [
-     2,
-     3
+     1
     ],
     "query": "how much should i save for retirement",
     "slug": "how-much-should-i-save-for-retirement"
    },
    {
     "position": [
-     1
+     2
     ],
     "query": "how to refinance a mortgage",
     "slug": "how-to-refinance-a-mortgage"
    },
    {
     "position": [
-     2
+     5
     ],
     "query": "what is a 401k match",
     "slug": "what-is-a-401k-match"
    },
    {
     "position": [
-     1
+     2
     ],
     "query": "what is a brokerage account",
     "slug": "what-is-a-brokerage-account"
    },
    {
     "position": [
-     4
+     2
     ],
     "query": "what is a cd account",
     "slug": "what-is-a-cd-account"
@@ -622,7 +584,8 @@
    },
    {
     "position": [
-     2
+     1,
+     10
     ],
     "query": "what is the difference between a roth ira and a traditional ira",
     "slug": "what-is-the-difference-between-a-roth-ira-and-a-traditional-ira"
@@ -637,80 +600,37 @@
     "slug": "how-to-choose-a-credit-card"
    }
   ],
-  "finance.aaa.com": [
-   {
-    "position": [
-     4
-    ],
-    "query": "how to choose a credit card",
-    "slug": "how-to-choose-a-credit-card"
-   }
-  ],
   "finra.org": [
    {
     "position": [
-     3
+     4
     ],
     "query": "what is a brokerage account",
     "slug": "what-is-a-brokerage-account"
    }
   ],
-  "firstdirect.com": [
+  "firstcitizens.com": [
    {
     "position": [
      6
     ],
-    "query": "how much should i have in an emergency fund",
-    "slug": "how-much-should-i-have-in-an-emergency-fund"
-   }
-  ],
-  "flexfunds.com": [
-   {
-    "position": [
-     7
-    ],
-    "query": "what is an index fund",
-    "slug": "what-is-an-index-fund"
+    "query": "what is the difference between a roth ira and a traditional ira",
+    "slug": "what-is-the-difference-between-a-roth-ira-and-a-traditional-ira"
    }
   ],
   "forbes.com": [
-   {
-    "position": [
-     6
-    ],
-    "query": "how do credit card interest rates work",
-    "slug": "how-do-credit-card-interest-rates-work"
-   },
    {
     "position": [
      7
     ],
     "query": "how do personal loans work",
     "slug": "how-do-personal-loans-work"
-   }
-  ],
-  "fortune.com": [
+   },
    {
     "position": [
-     4
-    ],
-    "query": "is it better to pay off debt or save",
-    "slug": "is-it-better-to-pay-off-debt-or-save"
-   }
-  ],
-  "fscb.com": [
-   {
-    "position": [
-     5
-    ],
-    "query": "how does a high yield savings account work",
-    "slug": "how-does-a-high-yield-savings-account-work"
-   }
-  ],
-  "hancockwhitney.com": [
-   {
-    "position": [
-     2
+     6,
+     7,
+     8
     ],
     "query": "how does a high yield savings account work",
     "slug": "how-does-a-high-yield-savings-account-work"
@@ -719,25 +639,16 @@
   "harvardfcu.org": [
    {
     "position": [
-     7
+     12
     ],
     "query": "how does compound interest work",
     "slug": "how-does-compound-interest-work"
    }
   ],
-  "hcu.coop": [
-   {
-    "position": [
-     7
-    ],
-    "query": "what is a heloc",
-    "slug": "what-is-a-heloc"
-   }
-  ],
   "hefcu.com": [
    {
     "position": [
-     3
+     7
     ],
     "query": "how to choose a credit card",
     "slug": "how-to-choose-a-credit-card"
@@ -750,24 +661,22 @@
     ],
     "query": "how to open a bank account online",
     "slug": "how-to-open-a-bank-account-online"
+   },
+   {
+    "position": [
+     9
+    ],
+    "query": "is it better to pay off debt or save",
+    "slug": "is-it-better-to-pay-off-debt-or-save"
    }
   ],
   "iccu.com": [
    {
     "position": [
-     4
+     2
     ],
     "query": "how does a home equity loan work",
     "slug": "how-does-a-home-equity-loan-work"
-   }
-  ],
-  "inb.com": [
-   {
-    "position": [
-     10
-    ],
-    "query": "what is a cd account",
-    "slug": "what-is-a-cd-account"
    }
   ],
   "incharge.org": [
@@ -782,29 +691,25 @@
   "instagram.com": [
    {
     "position": [
-     8
+     30,
+     34,
+     37,
+     44
     ],
-    "query": "how does a high yield savings account work",
-    "slug": "how-does-a-high-yield-savings-account-work"
+    "query": "what is a 401k match",
+    "slug": "what-is-a-401k-match"
    },
    {
     "position": [
-     6
+     4
     ],
     "query": "what is a balance transfer credit card",
     "slug": "what-is-a-balance-transfer-credit-card"
    },
    {
     "position": [
-     9
-    ],
-    "query": "what is a brokerage account",
-    "slug": "what-is-a-brokerage-account"
-   },
-   {
-    "position": [
-     7,
-     9
+     5,
+     7
     ],
     "query": "what is a cd account",
     "slug": "what-is-a-cd-account"
@@ -818,14 +723,16 @@
     "slug": "what-is-the-difference-between-a-debit-card-and-a-credit-card"
    }
   ],
-  "investopedia.com": [
+  "intuit.com": [
    {
     "position": [
-     8
+     3
     ],
-    "query": "how do personal loans work",
-    "slug": "how-do-personal-loans-work"
-   },
+    "query": "what is a good credit score",
+    "slug": "what-is-a-good-credit-score"
+   }
+  ],
+  "investopedia.com": [
    {
     "position": [
      5
@@ -851,7 +758,7 @@
    },
    {
     "position": [
-     4
+     1
     ],
     "query": "what is a brokerage account",
     "slug": "what-is-a-brokerage-account"
@@ -867,6 +774,13 @@
   "investor.vanguard.com": [
    {
     "position": [
+     8
+    ],
+    "query": "how much should i have in an emergency fund",
+    "slug": "how-much-should-i-have-in-an-emergency-fund"
+   },
+   {
+    "position": [
      3
     ],
     "query": "what is an index fund",
@@ -874,19 +788,26 @@
    },
    {
     "position": [
-     5
+     4
     ],
     "query": "what is fdic insurance",
     "slug": "what-is-fdic-insurance"
-   }
-  ],
-  "iowastudentloan.org": [
+   },
    {
     "position": [
-     7
+     3
     ],
-    "query": "how do student loan refinancing work",
-    "slug": "how-do-student-loan-refinancing-work"
+    "query": "what is the difference between a roth ira and a traditional ira",
+    "slug": "what-is-the-difference-between-a-roth-ira-and-a-traditional-ira"
+   }
+  ],
+  "justanswer.com": [
+   {
+    "position": [
+     10
+    ],
+    "query": "what is a 401k match",
+    "slug": "what-is-a-401k-match"
    }
   ],
   "key.com": [
@@ -907,10 +828,10 @@
     "slug": "how-to-build-credit-with-no-credit-history"
    }
   ],
-  "kunesstoughton.com": [
+  "kunesforddelavan.com": [
    {
     "position": [
-     9
+     4
     ],
     "query": "should i lease or buy a car",
     "slug": "should-i-lease-or-buy-a-car"
@@ -925,13 +846,13 @@
     "slug": "how-do-student-loan-refinancing-work"
    }
   ],
-  "liveoak.bank": [
+  "linkedin.com": [
    {
     "position": [
-     4
+     39
     ],
-    "query": "how does a high yield savings account work",
-    "slug": "how-does-a-high-yield-savings-account-work"
+    "query": "what is a 401k match",
+    "slug": "what-is-a-401k-match"
    }
   ],
   "makecentsmakesense.nebraska.gov": [
@@ -946,10 +867,14 @@
   "marcus.com": [
    {
     "position": [
-     6
+     1,
+     2,
+     3,
+     4,
+     5
     ],
-    "query": "is it better to pay off debt or save",
-    "slug": "is-it-better-to-pay-off-debt-or-save"
+    "query": "how does a high yield savings account work",
+    "slug": "how-does-a-high-yield-savings-account-work"
    }
   ],
   "mastercard.com": [
@@ -962,19 +887,19 @@
    },
    {
     "position": [
-     4
+     2
     ],
     "query": "what is a balance transfer credit card",
     "slug": "what-is-a-balance-transfer-credit-card"
    }
   ],
-  "mefa.org": [
+  "milliman.com": [
    {
     "position": [
-     6
+     5
     ],
-    "query": "how do student loan refinancing work",
-    "slug": "how-do-student-loan-refinancing-work"
+    "query": "how much should i save for retirement",
+    "slug": "how-much-should-i-save-for-retirement"
    }
   ],
   "moaa.org": [
@@ -986,6 +911,15 @@
     "slug": "what-is-a-fixed-rate-vs-adjustable-rate-mortgage"
    }
   ],
+  "moneyhelper.org.uk": [
+   {
+    "position": [
+     12
+    ],
+    "query": "is it better to pay off debt or save",
+    "slug": "is-it-better-to-pay-off-debt-or-save"
+   }
+  ],
   "mutualofomaha.com": [
    {
     "position": [
@@ -993,15 +927,6 @@
     ],
     "query": "is it better to pay off debt or save",
     "slug": "is-it-better-to-pay-off-debt-or-save"
-   }
-  ],
-  "myfico.com": [
-   {
-    "position": [
-     3
-    ],
-    "query": "what is a good credit score",
-    "slug": "what-is-a-good-credit-score"
    }
   ],
   "myfsbonline.com": [
@@ -1016,28 +941,21 @@
   "navyfederal.org": [
    {
     "position": [
-     5
+     3
     ],
     "query": "how do credit card interest rates work",
     "slug": "how-do-credit-card-interest-rates-work"
    },
    {
     "position": [
-     7
-    ],
-    "query": "how to choose a credit card",
-    "slug": "how-to-choose-a-credit-card"
-   },
-   {
-    "position": [
-     6
+     5
     ],
     "query": "how to refinance a mortgage",
     "slug": "how-to-refinance-a-mortgage"
    },
    {
     "position": [
-     3
+     6
     ],
     "query": "is it better to pay off debt or save",
     "slug": "is-it-better-to-pay-off-debt-or-save"
@@ -1055,7 +973,7 @@
   "ndbf.nebraska.gov": [
    {
     "position": [
-     2
+     3
     ],
     "query": "how does a home equity loan work",
     "slug": "how-does-a-home-equity-loan-work"
@@ -1064,7 +982,7 @@
   "ne.bank": [
    {
     "position": [
-     6
+     7
     ],
     "query": "what is the difference between a roth ira and a traditional ira",
     "slug": "what-is-the-difference-between-a-roth-ira-and-a-traditional-ira"
@@ -1080,6 +998,13 @@
    },
    {
     "position": [
+     9
+    ],
+    "query": "how does a high yield savings account work",
+    "slug": "how-does-a-high-yield-savings-account-work"
+   },
+   {
+    "position": [
      1
     ],
     "query": "how much house can i afford",
@@ -1094,6 +1019,13 @@
    },
    {
     "position": [
+     6
+    ],
+    "query": "how much should i save for retirement",
+    "slug": "how-much-should-i-save-for-retirement"
+   },
+   {
+    "position": [
      2
     ],
     "query": "how to choose a credit card",
@@ -1101,79 +1033,50 @@
    },
    {
     "position": [
-     5
+     3
     ],
     "query": "what is a brokerage account",
     "slug": "what-is-a-brokerage-account"
+   },
+   {
+    "position": [
+     9
+    ],
+    "query": "what is the difference between a roth ira and a traditional ira",
+    "slug": "what-is-the-difference-between-a-roth-ira-and-a-traditional-ira"
    }
   ],
   "newyorklife.com": [
    {
     "position": [
-     10
+     5
     ],
     "query": "what is an index fund",
     "slug": "what-is-an-index-fund"
    }
   ],
-  "northwesternmutual.com": [
-   {
-    "position": [
-     9
-    ],
-    "query": "what is a 401k match",
-    "slug": "what-is-a-401k-match"
-   }
-  ],
   "onemainfinancial.com": [
    {
     "position": [
-     2
+     1
     ],
     "query": "how do personal loans work",
     "slug": "how-do-personal-loans-work"
    }
   ],
-  "onepay.com": [
-   {
-    "position": [
-     13
-    ],
-    "query": "how does a high yield savings account work",
-    "slug": "how-does-a-high-yield-savings-account-work"
-   }
-  ],
   "onlinebanking.53.com": [
    {
     "position": [
-     3
+     2
     ],
     "query": "what is a heloc",
     "slug": "what-is-a-heloc"
    }
   ],
-  "openbank.us": [
+  "pickyourbank.com": [
    {
     "position": [
-     6
-    ],
-    "query": "how does a high yield savings account work",
-    "slug": "how-does-a-high-yield-savings-account-work"
-   }
-  ],
-  "passumpsicbank.com": [
-   {
-    "position": [
-     6
-    ],
-    "query": "what is a heloc",
-    "slug": "what-is-a-heloc"
-   }
-  ],
-  "peopledrivencu.org": [
-   {
-    "position": [
-     14
+     10
     ],
     "query": "how does a high yield savings account work",
     "slug": "how-does-a-high-yield-savings-account-work"
@@ -1189,72 +1092,68 @@
    },
    {
     "position": [
-     9
+     3
     ],
-    "query": "what is a balance transfer credit card",
-    "slug": "what-is-a-balance-transfer-credit-card"
+    "query": "is it better to pay off debt or save",
+    "slug": "is-it-better-to-pay-off-debt-or-save"
    },
    {
     "position": [
-     6
-    ],
-    "query": "what is a brokerage account",
-    "slug": "what-is-a-brokerage-account"
-   },
-   {
-    "position": [
-     1
+     2
     ],
     "query": "what is a checking account overdraft fee",
     "slug": "what-is-a-checking-account-overdraft-fee"
    },
    {
     "position": [
-     5
+     4
     ],
     "query": "what is a money market account",
     "slug": "what-is-a-money-market-account"
    }
   ],
-  "raisin.com": [
+  "principal.com": [
    {
     "position": [
-     5
+     3
     ],
-    "query": "is it better to pay off debt or save",
-    "slug": "is-it-better-to-pay-off-debt-or-save"
-   },
+    "query": "how to choose a credit card",
+    "slug": "how-to-choose-a-credit-card"
+   }
+  ],
+  "quora.com": [
    {
     "position": [
-     8
+     9
     ],
     "query": "what is a 401k match",
     "slug": "what-is-a-401k-match"
    }
   ],
-  "realsimple.com": [
+  "raisin.com": [
    {
     "position": [
-     10
+     7
     ],
     "query": "is it better to pay off debt or save",
     "slug": "is-it-better-to-pay-off-debt-or-save"
+   },
+   {
+    "position": [
+     47,
+     48
+    ],
+    "query": "what is a 401k match",
+    "slug": "what-is-a-401k-match"
    }
   ],
   "reddit.com": [
    {
     "position": [
-     1
+     7
     ],
     "query": "how do credit card interest rates work",
     "slug": "how-do-credit-card-interest-rates-work"
-   },
-   {
-    "position": [
-     1
-    ],
-    "query": "how does a high yield savings account work",
-    "slug": "how-does-a-high-yield-savings-account-work"
    },
    {
     "position": [
@@ -1265,10 +1164,17 @@
    },
    {
     "position": [
-     1
+     2
     ],
     "query": "how much should i save for retirement",
     "slug": "how-much-should-i-save-for-retirement"
+   },
+   {
+    "position": [
+     9
+    ],
+    "query": "how to choose a credit card",
+    "slug": "how-to-choose-a-credit-card"
    },
    {
     "position": [
@@ -1279,28 +1185,36 @@
    },
    {
     "position": [
-     1
+     6
     ],
     "query": "should i lease or buy a car",
     "slug": "should-i-lease-or-buy-a-car"
    },
    {
     "position": [
-     1
+     1,
+     2,
+     3,
+     4,
+     6,
+     7,
+     8,
+     26,
+     28
     ],
     "query": "what is a 401k match",
     "slug": "what-is-a-401k-match"
    },
    {
     "position": [
-     1
+     6
     ],
     "query": "what is a balance transfer credit card",
     "slug": "what-is-a-balance-transfer-credit-card"
    },
    {
     "position": [
-     2
+     9
     ],
     "query": "what is a cd account",
     "slug": "what-is-a-cd-account"
@@ -1314,14 +1228,14 @@
    },
    {
     "position": [
-     2
+     4
     ],
     "query": "what is a heloc",
     "slug": "what-is-a-heloc"
    },
    {
     "position": [
-     3
+     6
     ],
     "query": "what is a money market account",
     "slug": "what-is-a-money-market-account"
@@ -1335,7 +1249,7 @@
    },
    {
     "position": [
-     1
+     5
     ],
     "query": "what is apr vs apy",
     "slug": "what-is-apr-vs-apy"
@@ -1348,26 +1262,12 @@
     ],
     "query": "how to open a bank account online",
     "slug": "how-to-open-a-bank-account-online"
-   },
-   {
-    "position": [
-     7
-    ],
-    "query": "is it better to pay off debt or save",
-    "slug": "is-it-better-to-pay-off-debt-or-save"
    }
   ],
   "rocketmortgage.com": [
    {
     "position": [
-     2
-    ],
-    "query": "how much house can i afford",
-    "slug": "how-much-house-can-i-afford"
-   },
-   {
-    "position": [
-     3
+     9
     ],
     "query": "how to refinance a mortgage",
     "slug": "how-to-refinance-a-mortgage"
@@ -1387,19 +1287,12 @@
     ],
     "query": "how do student loan refinancing work",
     "slug": "how-do-student-loan-refinancing-work"
-   },
-   {
-    "position": [
-     7
-    ],
-    "query": "how does a high yield savings account work",
-    "slug": "how-does-a-high-yield-savings-account-work"
    }
   ],
   "santanderbank.com": [
    {
     "position": [
-     4
+     2
     ],
     "query": "how do credit card interest rates work",
     "slug": "how-do-credit-card-interest-rates-work"
@@ -1417,52 +1310,59 @@
   "schwab.com": [
    {
     "position": [
-     3
+     11
     ],
     "query": "what is a 401k match",
     "slug": "what-is-a-401k-match"
    },
    {
     "position": [
-     2
+     5
     ],
     "query": "what is a brokerage account",
     "slug": "what-is-a-brokerage-account"
    },
    {
     "position": [
-     4
+     3
     ],
     "query": "what is fdic insurance",
     "slug": "what-is-fdic-insurance"
    },
    {
     "position": [
-     1
+     2
     ],
     "query": "what is the difference between a roth ira and a traditional ira",
     "slug": "what-is-the-difference-between-a-roth-ira-and-a-traditional-ira"
    }
   ],
-  "scu.org": [
+  "smartasset.com": [
    {
     "position": [
-     10
+     8
     ],
-    "query": "what is a heloc",
-    "slug": "what-is-a-heloc"
+    "query": "what is an index fund",
+    "slug": "what-is-an-index-fund"
    }
   ],
-  "sofi.com": [
+  "stash.com": [
    {
     "position": [
-     5
+     6
     ],
-    "query": "what is the difference between a roth ira and a traditional ira",
-    "slug": "what-is-the-difference-between-a-roth-ira-and-a-traditional-ira"
+    "query": "what is an index fund",
+    "slug": "what-is-an-index-fund"
    }
   ],
   "stlouisfed.org": [
+   {
+    "position": [
+     2
+    ],
+    "query": "how does compound interest work",
+    "slug": "how-does-compound-interest-work"
+   },
    {
     "position": [
      3
@@ -1471,19 +1371,19 @@
     "slug": "what-is-a-fixed-rate-vs-adjustable-rate-mortgage"
    }
   ],
-  "support.gusto.com": [
+  "stonex.com": [
    {
     "position": [
-     5
+     11
     ],
-    "query": "what is a 401k match",
-    "slug": "what-is-a-401k-match"
+    "query": "what is an index fund",
+    "slug": "what-is-an-index-fund"
    }
   ],
   "td.com": [
    {
     "position": [
-     1
+     2
     ],
     "query": "how do personal loans work",
     "slug": "how-do-personal-loans-work"
@@ -1497,14 +1397,14 @@
    },
    {
     "position": [
-     3
+     5
     ],
     "query": "what is a balance transfer credit card",
     "slug": "what-is-a-balance-transfer-credit-card"
    },
    {
     "position": [
-     5
+     3
     ],
     "query": "what is a cd account",
     "slug": "what-is-a-cd-account"
@@ -1517,69 +1417,35 @@
     "slug": "what-is-the-difference-between-a-debit-card-and-a-credit-card"
    }
   ],
-  "texasfirst.bank": [
-   {
-    "position": [
-     8
-    ],
-    "query": "what is fdic insurance",
-    "slug": "what-is-fdic-insurance"
-   }
-  ],
-  "tha.org": [
-   {
-    "position": [
-     5
-    ],
-    "query": "how much should i save for retirement",
-    "slug": "how-much-should-i-save-for-retirement"
-   }
-  ],
-  "thepeoples.com": [
-   {
-    "position": [
-     4
-    ],
-    "query": "how much should i save for retirement",
-    "slug": "how-much-should-i-save-for-retirement"
-   }
-  ],
   "tiaa.org": [
    {
     "position": [
-     5
+     4
     ],
     "query": "how much should i have in an emergency fund",
     "slug": "how-much-should-i-have-in-an-emergency-fund"
-   },
+   }
+  ],
+  "tiktok.com": [
    {
     "position": [
-     6
+     42
     ],
     "query": "what is a 401k match",
     "slug": "what-is-a-401k-match"
-   },
-   {
-    "position": [
-     4
-    ],
-    "query": "what is the difference between a roth ira and a traditional ira",
-    "slug": "what-is-the-difference-between-a-roth-ira-and-a-traditional-ira"
-   }
-  ],
-  "totalbank.com": [
-   {
-    "position": [
-     7
-    ],
-    "query": "what is fdic insurance",
-    "slug": "what-is-fdic-insurance"
    }
   ],
   "troweprice.com": [
    {
     "position": [
-     8
+     4
+    ],
+    "query": "how much should i save for retirement",
+    "slug": "how-much-should-i-save-for-retirement"
+   },
+   {
+    "position": [
+     4
     ],
     "query": "what is the difference between a roth ira and a traditional ira",
     "slug": "what-is-the-difference-between-a-roth-ira-and-a-traditional-ira"
@@ -1588,28 +1454,10 @@
   "us.cibc.com": [
    {
     "position": [
-     3
+     1
     ],
     "query": "what is apr vs apy",
     "slug": "what-is-apr-vs-apy"
-   }
-  ],
-  "us.hsbc.com": [
-   {
-    "position": [
-     5
-    ],
-    "query": "what is a heloc",
-    "slug": "what-is-a-heloc"
-   }
-  ],
-  "usa.gov": [
-   {
-    "position": [
-     11
-    ],
-    "query": "how to improve credit score fast",
-    "slug": "how-to-improve-credit-score-fast"
    }
   ],
   "usaaef.org": [
@@ -1624,7 +1472,7 @@
   "usbank.com": [
    {
     "position": [
-     7
+     4
     ],
     "query": "how do credit card interest rates work",
     "slug": "how-do-credit-card-interest-rates-work"
@@ -1652,21 +1500,21 @@
    },
    {
     "position": [
-     2
+     6
     ],
     "query": "what is a good credit score",
     "slug": "what-is-a-good-credit-score"
    },
    {
     "position": [
-     4
+     3
     ],
     "query": "what is a money market account",
     "slug": "what-is-a-money-market-account"
    },
    {
     "position": [
-     6
+     5
     ],
     "query": "what is fdic insurance",
     "slug": "what-is-fdic-insurance"
@@ -1691,7 +1539,7 @@
   "voya.com": [
    {
     "position": [
-     3
+     5
     ],
     "query": "what is the difference between a roth ira and a traditional ira",
     "slug": "what-is-the-difference-between-a-roth-ira-and-a-traditional-ira"
@@ -1700,7 +1548,7 @@
   "wealthsimple.com": [
    {
     "position": [
-     9
+     5
     ],
     "query": "how do credit card interest rates work",
     "slug": "how-do-credit-card-interest-rates-work"
@@ -1709,63 +1557,38 @@
   "wellsfargo.com": [
    {
     "position": [
-     3
+     1
     ],
     "query": "how to open a bank account online",
     "slug": "how-to-open-a-bank-account-online"
-   }
-  ],
-  "westernsouthern.com": [
+   },
    {
     "position": [
-     8
+     3
     ],
-    "query": "what is a brokerage account",
-    "slug": "what-is-a-brokerage-account"
+    "query": "what is a checking account overdraft fee",
+    "slug": "what-is-a-checking-account-overdraft-fee"
    }
   ],
   "youtube.com": [
    {
     "position": [
-     8,
-     10
-    ],
-    "query": "how do credit card interest rates work",
-    "slug": "how-do-credit-card-interest-rates-work"
-   },
-   {
-    "position": [
-     4,
-     9,
-     10,
-     11,
-     12
+     3
     ],
     "query": "how do personal loans work",
     "slug": "how-do-personal-loans-work"
    },
    {
     "position": [
-     9,
-     10,
-     11
-    ],
-    "query": "how does a high yield savings account work",
-    "slug": "how-does-a-high-yield-savings-account-work"
-   },
-   {
-    "position": [
-     5,
-     8,
-     9
+     4
     ],
     "query": "how does a home equity loan work",
     "slug": "how-does-a-home-equity-loan-work"
    },
    {
     "position": [
-     3,
      6,
+     7,
      8,
      9
     ],
@@ -1790,31 +1613,25 @@
    },
    {
     "position": [
-     4,
+     3,
      7,
-     8,
-     9,
-     10
+     8
     ],
     "query": "how to improve credit score fast",
     "slug": "how-to-improve-credit-score-fast"
    },
    {
     "position": [
-     6,
-     11,
-     12
+     6
     ],
     "query": "how to open a bank account online",
     "slug": "how-to-open-a-bank-account-online"
    },
    {
     "position": [
-     5,
-     7,
-     9,
-     11,
-     12
+     4,
+     6,
+     8
     ],
     "query": "how to refinance a mortgage",
     "slug": "how-to-refinance-a-mortgage"
@@ -1822,36 +1639,47 @@
    {
     "position": [
      8,
-     9
+     10,
+     11
     ],
     "query": "is it better to pay off debt or save",
     "slug": "is-it-better-to-pay-off-debt-or-save"
    },
    {
     "position": [
-     7
+     3
     ],
     "query": "should i lease or buy a car",
     "slug": "should-i-lease-or-buy-a-car"
    },
    {
     "position": [
-     7
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22,
+     23,
+     24,
+     25,
+     27,
+     31,
+     40,
+     43,
+     46
     ],
     "query": "what is a 401k match",
     "slug": "what-is-a-401k-match"
    },
    {
     "position": [
-     7,
-     10
-    ],
-    "query": "what is a brokerage account",
-    "slug": "what-is-a-brokerage-account"
-   },
-   {
-    "position": [
-     3
+     8
     ],
     "query": "what is a cd account",
     "slug": "what-is-a-cd-account"
@@ -1865,50 +1693,26 @@
    },
    {
     "position": [
-     6
+     5
     ],
     "query": "what is a money market account",
     "slug": "what-is-a-money-market-account"
    },
    {
     "position": [
-     6,
-     8
+     9,
+     10
     ],
     "query": "what is an index fund",
     "slug": "what-is-an-index-fund"
    },
    {
     "position": [
-     7
-    ],
-    "query": "what is apr vs apy",
-    "slug": "what-is-apr-vs-apy"
-   },
-   {
-    "position": [
-     7,
-     9,
-     10
+     8,
+     11
     ],
     "query": "what is the difference between a roth ira and a traditional ira",
     "slug": "what-is-the-difference-between-a-roth-ira-and-a-traditional-ira"
-   }
-  ],
-  "zillow.com": [
-   {
-    "position": [
-     3
-    ],
-    "query": "how much house can i afford",
-    "slug": "how-much-house-can-i-afford"
-   },
-   {
-    "position": [
-     10
-    ],
-    "query": "how to refinance a mortgage",
-    "slug": "how-to-refinance-a-mortgage"
    }
   ]
  },
@@ -1916,88 +1720,64 @@
   {
    "citations": [
     {
-     "domain": "reddit.com",
+     "domain": "marcus.com",
      "position": 1,
-     "title": "How do high yield savings accounts work? : r/personalfinance - Reddit",
-     "url": "https://www.reddit.com/r/personalfinance/comments/zy917g/how_do_high_yield_savings_accounts_work/"
+     "title": "Marcus by Goldman Sachs® | High-Yield Online Savings\nMarcus by Goldman Sachs®\nhttps://www.marcus.com › savings › account",
+     "url": "https://www.marcus.com/us/en/savings/high-yield-savings"
     },
     {
-     "domain": "hancockwhitney.com",
+     "domain": "marcus.com",
      "position": 2,
-     "title": "Pros and Cons of a High-Yield Savings Account",
-     "url": "https://www.hancockwhitney.com/insights/pros-cons-high-yield-savings"
+     "title": "Frequent Questions",
+     "url": "https://www.marcus.com/us/en/faqs?sa=X&ved=2ahUKEwix09WGxa-YAxUXITQIHTO4OkoQwgUoAXoECBUQEw"
     },
     {
-     "domain": "americanexpress.com",
+     "domain": "marcus.com",
      "position": 3,
-     "title": "The Basics of High Yield Savings Accounts",
-     "url": "https://www.americanexpress.com/en-us/banking/online-savings/articles/all-about-high-yield-savings/"
+     "title": "Grow With Marcus Savings",
+     "url": "https://www.marcus.com/us/en/savings/high-yield-savings%7Bignore%7D?prd=os&chl=ps&schl=psg&cid=%7Bcampaignid%7D&agp=%7Badgroupid%7D&gclsrc=aw.ds&%7B_dsmrktparam%7D=&sa=X&ved=2ahUKEwix09WGxa-YAxUXITQIHTO4OkoQwgUoA3oECBUQFQ"
     },
     {
-     "domain": "liveoak.bank",
+     "domain": "marcus.com",
      "position": 4,
-     "title": "Live Oak Bank",
-     "url": "https://www.liveoak.bank/blog/how-do-hysa-work"
+     "title": "Plus, No-Penalty CDs",
+     "url": "https://www.marcus.com/us/en/savings/no-penalty-cds?sa=X&ved=2ahUKEwix09WGxa-YAxUXITQIHTO4OkoQwgUoB3oECBUQGQ"
     },
     {
-     "domain": "fscb.com",
+     "domain": "marcus.com",
      "position": 5,
-     "title": "First State Community Bank",
-     "url": "https://www.fscb.com/blog/what-is-a-high-yield-savings-account-and-is-it-worth-it"
+     "title": "Open a Savings Account",
+     "url": "https://www.marcus.com/us/en/savings/high-yield-savings?sa=X&ved=2ahUKEwix09WGxa-YAxUXITQIHTO4OkoQwgUoCXoECBUQGw"
     },
     {
-     "domain": "openbank.us",
+     "domain": "forbes.com",
      "position": 6,
-     "title": "Openbank by Santander",
-     "url": "https://www.openbank.us/resources/high-yield-savings/how-do-high-yield-savings-accounts-work/"
+     "title": "How Do HYSA Accounts Work - What Is a High Yield Account?\nForbes™\nhttps://www.forbes.com",
+     "url": "https://www.forbes.com/advisor/l/high-yield-savings-account-2/"
     },
     {
-     "domain": "salliemae.com",
+     "domain": "forbes.com",
      "position": 7,
-     "title": "Sallie Mae",
-     "url": "https://www.salliemae.com/resources/blog/how-a-high-yield-savings-account-works/"
+     "title": "One Clear Winner for 2026",
+     "url": "https://www.forbes.com/advisor/l/high-yield-savings-account-2/?ref=savings"
     },
     {
-     "domain": "instagram.com",
+     "domain": "forbes.com",
      "position": 8,
-     "title": "Instagram · Viviana Vazquez 💸 First-Gen Money Content",
-     "url": "https://www.instagram.com/reel/DfswYFLRKQR/"
+     "title": "‎High-Yielding CDs",
+     "url": "https://www.forbes.com/advisor/l/best-cd-rates/"
     },
     {
-     "domain": "youtube.com",
+     "domain": "nerdwallet.com",
      "position": 9,
-     "title": "",
-     "url": "https://www.youtube.com/watch?v=xB3Sr3FWSIs"
+     "title": "The Best High-Yield Accounts - 5.00% High-Yield Savings Accts\nNerdWallet\nhttps://www.nerdwallet.com › high-yield › accounts",
+     "url": "https://www.nerdwallet.com/banking/m/standout-high-yield-savings-products"
     },
     {
-     "domain": "youtube.com",
+     "domain": "pickyourbank.com",
      "position": 10,
-     "title": "",
-     "url": "https://www.youtube.com/watch?v=IhLXFcWuZUw"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 11,
-     "title": "",
-     "url": "https://www.youtube.com/watch?v=xraRKbTmY04&vl=en&t=17"
-    },
-    {
-     "domain": "esfcu.org",
-     "position": 12,
-     "title": "What Is a High Yield Savings Account | Savings | Educational Systems FCU",
-     "url": "https://www.esfcu.org/resources/financial-education/financial-resources/what-is-a-high-yield-savings-account"
-    },
-    {
-     "domain": "onepay.com",
-     "position": 13,
-     "title": "How Does a High Yield Savings Account Work? | OnePay",
-     "url": "https://www.onepay.com/blog/how-does-a-high-yield-savings-account-work"
-    },
-    {
-     "domain": "peopledrivencu.org",
-     "position": 14,
-     "title": "The Basics of High-Yield Savings Accounts | People Driven Credit Union",
-     "url": "https://www.peopledrivencu.org/other/pdcu-services/money-market-accounts/"
+     "title": "2026 Best HYSA Accounts - 2026's Best Saving Accounts\nPick Your Bank\nhttps://www.pickyourbank.com",
+     "url": "https://pickyourbank.com/savings"
     }
    ],
    "query": "how does a high yield savings account work",
@@ -2006,46 +1786,52 @@
   {
    "citations": [
     {
-     "domain": "experian.com",
-     "position": 1,
-     "title": "What Is a Good Credit Score? - Experian",
-     "url": "https://www.experian.com/blogs/ask-experian/credit-education/score-basics/what-is-a-good-credit-score/"
-    },
-    {
-     "domain": "usbank.com",
-     "position": 2,
-     "title": "What is a Good Credit Score? | U.S. Bank",
-     "url": "https://www.usbank.com/credit-cards/credit-card-insider/building-credit/what-is-a-good-credit-score.html"
-    },
-    {
-     "domain": "myfico.com",
-     "position": 3,
-     "title": "What is a Credit Score? | myFICO",
-     "url": "https://www.myfico.com/credit-education/credit-scores"
-    },
-    {
      "domain": "chase.com",
-     "position": 4,
+     "position": 1,
      "title": "Chase Bank",
      "url": "https://www.chase.com/personal/credit-cards/education/credit-score/credit-score-ranges-and-what-they-mean"
     },
     {
+     "domain": "equifax.com",
+     "position": 2,
+     "title": "Equifax",
+     "url": "https://www.equifax.com/personal/education/credit/score/articles/-/learn/what-is-a-good-credit-score/"
+    },
+    {
+     "domain": "intuit.com",
+     "position": 3,
+     "title": "Intuit",
+     "url": "https://www.intuit.com/blog/innovative-thinking/financial-tips/good-credit-score/"
+    },
+    {
      "domain": "broadviewfcu.com",
-     "position": 5,
+     "position": 4,
      "title": "Broadview Federal Credit Union",
      "url": "https://www.broadviewfcu.com/blogs/what-is-a-good-credit-score/"
     },
     {
      "domain": "citizensbank.com",
-     "position": 6,
+     "position": 5,
      "title": "Citizens Bank",
      "url": "https://www.citizensbank.com/learning/what-is-a-good-credit-score.aspx"
+    },
+    {
+     "domain": "usbank.com",
+     "position": 6,
+     "title": "U.S. Bank",
+     "url": "https://www.usbank.com/credit-cards/credit-card-insider/building-credit/what-is-a-good-credit-score.html"
     },
     {
      "domain": "creditkarma.com",
      "position": 7,
      "title": "Credit Karma",
      "url": "https://www.creditkarma.com/what-is-a-good-credit-score"
+    },
+    {
+     "domain": "experian.com",
+     "position": 8,
+     "title": "Experian",
+     "url": "https://www.experian.com/blogs/ask-experian/credit-education/score-basics/what-is-a-good-credit-score/"
     }
    ],
    "query": "what is a good credit score",
@@ -2120,64 +1906,70 @@
   {
    "citations": [
     {
-     "domain": "schwab.com",
+     "domain": "fidelity.com",
      "position": 1,
+     "title": "Compare Roth IRA vs. Traditional IRA - Fidelity Investments",
+     "url": "https://www.fidelity.com/retirement/roth-ira/ira-comparison"
+    },
+    {
+     "domain": "schwab.com",
+     "position": 2,
      "title": "Roth IRA vs. Traditional IRA | Charles Schwab",
      "url": "https://www.schwab.com/ira/roth-vs-traditional-ira"
     },
     {
-     "domain": "fidelity.com",
-     "position": 2,
-     "title": "Roth IRA vs traditional IRA | Comparing IRAs | Fidelity",
-     "url": "https://www.fidelity.com/retirement-ira/ira-comparison"
+     "domain": "investor.vanguard.com",
+     "position": 3,
+     "title": "Roth IRA vs. Traditional IRA: Rules & Tax Benefits | Vanguard",
+     "url": "https://investor.vanguard.com/investor-resources-education/iras/roth-vs-traditional-ira"
+    },
+    {
+     "domain": "troweprice.com",
+     "position": 4,
+     "title": "T. Rowe Price",
+     "url": "https://www.troweprice.com/personal-investing/accounts/retirement/ira/roth-ira-vs-traditional-ira.html"
     },
     {
      "domain": "voya.com",
-     "position": 3,
-     "title": "Traditional vs. Roth IRA Calculator | Voya.com",
+     "position": 5,
+     "title": "Voya.com",
      "url": "https://www.voya.com/individuals/learn/roth-ira-calculator"
     },
     {
-     "domain": "tiaa.org",
-     "position": 4,
-     "title": "TIAA",
-     "url": "https://www.tiaa.org/public/invest/services/wealth-management/perspectives/roth-or-traditional-ira-comparison"
-    },
-    {
-     "domain": "sofi.com",
-     "position": 5,
-     "title": "SoFi",
-     "url": "https://www.sofi.com/invest/ira/roth-vs-traditional-ira/"
+     "domain": "firstcitizens.com",
+     "position": 6,
+     "title": "www.firstcitizens.com",
+     "url": "https://www.firstcitizens.com/personal/insights/retirement/roth-ira-versus-traditional-ira"
     },
     {
      "domain": "ne.bank",
-     "position": 6,
+     "position": 7,
      "title": "Nebraska Bank",
      "url": "https://www.ne.bank/traditional-vs-roth-ira"
     },
     {
      "domain": "youtube.com",
-     "position": 7,
-     "title": "Tip 29: Roth IRA vs Traditional IRA #ExperianFinancialLiteracy, Video, watch on YouTube",
+     "position": 8,
+     "title": "YouTube · Experian",
      "url": "https://www.youtube.com/shorts/4ueFCjH4cpQ"
     },
     {
-     "domain": "troweprice.com",
-     "position": 8,
-     "title": "Roth IRA vs. Traditional IRA | Compare IRAs",
-     "url": "https://www.troweprice.com/personal-investing/accounts/retirement/ira/roth-ira-vs-traditional-ira.html"
-    },
-    {
-     "domain": "youtube.com",
+     "domain": "nerdwallet.com",
      "position": 9,
-     "title": "What's the Difference Between a Roth IRA and a Traditional IRA?, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=_fda4WbMhOk"
+     "title": "NerdWallet",
+     "url": "https://www.nerdwallet.com/retirement/learn/roth-or-traditional-ira-account"
+    },
+    {
+     "domain": "fidelity.com",
+     "position": 10,
+     "title": "Roth IRA income limits for 2026 and 2027 - Fidelity Investments",
+     "url": "https://www.fidelity.com/learning-center/smart-money/roth-ira-income-limits"
     },
     {
      "domain": "youtube.com",
-     "position": 10,
-     "title": "Roth vs Traditional IRA for Beginners - Which Should You Pick?, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=bu9bVD4XDls"
+     "position": 11,
+     "title": "Do you know the difference between Roth and Traditional IRAs? ..., Video, watch on YouTube",
+     "url": "https://www.youtube.com/shorts/miz_l_DpTbg"
     }
    ],
    "query": "what is the difference between a roth ira and a traditional ira",
@@ -2204,34 +1996,34 @@
      "url": "https://usaaef.org/budget-savings/savings/save-for-emergencies/how-much-should-i-save-for-emergencies/"
     },
     {
-     "domain": "fidelity.com",
-     "position": 4,
-     "title": "Fidelity Investments",
-     "url": "https://www.fidelity.com/viewpoints/personal-finance/save-for-an-emergency"
-    },
-    {
      "domain": "tiaa.org",
-     "position": 5,
+     "position": 4,
      "title": "TIAA",
      "url": "https://www.tiaa.org/public/learn/financial-education/building-an-emergency-fund"
     },
     {
-     "domain": "firstdirect.com",
-     "position": 6,
-     "title": "First Direct",
-     "url": "https://www.firstdirect.com/savings/emergency-fund-guide/"
-    },
-    {
      "domain": "familycu.com",
-     "position": 7,
+     "position": 5,
      "title": "The Family Credit Union",
      "url": "https://www.familycu.com/how-much-should-you-have-in-an-emergency-fund/"
     },
     {
      "domain": "efcu.org",
-     "position": 8,
+     "position": 6,
      "title": "Elko Federal Credit Union",
      "url": "https://efcu.org/blog/how-much-should-you-actually-have-in-your-emergency-fund"
+    },
+    {
+     "domain": "fidelity.com",
+     "position": 7,
+     "title": "Fidelity Investments",
+     "url": "https://www.fidelity.com/viewpoints/personal-finance/save-for-an-emergency"
+    },
+    {
+     "domain": "investor.vanguard.com",
+     "position": 8,
+     "title": "Comprehensive Guide to Building an Emergency Fund | Vanguard",
+     "url": "https://investor.vanguard.com/investor-resources-education/emergency-fund"
     }
    ],
    "query": "how much should i have in an emergency fund",
@@ -2242,62 +2034,56 @@
     {
      "domain": "bettermoneyhabits.bankofamerica.com",
      "position": 1,
-     "title": "What is a Certificate of Deposit (CD) & How Does It Work",
+     "title": "Better Money Habits",
      "url": "https://bettermoneyhabits.bankofamerica.com/en/personal-banking/what-is-a-cd-investment"
     },
     {
-     "domain": "reddit.com",
-     "position": 2,
-     "title": "what is a CD (certificate of deposit)? Is it worth it? - Reddit",
-     "url": "https://www.reddit.com/r/personalfinance/comments/12q2nvc/what_is_a_cd_certificate_of_deposit_is_it_worth_it/"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 3,
-     "title": "What Is a CD Account?, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=0KMiwuAfCtM"
-    },
-    {
      "domain": "fidelity.com",
-     "position": 4,
+     "position": 2,
      "title": "Fidelity Investments",
      "url": "https://www.fidelity.com/learning-center/smart-money/how-does-a-cd-work"
     },
     {
      "domain": "td.com",
-     "position": 5,
+     "position": 3,
      "title": "TD Bank",
      "url": "https://www.td.com/us/en/personal-banking/learning/saving-budgeting/what-is-a-certificate-of-deposit"
     },
     {
      "domain": "consumerfinance.gov",
-     "position": 6,
+     "position": 4,
      "title": "Consumer Financial Protection Bureau (.gov)",
      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-certificate-of-deposit-cd-en-917/"
     },
     {
      "domain": "instagram.com",
-     "position": 7,
+     "position": 5,
      "title": "Instagram · First Community Credit Union",
      "url": "https://www.instagram.com/reel/DOzFQygjeRk/?hl=en"
     },
     {
      "domain": "citizensbank.com",
-     "position": 8,
+     "position": 6,
      "title": "Citizens Bank",
      "url": "https://www.citizensbank.com/learning/what-is-a-cd.aspx"
     },
     {
      "domain": "instagram.com",
-     "position": 9,
+     "position": 7,
      "title": "Instagram · Jessica Inskip",
      "url": "https://www.instagram.com/reel/DJnHco0ut-u/?hl=en"
     },
     {
-     "domain": "inb.com",
-     "position": 10,
-     "title": "What’s a CD and how does it work? | INB Personal and Business Banking",
-     "url": "https://www.inb.com/Blog/Posts/2309/Uncategorized/2025/11/Whats-a-CD-and-how-does-it-work/blog-post/"
+     "domain": "youtube.com",
+     "position": 8,
+     "title": "YouTube · Experian",
+     "url": "https://www.youtube.com/watch?v=0KMiwuAfCtM"
+    },
+    {
+     "domain": "reddit.com",
+     "position": 9,
+     "title": "Reddit",
+     "url": "https://www.reddit.com/r/personalfinance/comments/12q2nvc/what_is_a_cd_certificate_of_deposit_is_it_worth_it/"
     }
    ],
    "query": "what is a cd account",
@@ -2306,70 +2092,46 @@
   {
    "citations": [
     {
-     "domain": "reddit.com",
-     "position": 1,
-     "title": "how does credit card interest work? : r/debtfree - Reddit",
-     "url": "https://www.reddit.com/r/debtfree/comments/1soirj3/how_does_credit_card_interest_work/"
-    },
-    {
-     "domain": "capitalone.com",
-     "position": 2,
-     "title": "How Does Credit Card Interest Work?",
-     "url": "https://www.capitalone.com/learn-grow/money-management/calculate-credit-card-interest/"
-    },
-    {
      "domain": "experian.com",
-     "position": 3,
-     "title": "How Does Credit Card Interest Work?",
+     "position": 1,
+     "title": "Experian",
      "url": "https://www.experian.com/blogs/ask-experian/how-does-credit-card-interest-work/"
     },
     {
      "domain": "santanderbank.com",
-     "position": 4,
+     "position": 2,
      "title": "Santander Bank",
      "url": "https://www.santanderbank.com/personal/resources/credit-card/how-credit-card-interest-works"
     },
     {
      "domain": "navyfederal.org",
-     "position": 5,
+     "position": 3,
      "title": "Navy Federal Credit Union",
      "url": "https://www.navyfederal.org/makingcents/credit-debt/how-does-credit-card-interest-work.html"
     },
     {
-     "domain": "forbes.com",
-     "position": 6,
-     "title": "Forbes",
-     "url": "https://www.forbes.com/advisor/credit-cards/how-does-credit-card-interest-work/"
-    },
-    {
      "domain": "usbank.com",
-     "position": 7,
+     "position": 4,
      "title": "U.S. Bank",
      "url": "https://www.usbank.com/credit-cards/credit-card-insider/credit-card-basics/how-does-credit-card-interest-work.html"
     },
     {
-     "domain": "youtube.com",
-     "position": 8,
-     "title": "YouTube · Central Bank of Barbados",
-     "url": "https://www.youtube.com/watch?v=Xk-9BuAEIn8&t=8"
-    },
-    {
      "domain": "wealthsimple.com",
-     "position": 9,
-     "title": "How does credit card interest work | Wealthsimple",
+     "position": 5,
+     "title": "Wealthsimple",
      "url": "https://www.wealthsimple.com/en-ca/learn/how-does-credit-card-interest-work"
     },
     {
-     "domain": "youtube.com",
-     "position": 10,
-     "title": "How Credit Card APR Works: Stop Paying Interest, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=d3dpeZvaInM&t=55"
+     "domain": "capitalone.com",
+     "position": 6,
+     "title": "Capital One",
+     "url": "https://www.capitalone.com/learn-grow/money-management/calculate-credit-card-interest/"
     },
     {
-     "domain": "citi.com",
-     "position": 11,
-     "title": "What is Residual Interest? - Citi.com",
-     "url": "https://www.citi.com/credit-cards/understanding-credit-cards/what-is-residual-interest"
+     "domain": "reddit.com",
+     "position": 7,
+     "title": "Reddit r/debtfree",
+     "url": "https://www.reddit.com/r/debtfree/comments/1soirj3/how_does_credit_card_interest_work/"
     }
    ],
    "query": "how do credit card interest rates work",
@@ -2390,52 +2152,64 @@
      "url": "https://www.mutualofomaha.com/advice/financial-planning/managing-debt/paying-off-debt-vs-saving-what-to-choose"
     },
     {
-     "domain": "navyfederal.org",
+     "domain": "pnc.com",
      "position": 3,
-     "title": "Should I Save First or Pay Off Debt? | Navy Federal Credit Union",
+     "title": "Is It Better to Save or Pay Off Debt? | PNC Insights",
+     "url": "https://www.pnc.com/insights/personal-finance/save/save-or-pay-debt.html"
+    },
+    {
+     "domain": "facebook.com",
+     "position": 4,
+     "title": "Facebook · Mutual of Omaha",
+     "url": "https://www.facebook.com/mutualofomaha/posts/pay-off-debt-or-put-money-in-savings-it-can-be-a-tough-choice-and-the-answer-wil/1379242160906852/"
+    },
+    {
+     "domain": "chase.com",
+     "position": 5,
+     "title": "Chase Bank",
+     "url": "https://www.chase.com/personal/credit-cards/education/build-credit/saving-or-paying-off-debt-first"
+    },
+    {
+     "domain": "navyfederal.org",
+     "position": 6,
+     "title": "Navy Federal Credit Union",
      "url": "https://www.navyfederal.org/makingcents/savings-budgeting/debt-vs-savings.html"
     },
     {
-     "domain": "fortune.com",
-     "position": 4,
-     "title": "Fortune",
-     "url": "https://fortune.com/article/pay-off-debt-or-save-first/"
-    },
-    {
      "domain": "raisin.com",
-     "position": 5,
+     "position": 7,
      "title": "Raisin",
      "url": "https://www.raisin.com/en-us/savings/pay-off-debt-or-save/"
     },
     {
-     "domain": "marcus.com",
-     "position": 6,
-     "title": "Marcus",
-     "url": "https://www.marcus.com/us/en/resources/lifestyle/saving-vs--paying-off-debt"
+     "domain": "youtube.com",
+     "position": 8,
+     "title": "YouTube · HerMoney",
+     "url": "https://www.youtube.com/shorts/kQp_TDr2h2M"
     },
     {
-     "domain": "regions.com",
-     "position": 7,
-     "title": "Should I pay off debt or save? | Regions Bank",
-     "url": "https://www.regions.com/insights/personal/calculator/should-i-pay-off-debt-or-save"
+     "domain": "huntington.com",
+     "position": 9,
+     "title": "Huntington Bank",
+     "url": "https://www.huntington.com/learn/saving/pay-off-debt-or-save"
     },
     {
      "domain": "youtube.com",
-     "position": 8,
+     "position": 10,
+     "title": "Saving vs Paying off debt, Video, watch on YouTube",
+     "url": "https://www.youtube.com/shorts/jYzo1p-mgC8"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 11,
      "title": "Should you pay off debt or put money in savings?, Video, watch on YouTube",
      "url": "https://www.youtube.com/shorts/E7yTXJ-Hq5U"
     },
     {
-     "domain": "youtube.com",
-     "position": 9,
-     "title": "Should You Save Money While Paying Down Debt?, Video, watch on YouTube",
-     "url": "https://www.youtube.com/shorts/p25zi8KeqhQ"
-    },
-    {
-     "domain": "realsimple.com",
-     "position": 10,
-     "title": "Torn Between Investing and Paying Off Debt? Experts Explain How to Figure Out What’s Smarter for You",
-     "url": "https://www.realsimple.com/should-you-invest-or-pay-off-debt-12263601"
+     "domain": "moneyhelper.org.uk",
+     "position": 12,
+     "title": "Pay off debt, save or invest first? - MoneyHelper",
+     "url": "https://www.moneyhelper.org.uk/en/blog/debt-help/pay-off-debt-save-or-invest-first"
     }
    ],
    "query": "is it better to pay off debt or save",
@@ -2444,22 +2218,22 @@
   {
    "citations": [
     {
-     "domain": "reddit.com",
+     "domain": "us.cibc.com",
      "position": 1,
-     "title": "Can someone explain difference between APY and APR? - Reddit",
-     "url": "https://www.reddit.com/r/FinancialPlanning/comments/14wzbw2/can_someone_explain_difference_between_apy_and_apr/"
+     "title": "CIBC",
+     "url": "https://us.cibc.com/en/personal/cibc-insights/apy-vs-apr-differences.html"
     },
     {
      "domain": "fidelity.com",
      "position": 2,
-     "title": "APR vs. APY: What's the difference? | Fidelity",
+     "title": "Fidelity Investments",
      "url": "https://www.fidelity.com/learning-center/smart-money/apr-vs-apy"
     },
     {
-     "domain": "us.cibc.com",
+     "domain": "capitalone.com",
      "position": 3,
-     "title": "Explaining the Difference Between APY vs. APR - CIBC U.S.",
-     "url": "https://us.cibc.com/en/personal/cibc-insights/apy-vs-apr-differences.html"
+     "title": "Capital One",
+     "url": "https://www.capitalone.com/learn-grow/money-management/apr-vs-apy/"
     },
     {
      "domain": "investopedia.com",
@@ -2468,22 +2242,10 @@
      "url": "https://www.investopedia.com/personal-finance/apr-apy-bank-hopes-cant-tell-difference/"
     },
     {
-     "domain": "capitalone.com",
+     "domain": "reddit.com",
      "position": 5,
-     "title": "Capital One",
-     "url": "https://www.capitalone.com/learn-grow/money-management/apr-vs-apy/"
-    },
-    {
-     "domain": "citizensbank.com",
-     "position": 6,
-     "title": "APR vs. APY: What You Need to Know | Citizens",
-     "url": "https://www.citizensbank.com/learning/apr-vs-apy.aspx"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 7,
-     "title": "APR vs. APY: What's the Difference?, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=4hcs__p-AYA"
+     "title": "Reddit",
+     "url": "https://www.reddit.com/r/FinancialPlanning/comments/14wzbw2/can_someone_explain_difference_between_apy_and_apr/"
     }
    ],
    "query": "what is apr vs apy",
@@ -2492,76 +2254,58 @@
   {
    "citations": [
     {
-     "domain": "fidelity.com",
-     "position": 1,
-     "title": "Refinancing a mortgage: What it is and when to do it | Fidelity",
-     "url": "https://www.fidelity.com/learning-center/personal-finance/refinance-mortgage"
-    },
-    {
-     "domain": "federalreserve.gov",
-     "position": 2,
-     "title": "A Consumer's Guide to Mortgage Refinancings",
-     "url": "https://www.federalreserve.gov/pubs/refinancings/"
-    },
-    {
-     "domain": "rocketmortgage.com",
-     "position": 3,
-     "title": "Refinancing a mortgage: How it works | Rocket Mortgage",
-     "url": "https://www.rocketmortgage.com/learn/how-does-refinancing-work"
-    },
-    {
      "domain": "bankrate.com",
-     "position": 4,
+     "position": 1,
      "title": "Bankrate",
      "url": "https://www.bankrate.com/mortgages/refinance-calculator/"
     },
     {
+     "domain": "fidelity.com",
+     "position": 2,
+     "title": "Fidelity Investments",
+     "url": "https://www.fidelity.com/learning-center/personal-finance/refinance-mortgage"
+    },
+    {
+     "domain": "federalreserve.gov",
+     "position": 3,
+     "title": "Federal Reserve (.gov)",
+     "url": "https://www.federalreserve.gov/pubs/refinancings/"
+    },
+    {
      "domain": "youtube.com",
-     "position": 5,
+     "position": 4,
      "title": "YouTube · Experian",
      "url": "https://www.youtube.com/watch?v=IqHoknp1OCA&t=18"
     },
     {
      "domain": "navyfederal.org",
-     "position": 6,
+     "position": 5,
      "title": "Navy Federal Credit Union",
      "url": "https://www.navyfederal.org/loans-cards/mortgage/refinancing/mortgage-refinance-process.html"
     },
     {
      "domain": "youtube.com",
-     "position": 7,
+     "position": 6,
      "title": "YouTube · Shaheedah Hill ",
      "url": "https://www.youtube.com/watch?v=fvX3spDbM7M&t=28"
     },
     {
      "domain": "citizensbank.com",
-     "position": 8,
+     "position": 7,
      "title": "Citizens Bank",
      "url": "https://www.citizensbank.com/learning/refinance-process.aspx"
     },
     {
      "domain": "youtube.com",
-     "position": 9,
+     "position": 8,
      "title": "YouTube · Yahoo Finance",
      "url": "https://www.youtube.com/watch?v=g4MOvQ60hUY"
     },
     {
-     "domain": "zillow.com",
-     "position": 10,
-     "title": "Refinance Calculator - Should I Refinance?",
-     "url": "https://www.zillow.com/mortgage-calculator/refinance-calculator/"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 11,
-     "title": "Refinance Basics - You Must Know These Loan Options!, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=I4sXpzq5AF0"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 12,
-     "title": "Mortgage Refinance Explained - Refinance 101, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=gFVgWAWi4Z0&t=133"
+     "domain": "rocketmortgage.com",
+     "position": 9,
+     "title": "Refinancing a mortgage: How it works | Rocket Mortgage",
+     "url": "https://www.rocketmortgage.com/learn/how-does-refinancing-work"
     }
    ],
    "query": "how to refinance a mortgage",
@@ -2572,56 +2316,290 @@
     {
      "domain": "reddit.com",
      "position": 1,
-     "title": "Can someone explain how an employer 401k match works? - Reddit",
+     "title": "Can someone explain how an employer 401k match works?\n\nReddit · r/FinancialPlanning\n120+ comments · 3 years ago",
      "url": "https://www.reddit.com/r/FinancialPlanning/comments/146yzu2/can_someone_explain_how_an_employer_401k_match/"
     },
     {
-     "domain": "fidelity.com",
+     "domain": "reddit.com",
      "position": 2,
-     "title": "How does a 401(k) match work? | Average 401(k) match | Fidelity",
+     "title": "126 answers",
+     "url": "https://www.reddit.com/r/FinancialPlanning/comments/146yzu2/can_someone_explain_how_an_employer_401k_match/jnstd0n/"
+    },
+    {
+     "domain": "reddit.com",
+     "position": 3,
+     "title": "What do they mean by “matching your 401k” and ...",
+     "url": "https://www.reddit.com/r/FinancialPlanning/comments/1fbchrh/what_do_they_mean_by_matching_your_401k_and_how/"
+    },
+    {
+     "domain": "reddit.com",
+     "position": 4,
+     "title": "Should I participate in the 401K Plan? My company ...",
+     "url": "https://www.reddit.com/r/jobs/comments/wqpkvw/should_i_participate_in_the_401k_plan_my_company/"
+    },
+    {
+     "domain": "fidelity.com",
+     "position": 5,
+     "title": "How does a 401(k) match work?\n\nFidelity Investments\nhttps://www.fidelity.com › average-401k-match",
      "url": "https://www.fidelity.com/learning-center/smart-money/average-401k-match"
     },
     {
+     "domain": "reddit.com",
+     "position": 6,
+     "title": "",
+     "url": "https://www.reddit.com/r/FinancialPlanning/comments/1fbchrh/what_do_they_mean_by_matching_your_401k_and_how/llziwbq/"
+    },
+    {
+     "domain": "reddit.com",
+     "position": 7,
+     "title": "",
+     "url": "https://www.reddit.com/r/FinancialPlanning/comments/1fbchrh/what_do_they_mean_by_matching_your_401k_and_how/llzmcmu/"
+    },
+    {
+     "domain": "reddit.com",
+     "position": 8,
+     "title": "",
+     "url": "https://www.reddit.com/r/FinancialPlanning/comments/1fbchrh/what_do_they_mean_by_matching_your_401k_and_how/llzo596/"
+    },
+    {
+     "domain": "quora.com",
+     "position": 9,
+     "title": "What makes employer 401(k) matches so valuable, and why should they ...\nQuora · \n30+ answers\n · \n2 months ago",
+     "url": "https://www.quora.com/What-makes-employer-401-k-matches-so-valuable-and-why-should-they-take-priority-over-other-retirement-accounts"
+    },
+    {
+     "domain": "justanswer.com",
+     "position": 10,
+     "title": "What is 401k matching? If an employer matches 7%, what does that mean ...\nJustAnswer · \n3 years ago",
+     "url": "https://www.justanswer.com/finance/ndwi3-401k-matching-employer-matches-7-does.html"
+    },
+    {
      "domain": "schwab.com",
-     "position": 3,
-     "title": "How Does a 401(k) Match Work? | Charles Schwab",
+     "position": 11,
+     "title": "How Does a 401(k) Match Work?\n\nCharles Schwab\nhttps://www.schwab.com › learn › story › 401k-match",
      "url": "https://www.schwab.com/learn/story/401k-match"
     },
     {
-     "domain": "employeefiduciary.com",
-     "position": 4,
-     "title": "Employee Fiduciary",
-     "url": "https://www.employeefiduciary.com/blog/401k-matching-contributions"
-    },
-    {
-     "domain": "support.gusto.com",
-     "position": 5,
-     "title": "Gusto",
-     "url": "https://support.gusto.com/article/178052178091920/understand-employer-match-and-profit-sharing-contributions"
-    },
-    {
-     "domain": "tiaa.org",
-     "position": 6,
-     "title": "TIAA",
-     "url": "https://www.tiaa.org/public/invest/services/wealth-management/perspectives/guide-to-maximizing-401k-match"
+     "domain": "youtube.com",
+     "position": 12,
+     "title": "How 401K Employer Match Works\nYouTube · FIRE Psy Chat\nAug 6, 2024",
+     "url": "https://www.youtube.com/shorts/eJM6U3UVPcQ"
     },
     {
      "domain": "youtube.com",
-     "position": 7,
-     "title": "YouTube · Easy Peasy Finance",
-     "url": "https://www.youtube.com/watch?v=EedpAAE52rM&vl=en&t=35"
+     "position": 13,
+     "title": "401(k) Employer Match Explained (And the Vesting Trap)\nYouTube · Easy Peasy Finance\nJul 7, 2026",
+     "url": "https://www.youtube.com/watch?v=EedpAAE52rM&vl=en"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 14,
+     "title": "From 0 seconds, Employer free money can be taken away. 1 of 3.",
+     "url": "https://www.youtube.com/watch?v=EedpAAE52rM&vl=en&t=0"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 15,
+     "title": "From 32 seconds, Maximizing 401k employer match. 2 of 3.",
+     "url": "https://www.youtube.com/watch?v=EedpAAE52rM&vl=en&t=32"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 16,
+     "title": "From 2 minutes, 43 seconds, When employer match becomes truly yours. 3 of 3.",
+     "url": "https://www.youtube.com/watch?v=EedpAAE52rM&vl=en&t=163"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 17,
+     "title": "Explaining my 401k Match & 3 Benefits of 401k Investing\nYouTube · John Elkhoury, PA-C\nDec 4, 2021",
+     "url": "https://www.youtube.com/watch?v=QY1C6LKMRt0"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 18,
+     "title": "From 0 seconds, Intro. 1 of 8.",
+     "url": "https://www.youtube.com/watch?v=QY1C6LKMRt0&t=0"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 19,
+     "title": "From 21 seconds, What is a 401k?. 2 of 8.",
+     "url": "https://www.youtube.com/watch?v=QY1C6LKMRt0&t=21"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 20,
+     "title": "From 45 seconds, Benefits of 401k Investing. 3 of 8.",
+     "url": "https://www.youtube.com/watch?v=QY1C6LKMRt0&t=45"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 21,
+     "title": "From 1 minute, 28 seconds, Employer Matches. 4 of 8.",
+     "url": "https://www.youtube.com/watch?v=QY1C6LKMRt0&t=88"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 22,
+     "title": "From 2 minutes, 2 seconds, My 401(k) Match. 5 of 8.",
+     "url": "https://www.youtube.com/watch?v=QY1C6LKMRt0&t=122"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 23,
+     "title": "From 3 minutes, 14 seconds, Maximizing 401k. 6 of 8.",
+     "url": "https://www.youtube.com/watch?v=QY1C6LKMRt0&t=194"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 24,
+     "title": "From 3 minutes, 33 seconds, Vesting period. 7 of 8.",
+     "url": "https://www.youtube.com/watch?v=QY1C6LKMRt0&t=213"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 25,
+     "title": "From 4 minutes, 24 seconds, Why you shouldn't invest in a 401k. 8 of 8.",
+     "url": "https://www.youtube.com/watch?v=QY1C6LKMRt0&t=264"
+    },
+    {
+     "domain": "reddit.com",
+     "position": 26,
+     "title": "Is a low 401k match deal breaking?\nPopular comment · I take jobs that pay the bills.\n60+ upvotes\n.\n90+ comments · 5 days ago\nr/Retirement401k\nReddit",
+     "url": "https://www.reddit.com/r/Retirement401k/comments/1y4wyxh/is_a_low_401k_match_deal_breaking/"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 27,
+     "title": "The 401(k) match is part of your pay, so skipping it is basically taking a \npay cutYouTube·The White Coat Investor·Nov 17, 2026",
+     "url": "https://www.youtube.com/shorts/mW-47rjUCYY"
+    },
+    {
+     "domain": "reddit.com",
+     "position": 28,
+     "title": "How does my employer 401k match compare\nPopular comment · I have spent many years getting no match and still put everything that I could into a 401k. Companies are all over from no match to negligible match to just giving free money regardless of contributions. Comparison does you no good. Do you want a free $2000 or not? More importantly, do you want the tax advantage of contributing to a 401k or not?\n120+ upvotes\n.\n80+ comments · 2 weeks ago\nr/personalfinance\nReddit",
+     "url": "https://www.reddit.com/r/personalfinance/comments/1xugld5/how_does_my_employer_401k_match_compare/"
+    },
+    {
+     "domain": "facebook.com",
+     "position": 29,
+     "title": "What is a 401k match and how does it work\n1 month ago\nFacebook",
+     "url": "https://www.facebook.com/61593876053053/posts/the-401k-match-dont-leave-free-money-on-the-table-if-your-employer-offers-a-401k/122121247557462535/"
+    },
+    {
+     "domain": "instagram.com",
+     "position": 30,
+     "title": "0:58\n3% match on a $100K salary = $3,000 a year from your employer 💰 But here’s what most people miss 👇 • You only get that $3,000 if you also contribute 3% • It’s not profit. Over 2 years, half of the $12,000 comes from your own paycheck • It may not be fully yours yet. Many plans have a vesting schedule, so if you leave early, you could lose some or all of your employer’s contribution Before you accept an offer or switch jobs, check 3 things: 1️⃣ The match formula (100% up to 3% is not the same as 50% up to 6%) 2️⃣ How much you need to put in to get the full match 3️⃣ The vesting schedule 📌 Save this for your next offer letter. What does your employer match? Tell me in the comments 👇 ⚠️ Disclaimer: This is for educational purposes only and is not financial, tax or legal advice. The numbers are a simplified example and don’t include investment gains, losses or fees. Every 401(k) plan is different, so check your plan’s Summary Plan Description, or talk to HR or a licensed financial pro\n80+ likes · 2 weeks ago\nsrirams_chronicles · Instagram\nTech & AI career tips",
+     "url": "https://www.instagram.com/reel/DfoCUyIg2ws/"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 31,
+     "title": "Why Your 401(k) Match Matters So MuchYouTube·The Money Guy Show·Oct 26, 2026",
+     "url": "https://www.youtube.com/shorts/rs8wVXRYsmw"
+    },
+    {
+     "domain": "facebook.com",
+     "position": 32,
+     "title": "Brennan Valeski\n1 month ago\nBrennan Valeski\nFacebook",
+     "url": "https://www.facebook.com/photo.php?fbid=1117296867361819&set=a.1067196602371846&type=3"
+    },
+    {
+     "domain": "facebook.com",
+     "position": 33,
+     "title": "0:56\nWhy Your 401(k) Match Matters So Much From \"The Truth About Starting a New Career in Your 30s\"\n180+ reactions · 1 month ago\nthemoneyguyshow · Facebook\nFiduciary financial advisors",
+     "url": "https://www.facebook.com/themoneyguyshow/posts/why-your-401k-match-matters-so-much-from-the-truth-about-starting-a-new-career-i/1785065426641289/"
+    },
+    {
+     "domain": "instagram.com",
+     "position": 34,
+     "title": "0:52\nyour job’s 401(k) match only shows up if you put in enough to get it. at 5% vs 2%, that’s 1,500 dollars a year you never see. ask about vesting too, some matches take a few years to fully be yours. if you’re a saver and investing still feels scary, comment MATCH\n4 weeks ago\npricelesstay · Instagram\nGen Z personal finance expert",
+     "url": "https://www.instagram.com/reel/DfVpBzsB3L6/"
+    },
+    {
+     "domain": "facebook.com",
+     "position": 35,
+     "title": "How does your 401k employer match work\n1 month ago\nFacebook",
+     "url": "https://www.facebook.com/61558382640434/posts/do-you-know-how-much-your-employer-contributes-to-your-401kmany-employers-contri/122246642114279421/"
+    },
+    {
+     "domain": "facebook.com",
+     "position": 36,
+     "title": "Understanding 401k and employer match with Sootchy Learn\n3 weeks ago\nFacebook",
+     "url": "https://www.facebook.com/61550827301429/posts/heres-a-look-inside-one-of-our-lessons-understanding-your-401k-and-employer-matc/122324422466027576/"
+    },
+    {
+     "domain": "instagram.com",
+     "position": 37,
+     "title": "1:02\nIt’s not the wrong stock. It’s not timing the market. It’s not contributing enough to your 401(k) to get your full employer match. Example: you make $80,000 a year and your employer matches 50% of what you put in, up to 6% of your salary. You put in $4,800. Your employer adds $2,400. That’s free money. Miss that $2,400 every year for 30 years, and at an 8% annual return it could have grown to about $270,000. Only $72,000 of that is the match itself. The rest is growth you never got. That’s the opportunity cost. Do this today: 1. Log into your benefits portal 2. Check your contribution rate 3. Contribute enough to get the full match Check your employer’s matching policy and contribution requirements, and drop any questions in the comments. Earn more? The same math on a $200K salary is about $680K. Self-employed with no match? Look into a Solo 401(k). Send this to a coworker who’s leaving free money on the table. Hypothetical example. Returns are not guaranteed. Not financial ad\n10+ likes · 1 month ago\nthebriandecker · Instagram\nInvestor",
+     "url": "https://www.instagram.com/reel/Deb_mWgxbUk/"
+    },
+    {
+     "domain": "empower.com",
+     "position": 38,
+     "title": "What is 401(k) matching & how does it work?\n\nEmpower\nhttps://www.empower.com › the-currency › how-does-4...",
+     "url": "https://www.empower.com/the-currency/work/how-does-401k-matching-work"
+    },
+    {
+     "domain": "linkedin.com",
+     "position": 39,
+     "title": "How does 401(k) matching work? | Empower by Empower on LinkedIn. Play on LinkedIn. 0:08",
+     "url": "https://www.linkedin.com/posts/empower_how-does-401k-matching-work-activity-7398854465602306048-Kh65"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 40,
+     "title": "If You Have A Job with 401k Matching Watch This\nYouTube · Mark J Kohler",
+     "url": "https://www.youtube.com/shorts/-d6Oxy2AQL8?vl=en"
+    },
+    {
+     "domain": "facebook.com",
+     "position": 41,
+     "title": "Is your employer offering a 401 (k) match? If so, you could be ... by Vanguard on Facebook. Play on Facebook. 0:34",
+     "url": "https://www.facebook.com/Vanguard/videos/is-your-employer-offering-a-401-k-match-if-so-you-could-be-leaving-money-on-the/1423357945479633/"
+    },
+    {
+     "domain": "tiktok.com",
+     "position": 42,
+     "title": "Is it 401 (ok)? | is 405 real by chadandjt on TikTok. Play on TikTok. 2:14",
+     "url": "https://www.tiktok.com/@chadandjt/video/7713659769671781646"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 43,
+     "title": "How The 401(k) Free Money Match Works ...\nYouTube · District Capital",
+     "url": "https://www.youtube.com/shorts/bH5ELk5tDNk"
+    },
+    {
+     "domain": "instagram.com",
+     "position": 44,
+     "title": "A 401(k) “match” is an amount of money your employer ... by Michael Johnson Legal | Physician Employment Contracts on Instagram. Play on Instagram. 1:27",
+     "url": "https://www.instagram.com/reel/C1KOuI-uNk8/"
+    },
+    {
+     "domain": "facebook.com",
+     "position": 45,
+     "title": "Are you taking full advantage of your employer match benefit ... by Ameritas on Facebook. Play on Facebook. 0:58",
+     "url": "https://www.facebook.com/ameritas/videos/what-is-an-employer-match/2872466376389250/"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 46,
+     "title": "The Truth: Why Companies Really Offer a 401(k) Match\nYouTube · The Money Guy Show",
+     "url": "https://www.youtube.com/shorts/BTuOTglj4_0"
     },
     {
      "domain": "raisin.com",
-     "position": 8,
-     "title": "Raisin",
+     "position": 47,
+     "title": "How Does a 401(k) Employer Match Work?\n\nRaisin\nhttps://www.raisin.com › Home › Retirement",
      "url": "https://www.raisin.com/en-us/retirement/401k-match/"
     },
     {
-     "domain": "northwesternmutual.com",
-     "position": 9,
-     "title": "401(k) Employer Match: How It Works | Northwestern Mutual",
-     "url": "https://www.northwesternmutual.com/life-and-money/how-does-a-401k-employer-match-work/"
+     "domain": "raisin.com",
+     "position": 48,
+     "title": "Read more",
+     "url": "https://www.raisin.com/en-us/retirement/401k-match/#:~:text=A%20401(k)%20match%20is%20an,up%20to%20a%20predefined%20limit."
     }
    ],
    "query": "what is a 401k match",
@@ -2634,24 +2612,6 @@
      "position": 1,
      "title": "NerdWallet",
      "url": "https://www.nerdwallet.com/mortgages/calculators/how-much-house-can-i-afford"
-    },
-    {
-     "domain": "rocketmortgage.com",
-     "position": 2,
-     "title": "Rocket Mortgage",
-     "url": "https://www.rocketmortgage.com/calculators/home-affordability-calculator"
-    },
-    {
-     "domain": "zillow.com",
-     "position": 3,
-     "title": "Zillow",
-     "url": "https://www.zillow.com/mortgage-calculator/house-affordability/"
-    },
-    {
-     "domain": "cnn.com",
-     "position": 4,
-     "title": "CNN",
-     "url": "https://www.cnn.com/business/calculators/house-affordability-calculator"
     }
    ],
    "query": "how much house can i afford",
@@ -2660,58 +2620,46 @@
   {
    "citations": [
     {
-     "domain": "reddit.com",
-     "position": 1,
-     "title": "Can someone explain Balance Transfer Credit Cards to me please?",
-     "url": "https://www.reddit.com/r/CreditCards/comments/1as2t7g/can_someone_explain_balance_transfer_credit_cards/"
-    },
-    {
      "domain": "bettermoneyhabits.bankofamerica.com",
-     "position": 2,
-     "title": "What is a Balance Transfer & How Does it Work?",
+     "position": 1,
+     "title": "Better Money Habits",
      "url": "https://bettermoneyhabits.bankofamerica.com/en/debt/how-do-balance-transfers-work"
     },
     {
-     "domain": "td.com",
-     "position": 3,
-     "title": "What is a Balance Transfer Credit Card | TD Bank",
-     "url": "https://www.td.com/us/en/personal-banking/learning/borrowing-credit/what-is-a-balance-transfer-credit-card"
-    },
-    {
      "domain": "mastercard.com",
-     "position": 4,
+     "position": 2,
      "title": "Mastercard",
      "url": "https://www.mastercard.com/us/en/personal/find-a-card/credit-card/categories/balance-transfers.html"
     },
     {
      "domain": "53.com",
-     "position": 5,
+     "position": 3,
      "title": "Fifth Third Bank",
      "url": "https://www.53.com/content/fifth-third/en/financial-insights/personal/credit-cards/when-does-a-credit-card-balance-transfer-make-sense.html"
     },
     {
      "domain": "instagram.com",
-     "position": 6,
+     "position": 4,
      "title": "Instagram · Jean Chatzky",
      "url": "https://www.instagram.com/reel/DOqi1kcDQBx/?hl=en"
+    },
+    {
+     "domain": "td.com",
+     "position": 5,
+     "title": "TD Bank's balance transfer card overview",
+     "url": "https://www.td.com/us/en/personal-banking/learning/borrowing-credit/what-is-a-balance-transfer-credit-card"
+    },
+    {
+     "domain": "reddit.com",
+     "position": 6,
+     "title": "Reddit",
+     "url": "https://www.reddit.com/r/CreditCards/comments/1as2t7g/can_someone_explain_balance_transfer_credit_cards/"
     },
     {
      "domain": "creditcards.wellsfargo.com",
      "position": 7,
      "title": "wellsfargo.com",
      "url": "https://creditcards.wellsfargo.com/balance-transfer-credit-cards/"
-    },
-    {
-     "domain": "citizensbank.com",
-     "position": 8,
-     "title": "What's a Balance Transfer Credit Card? - Citizens Bank",
-     "url": "https://www.citizensbank.com/learning/what-is-a-balance-transfer-credit-card.aspx"
-    },
-    {
-     "domain": "pnc.com",
-     "position": 9,
-     "title": "What is a Balance Transfer and How Do They Work? | PNC Insights",
-     "url": "https://www.pnc.com/insights/personal-finance/spend/when-to-consider-a-balance-transfer.html"
     }
    ],
    "query": "what is a balance transfer credit card",
@@ -2720,22 +2668,22 @@
   {
    "citations": [
     {
-     "domain": "bankofamerica.com",
+     "domain": "wellsfargo.com",
      "position": 1,
-     "title": "Bank Accounts - Open a Bank of America Account Online Today",
-     "url": "https://www.bankofamerica.com/deposits/bank-accounts/"
+     "title": "Wells Fargo",
+     "url": "https://www.wellsfargo.com/checking/"
     },
     {
      "domain": "pnc.com",
      "position": 2,
-     "title": "Open a Checking Account Online - PNC Bank",
+     "title": "PNC Bank",
      "url": "https://www.pnc.com/en/personal-banking/banking/checking.html"
     },
     {
-     "domain": "wellsfargo.com",
+     "domain": "bankofamerica.com",
      "position": 3,
-     "title": "Apply & Open a Checking Account Online Today | Wells Fargo",
-     "url": "https://www.wellsfargo.com/checking/"
+     "title": "Bank of America",
+     "url": "https://www.bankofamerica.com/deposits/bank-accounts/"
     },
     {
      "domain": "citizensbank.com",
@@ -2772,24 +2720,6 @@
      "position": 9,
      "title": "United Bank",
      "url": "https://www.bankwithunited.com/personal-banking/personal-checking/open-free-checking.html"
-    },
-    {
-     "domain": "bankrate.com",
-     "position": 10,
-     "title": "How To Open A Bank Account Online | Bankrate",
-     "url": "https://www.bankrate.com/banking/how-to-open-a-bank-account-online/"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 11,
-     "title": "How to Open Bank of America Checking Account Online, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=2e-BVgMqryo&t=1"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 12,
-     "title": "How to Set Up an Online Checking Account in 5 Steps | Discover, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=_q5GZoF55nU&t=2"
     }
    ],
    "query": "how to open a bank account online",
@@ -2854,32 +2784,32 @@
     {
      "domain": "usbank.com",
      "position": 1,
-     "title": "How does a home equity loan work? | U.S. Bank",
+     "title": "U.S. Bank",
      "url": "https://www.usbank.com/home-loans/home-equity/how-home-equity-loans-work.html"
     },
     {
-     "domain": "ndbf.nebraska.gov",
-     "position": 2,
-     "title": "Home Equity Loans: What Are They and How Do They Work?",
-     "url": "https://ndbf.nebraska.gov/home-equity-loans-what-are-they-and-how-do-they-work"
-    },
-    {
-     "domain": "consumer.ftc.gov",
-     "position": 3,
-     "title": "Home Equity Loans and Home Equity Lines of Credit | Consumer Advice",
-     "url": "https://consumer.ftc.gov/articles/home-equity-loans-and-home-equity-lines-credit"
-    },
-    {
      "domain": "iccu.com",
-     "position": 4,
+     "position": 2,
      "title": "ICCU",
      "url": "https://www.iccu.com/blog/financial-education/how-home-equity-works-and-how-to-spend-it/"
     },
     {
+     "domain": "ndbf.nebraska.gov",
+     "position": 3,
+     "title": "Nebraska Banking and Finance (.gov)",
+     "url": "https://ndbf.nebraska.gov/home-equity-loans-what-are-they-and-how-do-they-work"
+    },
+    {
      "domain": "youtube.com",
-     "position": 5,
+     "position": 4,
      "title": "YouTube · PENNYMAC",
      "url": "https://www.youtube.com/watch?v=5uLbZxsu2O4&t=29"
+    },
+    {
+     "domain": "consumer.ftc.gov",
+     "position": 5,
+     "title": "Consumer Advice | Federal Trade Commission (.gov)",
+     "url": "https://consumer.ftc.gov/articles/home-equity-loans-and-home-equity-lines-credit"
     },
     {
      "domain": "equifax.com",
@@ -2892,18 +2822,6 @@
      "position": 7,
      "title": "www.capitalbank.com",
      "url": "https://www.capitalbank.com/what-is-a-home-equity-loan-everything-you-need-to-know/"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 8,
-     "title": "How Does a Home Equity Loan Work? HELOCs Explained, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=6DMYc8oGx8s&t=70"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 9,
-     "title": "How to Get a Home Equity Loan: Step-by-Step Process Explained, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=qgYAlVvlEEg&t=8"
     }
    ],
    "query": "how does a home equity loan work",
@@ -2936,40 +2854,46 @@
      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-products/mutual-funds-and-exchange-traded-4"
     },
     {
-     "domain": "chase.com",
+     "domain": "newyorklife.com",
      "position": 5,
+     "title": "New York Life Insurance",
+     "url": "https://www.newyorklife.com/articles/what-are-index-funds-and-how-to-invest"
+    },
+    {
+     "domain": "stash.com",
+     "position": 6,
+     "title": "Stash",
+     "url": "https://www.stash.com/learn/index-funds-complete-guide"
+    },
+    {
+     "domain": "chase.com",
+     "position": 7,
      "title": "Chase Bank",
      "url": "https://www.chase.com/personal/investments/learning-and-insights/article/what-is-an-index-fund"
     },
     {
-     "domain": "youtube.com",
-     "position": 6,
-     "title": "YouTube · Vanguard",
-     "url": "https://www.youtube.com/shorts/bDcv9jbk9a4"
-    },
-    {
-     "domain": "flexfunds.com",
-     "position": 7,
-     "title": "FlexFunds",
-     "url": "https://flexfunds.com/flexfunds/what-are-index-funds-and-why-invest-in-them/"
-    },
-    {
-     "domain": "youtube.com",
+     "domain": "smartasset.com",
      "position": 8,
-     "title": "Investing in Index Funds: Step by Step Guide for Beginners, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=1h0fFwAVnek&t=25"
+     "title": "What Is an Index Fund and How Do They Work? - SmartAsset.com",
+     "url": "https://smartasset.com/investing/what-is-an-index-fund"
     },
     {
-     "domain": "blackrock.com",
+     "domain": "youtube.com",
      "position": 9,
-     "title": "What are index funds? | iShares - BlackRock",
-     "url": "https://www.blackrock.com/sg/en/ishares/education/index-etfs"
+     "title": "What Is An Index Fund, and How Does It Work? (Explained Clearly) - S&P 500, Video, watch on YouTube",
+     "url": "https://www.youtube.com/watch?v=6fWZ2auh5Ig&t=13"
     },
     {
-     "domain": "newyorklife.com",
+     "domain": "youtube.com",
      "position": 10,
-     "title": "What are Index Funds and How to Invest in Them? | New York Life",
-     "url": "https://www.newyorklife.com/articles/what-are-index-funds-and-how-to-invest"
+     "title": "What Are Index Funds?, Video, watch on YouTube",
+     "url": "https://www.youtube.com/watch?v=qO3v3F31Vow"
+    },
+    {
+     "domain": "stonex.com",
+     "position": 11,
+     "title": "What are index funds? Definition and examples | StoneX US",
+     "url": "https://www.stonex.com/en-us/business/financial-glossary/index-funds/"
     }
    ],
    "query": "what is an index fund",
@@ -2978,34 +2902,34 @@
   {
    "citations": [
     {
-     "domain": "experian.com",
-     "position": 1,
-     "title": "Experian Boost - Improve Your Credit Scores for Free",
-     "url": "https://www.experian.com/credit/score-boost/"
-    },
-    {
      "domain": "equifax.com",
-     "position": 2,
-     "title": "How to Raise Your Credit Scores Fast | Equifax",
+     "position": 1,
+     "title": "Equifax",
      "url": "https://www.equifax.com/personal/education/credit/score/articles/-/learn/raise-credit-scores-fast/"
     },
     {
      "domain": "chase.com",
-     "position": 3,
-     "title": "How to Quickly Improve Your Credit Score | Chase",
+     "position": 2,
+     "title": "Chase Bank",
      "url": "https://www.chase.com/personal/credit-cards/education/credit-score/how-to-improve-your-credit-score-fast"
     },
     {
      "domain": "youtube.com",
-     "position": 4,
+     "position": 3,
      "title": "YouTube · Naam Wynn",
      "url": "https://www.youtube.com/watch?v=JQCsiMPBQ-g&t=41"
     },
     {
      "domain": "aba.com",
-     "position": 5,
+     "position": 4,
      "title": "American Bankers Association (ABA)",
      "url": "https://www.aba.com/advocacy/community-programs/consumer-resources/calculators/improving-your-credit-score"
+    },
+    {
+     "domain": "experian.com",
+     "position": 5,
+     "title": "Experian Boost",
+     "url": "https://www.experian.com/credit/score-boost/"
     },
     {
      "domain": "td.com",
@@ -3024,24 +2948,6 @@
      "position": 8,
      "title": "YouTube · John Liang",
      "url": "https://www.youtube.com/watch?v=4u12CaxvQN4"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 9,
-     "title": "How to Raise Your Credit Score Fast, Video, watch on YouTube",
-     "url": "https://www.youtube.com/shorts/nyTwK3gMw98"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 10,
-     "title": "Do THIS to Increase Your Credit Score FAST (2026), Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=QUpwPE9C-c8&t=61"
-    },
-    {
-     "domain": "usa.gov",
-     "position": 11,
-     "title": "Understand, get, and improve your credit score",
-     "url": "https://www.usa.gov/credit-score"
     }
    ],
    "query": "how to improve credit score fast",
@@ -3052,38 +2958,38 @@
     {
      "domain": "consumerfinance.gov",
      "position": 1,
-     "title": "What is a money market account? | Consumer Financial Protection Bureau",
+     "title": "Consumer Financial Protection Bureau (.gov)",
      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-a-money-market-account-en-1007/"
     },
     {
      "domain": "citizensbank.com",
      "position": 2,
-     "title": "What Is a Money Market Account? | Citizens",
+     "title": "Citizens Bank",
      "url": "https://www.citizensbank.com/learning/what-is-a-money-market-account.aspx"
     },
     {
-     "domain": "reddit.com",
-     "position": 3,
-     "title": "Can someone please explain Money Market Accounts? - Reddit",
-     "url": "https://www.reddit.com/r/personalfinance/comments/iy0m2t/can_someone_please_explain_money_market_accounts/"
-    },
-    {
      "domain": "usbank.com",
-     "position": 4,
+     "position": 3,
      "title": "U.S. Bank",
      "url": "https://www.usbank.com/financial-education/save/what-is-a-money-market-account.html"
     },
     {
      "domain": "pnc.com",
-     "position": 5,
+     "position": 4,
      "title": "PNC Bank",
      "url": "https://www.pnc.com/insights/personal-finance/save/what-is-a-money-market-account.html"
     },
     {
      "domain": "youtube.com",
-     "position": 6,
+     "position": 5,
      "title": "YouTube · Experian",
      "url": "https://www.youtube.com/watch?v=2oA6TLSbV0A"
+    },
+    {
+     "domain": "reddit.com",
+     "position": 6,
+     "title": "Reddit",
+     "url": "https://www.reddit.com/r/personalfinance/comments/iy0m2t/can_someone_please_explain_money_market_accounts/"
     }
    ],
    "query": "what is a money market account",
@@ -3092,34 +2998,34 @@
   {
    "citations": [
     {
-     "domain": "td.com",
-     "position": 1,
-     "title": "How Do Personal Loans Work? | TD Bank",
-     "url": "https://www.td.com/us/en/personal-banking/learning/money-management/how-do-personal-loans-work"
-    },
-    {
      "domain": "onemainfinancial.com",
-     "position": 2,
-     "title": "What's a Personal Loan, and How Does It Work? - OneMain Financial",
+     "position": 1,
+     "title": "OneMain Financial",
      "url": "https://www.onemainfinancial.com/personal-loans/resources/what-is-a-personal-loan"
     },
     {
-     "domain": "experian.com",
-     "position": 3,
-     "title": "What Is a Personal Loan? How It Works",
-     "url": "https://www.experian.com/blogs/ask-experian/what-is-a-personal-loan/"
+     "domain": "td.com",
+     "position": 2,
+     "title": "TD Bank",
+     "url": "https://www.td.com/us/en/personal-banking/learning/money-management/how-do-personal-loans-work"
     },
     {
      "domain": "youtube.com",
-     "position": 4,
+     "position": 3,
      "title": "YouTube · Keystone Financial Academy",
      "url": "https://www.youtube.com/watch?v=4_HK6_S49uU&t=10"
     },
     {
      "domain": "cnbc.com",
-     "position": 5,
+     "position": 4,
      "title": "CNBC",
      "url": "https://www.cnbc.com/select/what-is-a-personal-loan/"
+    },
+    {
+     "domain": "experian.com",
+     "position": 5,
+     "title": "Experian",
+     "url": "https://www.experian.com/blogs/ask-experian/what-is-a-personal-loan/"
     },
     {
      "domain": "ncoa.org",
@@ -3132,36 +3038,6 @@
      "position": 7,
      "title": "Forbes",
      "url": "https://www.forbes.com/advisor/personal-loans/how-do-personal-loans-work/"
-    },
-    {
-     "domain": "investopedia.com",
-     "position": 8,
-     "title": "Personal Loans Explained: Definitions and Uses - Investopedia",
-     "url": "https://www.investopedia.com/personal-loan-5076027"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 9,
-     "title": "Ultimate Guide To Personal Loans In 2026 | NerdWallet, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=VJCYNsqqXNY&t=33"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 10,
-     "title": "How and Where To Get A Personal Loan | NerdWallet, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=5DPl0L30Y60&t=27"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 11,
-     "title": "Personal Loans Explained How They Work, Rates, and How To Qualify, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=zJSxpiDWwcg&t=41"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 12,
-     "title": "Pros and Cons of Personal Loans | NerdWallet, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=gqiWUyYSnx0"
     }
    ],
    "query": "how do personal loans work",
@@ -3230,34 +3106,40 @@
   {
    "citations": [
     {
-     "domain": "reddit.com",
-     "position": 1,
-     "title": "How much do we need to save for retirement? All of the calculators ...",
-     "url": "https://www.reddit.com/r/personalfinance/comments/1hmvlfx/how_much_do_we_need_to_save_for_retirement_all_of/"
-    },
-    {
      "domain": "fidelity.com",
-     "position": 2,
-     "title": "How much do I need to retire? | Fidelity",
+     "position": 1,
+     "title": "Fidelity Investments",
      "url": "https://www.fidelity.com/viewpoints/retirement/how-much-do-i-need-to-retire"
     },
     {
-     "domain": "fidelity.com",
+     "domain": "reddit.com",
+     "position": 2,
+     "title": "Reddit r/personalfinance",
+     "url": "https://www.reddit.com/r/personalfinance/comments/1hmvlfx/how_much_do_we_need_to_save_for_retirement_all_of/"
+    },
+    {
+     "domain": "experian.com",
      "position": 3,
-     "title": "How much money should I save each year for retirement? | Fidelity",
-     "url": "https://www.fidelity.com/viewpoints/retirement/how-much-money-should-I-save"
+     "title": "Experian",
+     "url": "https://www.experian.com/blogs/ask-experian/retirement-savings-by-age/"
     },
     {
-     "domain": "thepeoples.com",
+     "domain": "troweprice.com",
      "position": 4,
-     "title": "The Peoples Bank",
-     "url": "https://www.thepeoples.com/how-much-do-i-need-to-save-for-retirement"
+     "title": "T. Rowe Price",
+     "url": "https://www.troweprice.com/personal-investing/resources/insights/youre-age-35-50-or-60-how-much-should-you-have-by-now.html"
     },
     {
-     "domain": "tha.org",
+     "domain": "milliman.com",
      "position": 5,
-     "title": "How Much Should I Save for Retirement",
-     "url": "https://www.tha.org/blog/how-much-should-i-save-for-retirement/"
+     "title": "Milliman",
+     "url": "https://www.milliman.com/en/insight/how-much-should-high-earners-save-retirement"
+    },
+    {
+     "domain": "nerdwallet.com",
+     "position": 6,
+     "title": "NerdWallet Retirement Calculator",
+     "url": "https://www.nerdwallet.com/investing/calculators/retirement-calculator"
     }
    ],
    "query": "how much should i save for retirement",
@@ -3268,56 +3150,38 @@
     {
      "domain": "fdic.gov",
      "position": 1,
-     "title": "Understanding Deposit Insurance | FDIC.gov",
+     "title": "Federal Deposit Insurance Corporation (FDIC) (.gov)",
      "url": "https://www.fdic.gov/resources/deposit-insurance/understanding-deposit-insurance"
     },
     {
      "domain": "fdic.gov",
      "position": 2,
-     "title": "Deposit Insurance FAQs | FDIC.gov",
+     "title": "Federal Deposit Insurance Corporation (FDIC) (.gov)",
      "url": "https://www.fdic.gov/resources/deposit-insurance/faq"
     },
     {
-     "domain": "fdic.gov",
-     "position": 3,
-     "title": "Deposit Insurance | FDIC.gov",
-     "url": "https://www.fdic.gov/resources/deposit-insurance"
-    },
-    {
      "domain": "schwab.com",
-     "position": 4,
+     "position": 3,
      "title": "Charles Schwab",
      "url": "https://www.schwab.com/learn/story/what-is-fdic-insurance-limits-and-more"
     },
     {
      "domain": "investor.vanguard.com",
-     "position": 5,
+     "position": 4,
      "title": "Vanguard",
      "url": "https://investor.vanguard.com/investor-resources-education/article/how-does-fdic-insurance-work"
     },
     {
      "domain": "usbank.com",
-     "position": 6,
+     "position": 5,
      "title": "U.S. Bank",
      "url": "https://www.usbank.com/financial-education/secure/what-does-fdic-mean.html"
     },
     {
-     "domain": "totalbank.com",
-     "position": 7,
-     "title": "FDIC Insurance Information",
-     "url": "https://www.totalbank.com/resources/fdic-insurance-information"
-    },
-    {
-     "domain": "texasfirst.bank",
-     "position": 8,
-     "title": "What It Means To Be 'FDIC Insured' and Why It Matters - Texas First Bank",
-     "url": "https://texasfirst.bank/news-and-resources/fdic-insurance/"
-    },
-    {
      "domain": "fdic.gov",
-     "position": 9,
-     "title": "FDIC: Federal Deposit Insurance Corporation",
-     "url": "https://www.fdic.gov/"
+     "position": 6,
+     "title": "FDIC Deposit Insurance",
+     "url": "https://www.fdic.gov/resources/deposit-insurance"
     }
    ],
    "query": "what is fdic insurance",
@@ -3328,56 +3192,56 @@
     {
      "domain": "files.consumerfinance.gov",
      "position": 1,
-     "title": "How to find the best credit card for you - files.consumerfinance.gov.",
+     "title": "Consumer Financial Protection Bureau",
      "url": "https://files.consumerfinance.gov/f/documents/cfpb_adult-fin-ed_how-to-find-the-best-credit-card.pdf"
     },
     {
      "domain": "nerdwallet.com",
      "position": 2,
-     "title": "Choosing a Credit Card - NerdWallet",
-     "url": "https://www.nerdwallet.com/credit-cards/hubs/choosing-a-credit-card"
+     "title": "NerdWallet",
+     "url": "https://www.nerdwallet.com/credit-cards/learn/how-to-pick-the-best-credit-card-for-you-4-easy-steps"
     },
     {
-     "domain": "hefcu.com",
+     "domain": "principal.com",
      "position": 3,
-     "title": "How To Choose the Right Credit Card for Your Spending Habits | HEFCU",
-     "url": "https://www.hefcu.com/blog/how-to-choose-the-right-credit-card-for-your-spending-habits"
+     "title": "Principal",
+     "url": "https://www.principal.com/individuals/learn/how-to-choose-good-first-credit-card"
     },
     {
-     "domain": "finance.aaa.com",
+     "domain": "experian.com",
      "position": 4,
-     "title": "AAA",
-     "url": "https://finance.aaa.com/articles/how-to-choose-a-credit-card-and-what-to-look-for-before-you-apply"
+     "title": "Experian",
+     "url": "https://www.experian.com/blogs/ask-experian/what-credit-card-should-i-get/"
     },
     {
      "domain": "youtube.com",
      "position": 5,
-     "title": "YouTube · Hearst Television",
-     "url": "https://www.youtube.com/watch?v=9BMWrd0fOpY&t=34"
+     "title": "YouTube · Naam Wynn",
+     "url": "https://www.youtube.com/watch?v=810do8aMTCA"
     },
     {
      "domain": "facebook.com",
      "position": 6,
-     "title": "Facebook · Mission Fed Credit Union",
-     "url": "https://www.facebook.com/missionfedcu/posts/comparing-credit-cards-can-get-confusing-fast-eds-reminder-look-at-the-fees-and-/1496257772600896/"
+     "title": "Facebook · KETV NewsWatch 7",
+     "url": "https://www.facebook.com/ketv7/videos/picking-your-first-credit-card-can-be-complicated-heres-a-rundown-of-the-differe/1570175334067706/"
     },
     {
-     "domain": "navyfederal.org",
+     "domain": "hefcu.com",
      "position": 7,
-     "title": "Navy Federal Credit Union",
-     "url": "https://www.navyfederal.org/makingcents/credit-debt/best-first-credit-card.html"
+     "title": "HEFCU",
+     "url": "https://www.hefcu.com/blog/how-to-choose-the-right-credit-card-for-your-spending-habits"
     },
     {
      "domain": "youtube.com",
      "position": 8,
-     "title": "How to Pick the Right Credit Card for You (Beginner Guide), Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=gPWHXKSC6UU&t=63"
+     "title": "YouTube · Hearst Television",
+     "url": "https://www.youtube.com/watch?v=9BMWrd0fOpY&t=34"
     },
     {
-     "domain": "efcu.org",
+     "domain": "reddit.com",
      "position": 9,
-     "title": "How to Choose the Right Credit Card for Your Financial Goals",
-     "url": "https://efcu.org/blog/how-to-choose-the-right-credit-card-for-your-financial-goals"
+     "title": "Reddit · r/MoneyDiariesACTIVE",
+     "url": "https://www.reddit.com/r/MoneyDiariesACTIVE/comments/1dqom8x/how_do_i_choose_a_credit_card/"
     }
    ],
    "query": "how to choose a credit card",
@@ -3386,10 +3250,34 @@
   {
    "citations": [
     {
-     "domain": "pnc.com",
+     "domain": "consumerfinance.gov",
      "position": 1,
+     "title": "Consumer Financial Protection Bureau (.gov)",
+     "url": "https://www.consumerfinance.gov/archive/blog/understanding-overdraft-opt-choice/"
+    },
+    {
+     "domain": "pnc.com",
+     "position": 2,
      "title": "PNC Bank",
      "url": "https://www.pnc.com/insights/personal-finance/spend/what-are-overdraft-fees.html"
+    },
+    {
+     "domain": "wellsfargo.com",
+     "position": 3,
+     "title": "wellsfargo.com",
+     "url": "https://www.wellsfargo.com/checking/overdraft-services/"
+    },
+    {
+     "domain": "chase.com",
+     "position": 4,
+     "title": "Chase Bank",
+     "url": "https://www.chase.com/personal/banking/education/basics/overdraft-fees"
+    },
+    {
+     "domain": "fdic.gov",
+     "position": 5,
+     "title": "Federal Deposit Insurance Corporation (FDIC) (.gov)",
+     "url": "https://www.fdic.gov/consumer-resource-center/2021-12/overdraft-and-account-fees"
     }
    ],
    "query": "what is a checking account overdraft fee",
@@ -3404,16 +3292,16 @@
      "url": "https://www.investor.gov/additional-resources/information/youth/teachers-classroom-resources/what-compound-interest"
     },
     {
-     "domain": "consumerfinance.gov",
+     "domain": "stlouisfed.org",
      "position": 2,
-     "title": "How does compound interest work? | Consumer Financial Protection ...",
-     "url": "https://www.consumerfinance.gov/ask-cfpb/how-does-compound-interest-work-en-1683/"
+     "title": "How Compound Interest Works & How to Estimate It",
+     "url": "https://www.stlouisfed.org/open-vault/2018/september/how-compound-interest-works"
     },
     {
-     "domain": "youtube.com",
+     "domain": "consumerfinance.gov",
      "position": 3,
-     "title": "Understanding the Compound Interest Formula (How and Why it ..., Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=rK0zMIZ3474"
+     "title": "How does compound interest work? | Consumer Financial Protection ...",
+     "url": "https://www.consumerfinance.gov/ask-cfpb/how-does-compound-interest-work-en-1683/"
     },
     {
      "domain": "fidelity.com",
@@ -3430,14 +3318,14 @@
     {
      "domain": "youtube.com",
      "position": 6,
-     "title": "YouTube · Practical Personal Finance",
-     "url": "https://www.youtube.com/watch?v=IKV8vfqtbhA"
+     "title": "YouTube · Mario's Math Tutoring",
+     "url": "https://www.youtube.com/watch?v=rK0zMIZ3474"
     },
     {
-     "domain": "harvardfcu.org",
+     "domain": "youtube.com",
      "position": 7,
-     "title": "Harvard Federal Credit Union",
-     "url": "https://harvardfcu.org/blog/what-is-compound-interest/"
+     "title": "YouTube · Karlly Feng",
+     "url": "https://www.youtube.com/watch?v=xyxqlLq47ow"
     },
     {
      "domain": "youtube.com",
@@ -3448,7 +3336,7 @@
     {
      "domain": "youtube.com",
      "position": 9,
-     "title": "Compound Interest Explained | NerdWallet, Video, watch on YouTube",
+     "title": "",
      "url": "https://www.youtube.com/watch?v=WgVPgNFgrAo"
     },
     {
@@ -3456,6 +3344,18 @@
      "position": 10,
      "title": "What Is Compound Interest? How It Works & Why It Matters",
      "url": "https://www.myfsbonline.com/education/financial-wellness/what-is-compound-interest"
+    },
+    {
+     "domain": "facebook.com",
+     "position": 11,
+     "title": "What is compound growth? 🤔 Put simply ..., Video, watch on Facebook",
+     "url": "https://www.facebook.com/RoyalLondonMutual/videos/what-is-compound-growth-put-simply-compound-growth-is-growth-on-top-of-growth-wh/1645794290285020/"
+    },
+    {
+     "domain": "harvardfcu.org",
+     "position": 12,
+     "title": "What Is Compound Interest?",
+     "url": "https://harvardfcu.org/blog/what-is-compound-interest/"
     }
    ],
    "query": "how does compound interest work",
@@ -3466,62 +3366,32 @@
     {
      "domain": "consumerfinance.gov",
      "position": 1,
-     "title": "What is the difference between a Home Equity Loan and a Home Equity Line of Credit (HELOC)? | Consumer Financial Protection Bureau",
+     "title": "Consumer Financial Protection Bureau (.gov)",
      "url": "https://www.consumerfinance.gov/ask-cfpb/what-is-the-difference-between-a-home-equity-loan-and-a-home-equity-line-of-credit-heloc-en-247/"
     },
     {
-     "domain": "reddit.com",
-     "position": 2,
-     "title": "Can someone explain a HELOC like I'm 5? : r/personalfinance - Reddit",
-     "url": "https://www.reddit.com/r/personalfinance/comments/1gbwhwp/can_someone_explain_a_heloc_like_im_5/"
-    },
-    {
      "domain": "onlinebanking.53.com",
-     "position": 3,
-     "title": "What is a HELOC and How Does it Work? | Fifth Third Bank",
+     "position": 2,
+     "title": "Fifth Third Bank",
      "url": "https://onlinebanking.53.com/content/fifth-third/en/financial-insights/personal/home-ownership/what-is-a-home-equity-line-of-credit.html"
     },
     {
      "domain": "bankofamerica.com",
-     "position": 4,
+     "position": 3,
      "title": "Bank of America",
      "url": "https://www.bankofamerica.com/mortgage/learn/what-is-a-home-equity-line-of-credit/"
     },
     {
-     "domain": "us.hsbc.com",
-     "position": 5,
-     "title": "HSBC",
-     "url": "https://www.us.hsbc.com/home-loans/what-is-a-heloc-loan/"
-    },
-    {
-     "domain": "passumpsicbank.com",
-     "position": 6,
-     "title": "Passumpsic Bank",
-     "url": "https://www.passumpsicbank.com/resources/blog/what-is-a-heloc"
-    },
-    {
-     "domain": "hcu.coop",
-     "position": 7,
-     "title": "Heartland Credit Union, Kansas",
-     "url": "https://www.hcu.coop/the-way-credit-and-lending/what-is-a-heloc"
+     "domain": "reddit.com",
+     "position": 4,
+     "title": "Reddit",
+     "url": "https://www.reddit.com/r/personalfinance/comments/1gbwhwp/can_someone_explain_a_heloc_like_im_5/"
     },
     {
      "domain": "curisfinancial.org",
-     "position": 8,
-     "title": "What Is a HELOC Loan and How Can It Work For You?",
+     "position": 5,
+     "title": "Curis Financial Credit Union",
      "url": "https://curisfinancial.org/what-is-a-heloc/"
-    },
-    {
-     "domain": "facebook.com",
-     "position": 9,
-     "title": "What's a HELOC and how does it work? It's sort of like a home equity credit ..., Video, watch on Facebook",
-     "url": "https://www.facebook.com/LendingTree/videos/whats-a-heloc-and-how-does-it-work-its-sort-of-like-a-home-equity-credit-card-so/1548911316552364/"
-    },
-    {
-     "domain": "scu.org",
-     "position": 10,
-     "title": "What Is a HELOC and What Do You Need to Know? - Scott Credit Union",
-     "url": "https://www.scu.org/what-is-a-heloc-and-what-do-you-need-to-know/"
     }
    ],
    "query": "what is a heloc",
@@ -3530,64 +3400,40 @@
   {
    "citations": [
     {
-     "domain": "reddit.com",
-     "position": 1,
-     "title": "Better to lease or own a car? : r/Frugal - Reddit",
-     "url": "https://www.reddit.com/r/Frugal/comments/16xolx3/better_to_lease_or_own_a_car/"
-    },
-    {
      "domain": "consumerreports.org",
-     "position": 2,
-     "title": "Buying or Leasing a Car in 2026: Which Make is Best for You? - Consumer Reports",
+     "position": 1,
+     "title": "Consumer Reports",
      "url": "https://www.consumerreports.org/cars/buying-a-car/leasing-vs-buying-a-new-car-a9135602164/"
     },
     {
      "domain": "consumerfinance.gov",
-     "position": 3,
-     "title": "What should I know about leasing versus buying a car? | Consumer Financial Protection Bureau",
+     "position": 2,
+     "title": "Consumer Financial Protection Bureau (.gov)",
      "url": "https://www.consumerfinance.gov/ask-cfpb/what-should-i-know-about-leasing-versus-buying-a-car-en-815/"
     },
     {
-     "domain": "experian.com",
-     "position": 4,
-     "title": "Experian",
-     "url": "https://www.experian.com/blogs/ask-experian/should-you-lease-a-vehicle-or-buy/"
-    },
-    {
-     "domain": "abbank.com",
-     "position": 5,
-     "title": "Anderson Brothers Bank",
-     "url": "https://www.abbank.com/should-you-lease-or-buy-your-next-car-"
-    },
-    {
-     "domain": "cars.usnews.com",
-     "position": 6,
-     "title": "U.S. News & World Report",
-     "url": "https://cars.usnews.com/cars-trucks/advice/buying-vs-leasing"
-    },
-    {
      "domain": "youtube.com",
-     "position": 7,
-     "title": "YouTube · Untamed Motors",
-     "url": "https://www.youtube.com/watch?v=VWmQFz3Vres&t=68"
+     "position": 3,
+     "title": "YouTube · WealthKeel LLC",
+     "url": "https://www.youtube.com/watch?v=q5cq9arp1Vg"
     },
     {
-     "domain": "ace.aaa.com",
-     "position": 8,
-     "title": "AAA Southern California",
-     "url": "https://www.ace.aaa.com/automotive/advocacy/buying-vs-leasing-new-car.html"
+     "domain": "kunesforddelavan.com",
+     "position": 4,
+     "title": "Kunes Ford of Delavan",
+     "url": "https://kunesforddelavan.com/leasing-vs-buying-a-car"
     },
     {
-     "domain": "kunesstoughton.com",
-     "position": 9,
-     "title": "Kunes Buick GMC of Stoughton",
-     "url": "https://kunesstoughton.com/leasing-vs-buying-a-car"
+     "domain": "clearviewfcu.org",
+     "position": 5,
+     "title": "Clearview FCU",
+     "url": "https://www.clearviewfcu.org/financial-wellness/blog/should-i-lease-or-buy-a-car"
     },
     {
-     "domain": "bomninchevrolet.com",
-     "position": 10,
-     "title": "Lease Vs. Finance Vs. Buying Car (Cash) | Which Is Best?",
-     "url": "https://www.bomninchevrolet.com/lease-vs-finance-vs-buy-car"
+     "domain": "reddit.com",
+     "position": 6,
+     "title": "Reddit",
+     "url": "https://www.reddit.com/r/personalfinance/comments/189hpi9/what_are_the_major_cons_of_leasing_a_car_over/"
     }
    ],
    "query": "should i lease or buy a car",
@@ -3624,18 +3470,6 @@
      "position": 5,
      "title": "NerdWallet",
      "url": "https://www.nerdwallet.com/student-loans/learn/how-to-refinance-student-loans"
-    },
-    {
-     "domain": "mefa.org",
-     "position": 6,
-     "title": "MEFA · MEFA: Massachusetts Educational Financing Authority",
-     "url": "https://www.mefa.org/videos/should-i-refinance-my-student-loans/"
-    },
-    {
-     "domain": "iowastudentloan.org",
-     "position": 7,
-     "title": "ISL Education Lending",
-     "url": "https://www.iowastudentloan.org/articles/college/beginners-guide-to-refinancing.aspx"
     }
    ],
    "query": "how do student loan refinancing work",
@@ -3644,64 +3478,34 @@
   {
    "citations": [
     {
-     "domain": "fidelity.com",
-     "position": 1,
-     "title": "What is a brokerage account, and how does it work?",
-     "url": "https://www.fidelity.com/learning-center/smart-money/what-is-a-brokerage-account"
-    },
-    {
-     "domain": "schwab.com",
-     "position": 2,
-     "title": "What is a Brokerage Account | Charles Schwab",
-     "url": "https://www.schwab.com/brokerage/what-is-a-brokerage-account"
-    },
-    {
-     "domain": "finra.org",
-     "position": 3,
-     "title": "Brokerage Accounts | FINRA.org",
-     "url": "https://www.finra.org/investors/investing/investment-accounts/brokerage-accounts"
-    },
-    {
      "domain": "investor.gov",
-     "position": 4,
+     "position": 1,
      "title": "Investor.gov",
      "url": "https://www.investor.gov/introduction-investing/investing-basics/investment-accounts/brokerage-accounts"
     },
     {
+     "domain": "fidelity.com",
+     "position": 2,
+     "title": "Fidelity Investments",
+     "url": "https://www.fidelity.com/learning-center/smart-money/what-is-a-brokerage-account"
+    },
+    {
      "domain": "nerdwallet.com",
-     "position": 5,
+     "position": 3,
      "title": "NerdWallet",
      "url": "https://www.nerdwallet.com/investing/learn/what-is-how-to-open-brokerage-account"
     },
     {
-     "domain": "pnc.com",
-     "position": 6,
-     "title": "What Is a Brokerage Account? | PNC Insights",
-     "url": "https://www.pnc.com/insights/personal-finance/invest/what-is-a-brokerage-account.html"
+     "domain": "finra.org",
+     "position": 4,
+     "title": "FINRA",
+     "url": "https://www.finra.org/investors/investing/investment-accounts/brokerage-accounts"
     },
     {
-     "domain": "youtube.com",
-     "position": 7,
-     "title": "Brokerage Account, Video, watch on YouTube",
-     "url": "https://www.youtube.com/shorts/G36tA08G3bU"
-    },
-    {
-     "domain": "westernsouthern.com",
-     "position": 8,
-     "title": "What Is A Brokerage Account? How Do They Work?",
-     "url": "https://www.westernsouthern.com/investments/brokerage-account"
-    },
-    {
-     "domain": "instagram.com",
-     "position": 9,
-     "title": "Stocks -Index funds -ETFs -Bonds It's the most flexible way to invest because, Video, watch on Instagram",
-     "url": "https://www.instagram.com/reel/DLpfWyeypd5/?hl=en"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 10,
-     "title": "Brokerage accounts 101, Video, watch on YouTube",
-     "url": "https://www.youtube.com/shorts/efakakm5A1Q"
+     "domain": "schwab.com",
+     "position": 5,
+     "title": "Charles Schwab",
+     "url": "https://www.schwab.com/brokerage/what-is-a-brokerage-account"
     }
    ],
    "query": "what is a brokerage account",
@@ -3710,963 +3514,779 @@
  ],
  "ranking": [
   {
-   "avg_best_position": 6.1,
-   "change": "new",
+   "avg_best_position": 6.19,
+   "change": "same",
    "domain": "youtube.com",
-   "prev_rank": null,
-   "questions": 20,
+   "prev_rank": 1,
+   "questions": 16,
    "rank": 1
   },
   {
-   "avg_best_position": 1.36,
-   "change": "new",
+   "avg_best_position": 4.29,
+   "change": "same",
    "domain": "reddit.com",
-   "prev_rank": null,
+   "prev_rank": 2,
    "questions": 14,
    "rank": 2
   },
   {
-   "avg_best_position": 2.3,
-   "change": "new",
+   "avg_best_position": 2.7,
+   "change": "same",
    "domain": "fidelity.com",
-   "prev_rank": null,
+   "prev_rank": 3,
    "questions": 10,
    "rank": 3
   },
   {
-   "avg_best_position": 4.25,
-   "change": "new",
-   "domain": "usbank.com",
-   "prev_rank": null,
+   "avg_best_position": 2.5,
+   "change": "up1",
+   "domain": "consumerfinance.gov",
+   "prev_rank": 5,
    "questions": 8,
    "rank": 4
   },
   {
-   "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "consumerfinance.gov",
-   "prev_rank": null,
-   "questions": 7,
+   "avg_best_position": 4.12,
+   "change": "down1",
+   "domain": "usbank.com",
+   "prev_rank": 4,
+   "questions": 8,
    "rank": 5
   },
   {
-   "avg_best_position": 6.0,
-   "change": "new",
-   "domain": "citizensbank.com",
-   "prev_rank": null,
-   "questions": 7,
+   "avg_best_position": 4.62,
+   "change": "up2",
+   "domain": "nerdwallet.com",
+   "prev_rank": 8,
+   "questions": 8,
    "rank": 6
   },
   {
-   "avg_best_position": 2.17,
-   "change": "new",
+   "avg_best_position": 3.86,
+   "change": "same",
    "domain": "experian.com",
-   "prev_rank": null,
-   "questions": 6,
+   "prev_rank": 7,
+   "questions": 7,
    "rank": 7
   },
   {
-   "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "nerdwallet.com",
-   "prev_rank": null,
+   "avg_best_position": 3.6,
+   "change": "up1",
+   "domain": "td.com",
+   "prev_rank": 9,
    "questions": 5,
    "rank": 8
   },
   {
-   "avg_best_position": 3.4,
-   "change": "new",
-   "domain": "td.com",
-   "prev_rank": null,
+   "avg_best_position": 3.8,
+   "change": "up8",
+   "domain": "chase.com",
+   "prev_rank": 17,
    "questions": 5,
    "rank": 9
   },
   {
-   "avg_best_position": 4.6,
-   "change": "new",
-   "domain": "pnc.com",
-   "prev_rank": null,
+   "avg_best_position": 4.8,
+   "change": "down4",
+   "domain": "citizensbank.com",
+   "prev_rank": 6,
    "questions": 5,
    "rank": 10
   },
   {
-   "avg_best_position": 7.0,
-   "change": "new",
-   "domain": "instagram.com",
-   "prev_rank": null,
-   "questions": 5,
+   "avg_best_position": 2.75,
+   "change": "down1",
+   "domain": "pnc.com",
+   "prev_rank": 10,
+   "questions": 4,
    "rank": 11
   },
   {
-   "avg_best_position": 2.5,
-   "change": "new",
-   "domain": "schwab.com",
-   "prev_rank": null,
+   "avg_best_position": 4.5,
+   "change": "up13",
+   "domain": "investor.vanguard.com",
+   "prev_rank": 25,
    "questions": 4,
    "rank": 12
   },
   {
    "avg_best_position": 5.25,
-   "change": "new",
-   "domain": "navyfederal.org",
-   "prev_rank": null,
+   "change": "down1",
+   "domain": "schwab.com",
+   "prev_rank": 12,
    "questions": 4,
    "rank": 13
   },
   {
-   "avg_best_position": 6.25,
-   "change": "new",
-   "domain": "bankrate.com",
-   "prev_rank": null,
+   "avg_best_position": 11.0,
+   "change": "down3",
+   "domain": "instagram.com",
+   "prev_rank": 11,
    "questions": 4,
    "rank": 14
   },
   {
-   "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "investor.gov",
-   "prev_rank": null,
-   "questions": 3,
+   "avg_best_position": 12.5,
+   "change": "up17",
+   "domain": "facebook.com",
+   "prev_rank": 32,
+   "questions": 4,
    "rank": 15
   },
   {
-   "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "rocketmortgage.com",
-   "prev_rank": null,
+   "avg_best_position": 2.0,
+   "change": "down1",
+   "domain": "investor.gov",
+   "prev_rank": 15,
    "questions": 3,
    "rank": 16
   },
   {
-   "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "chase.com",
-   "prev_rank": null,
+   "avg_best_position": 3.0,
+   "change": "up7",
+   "domain": "equifax.com",
+   "prev_rank": 24,
    "questions": 3,
    "rank": 17
   },
   {
-   "avg_best_position": 5.0,
-   "change": "new",
-   "domain": "tiaa.org",
-   "prev_rank": null,
+   "avg_best_position": 4.0,
+   "change": "down4",
+   "domain": "bankrate.com",
+   "prev_rank": 14,
    "questions": 3,
    "rank": 18
   },
   {
-   "avg_best_position": 5.67,
-   "change": "new",
-   "domain": "investopedia.com",
-   "prev_rank": null,
+   "avg_best_position": 4.67,
+   "change": "down6",
+   "domain": "navyfederal.org",
+   "prev_rank": 13,
    "questions": 3,
    "rank": 19
   },
   {
-   "avg_best_position": 6.0,
-   "change": "new",
-   "domain": "citi.com",
-   "prev_rank": null,
-   "questions": 3,
+   "avg_best_position": 1.0,
+   "change": "up1",
+   "domain": "bettermoneyhabits.bankofamerica.com",
+   "prev_rank": 21,
+   "questions": 2,
    "rank": 20
   },
   {
-   "avg_best_position": 1.5,
-   "change": "new",
-   "domain": "bettermoneyhabits.bankofamerica.com",
-   "prev_rank": null,
+   "avg_best_position": 2.0,
+   "change": "up35",
+   "domain": "wellsfargo.com",
+   "prev_rank": 56,
    "questions": 2,
    "rank": 21
   },
   {
    "avg_best_position": 2.5,
-   "change": "new",
-   "domain": "bankofamerica.com",
-   "prev_rank": null,
+   "change": "up30",
+   "domain": "stlouisfed.org",
+   "prev_rank": 52,
    "questions": 2,
    "rank": 22
   },
   {
-   "avg_best_position": 3.5,
-   "change": "new",
-   "domain": "capitalone.com",
-   "prev_rank": null,
+   "avg_best_position": 3.0,
+   "change": "down1",
+   "domain": "bankofamerica.com",
+   "prev_rank": 22,
    "questions": 2,
    "rank": 23
   },
   {
-   "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "equifax.com",
-   "prev_rank": null,
+   "avg_best_position": 3.0,
+   "change": "up10",
+   "domain": "fdic.gov",
+   "prev_rank": 34,
    "questions": 2,
    "rank": 24
   },
   {
-   "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "investor.vanguard.com",
-   "prev_rank": null,
+   "avg_best_position": 3.0,
+   "change": "up1",
+   "domain": "mastercard.com",
+   "prev_rank": 26,
    "questions": 2,
    "rank": 25
   },
   {
-   "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "mastercard.com",
-   "prev_rank": null,
+   "avg_best_position": 3.5,
+   "change": "down6",
+   "domain": "citi.com",
+   "prev_rank": 20,
    "questions": 2,
    "rank": 26
   },
   {
    "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "salliemae.com",
-   "prev_rank": null,
+   "change": "up74",
+   "domain": "troweprice.com",
+   "prev_rank": 101,
    "questions": 2,
    "rank": 27
   },
   {
-   "avg_best_position": 6.5,
-   "change": "new",
-   "domain": "forbes.com",
-   "prev_rank": null,
+   "avg_best_position": 4.5,
+   "change": "down5",
+   "domain": "capitalone.com",
+   "prev_rank": 23,
    "questions": 2,
    "rank": 28
   },
   {
-   "avg_best_position": 6.5,
-   "change": "new",
-   "domain": "raisin.com",
-   "prev_rank": null,
+   "avg_best_position": 4.5,
+   "change": "down10",
+   "domain": "investopedia.com",
+   "prev_rank": 19,
    "questions": 2,
    "rank": 29
   },
   {
    "avg_best_position": 6.5,
-   "change": "new",
-   "domain": "zillow.com",
-   "prev_rank": null,
+   "change": "down2",
+   "domain": "forbes.com",
+   "prev_rank": 28,
    "questions": 2,
    "rank": 30
   },
   {
-   "avg_best_position": 7.0,
-   "change": "new",
-   "domain": "regions.com",
-   "prev_rank": null,
+   "avg_best_position": 6.5,
+   "change": "down15",
+   "domain": "rocketmortgage.com",
+   "prev_rank": 16,
    "questions": 2,
    "rank": 31
   },
   {
-   "avg_best_position": 7.5,
-   "change": "new",
-   "domain": "facebook.com",
-   "prev_rank": null,
+   "avg_best_position": 8.5,
+   "change": "up67",
+   "domain": "huntington.com",
+   "prev_rank": 99,
    "questions": 2,
    "rank": 32
   },
   {
-   "avg_best_position": 8.5,
-   "change": "new",
-   "domain": "efcu.org",
-   "prev_rank": null,
+   "avg_best_position": 27.0,
+   "change": "down4",
+   "domain": "raisin.com",
+   "prev_rank": 29,
    "questions": 2,
    "rank": 33
   },
   {
    "avg_best_position": 1.0,
-   "change": "new",
-   "domain": "fdic.gov",
-   "prev_rank": null,
+   "change": "up2",
+   "domain": "consumerreports.org",
+   "prev_rank": 36,
    "questions": 1,
    "rank": 34
   },
   {
    "avg_best_position": 1.0,
-   "change": "new",
+   "change": "same",
    "domain": "files.consumerfinance.gov",
-   "prev_rank": null,
+   "prev_rank": 35,
    "questions": 1,
    "rank": 35
   },
   {
-   "avg_best_position": 2.0,
-   "change": "new",
-   "domain": "consumerreports.org",
-   "prev_rank": null,
+   "avg_best_position": 1.0,
+   "change": "up44",
+   "domain": "marcus.com",
+   "prev_rank": 80,
    "questions": 1,
    "rank": 36
   },
   {
-   "avg_best_position": 2.0,
-   "change": "new",
-   "domain": "federalreserve.gov",
-   "prev_rank": null,
+   "avg_best_position": 1.0,
+   "change": "up4",
+   "domain": "onemainfinancial.com",
+   "prev_rank": 41,
    "questions": 1,
    "rank": 37
   },
   {
-   "avg_best_position": 2.0,
-   "change": "new",
-   "domain": "hancockwhitney.com",
-   "prev_rank": null,
+   "avg_best_position": 1.0,
+   "change": "down11",
+   "domain": "salliemae.com",
+   "prev_rank": 27,
    "questions": 1,
    "rank": 38
   },
   {
-   "avg_best_position": 2.0,
-   "change": "new",
-   "domain": "mutualofomaha.com",
-   "prev_rank": null,
+   "avg_best_position": 1.0,
+   "change": "up14",
+   "domain": "us.cibc.com",
+   "prev_rank": 53,
    "questions": 1,
    "rank": 39
   },
   {
    "avg_best_position": 2.0,
-   "change": "new",
-   "domain": "ndbf.nebraska.gov",
-   "prev_rank": null,
+   "change": "up21",
+   "domain": "iccu.com",
+   "prev_rank": 61,
    "questions": 1,
    "rank": 40
   },
   {
    "avg_best_position": 2.0,
-   "change": "new",
-   "domain": "onemainfinancial.com",
-   "prev_rank": null,
+   "change": "down2",
+   "domain": "mutualofomaha.com",
+   "prev_rank": 39,
    "questions": 1,
    "rank": 41
   },
   {
    "avg_best_position": 2.0,
-   "change": "new",
-   "domain": "savingforcollege.com",
-   "prev_rank": null,
+   "change": "up9",
+   "domain": "onlinebanking.53.com",
+   "prev_rank": 51,
    "questions": 1,
    "rank": 42
   },
   {
    "avg_best_position": 2.0,
-   "change": "new",
-   "domain": "visa.com",
-   "prev_rank": null,
+   "change": "up21",
+   "domain": "santanderbank.com",
+   "prev_rank": 64,
    "questions": 1,
    "rank": 43
   },
   {
-   "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "americanexpress.com",
-   "prev_rank": null,
+   "avg_best_position": 2.0,
+   "change": "down2",
+   "domain": "savingforcollege.com",
+   "prev_rank": 42,
    "questions": 1,
    "rank": 44
   },
   {
-   "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "consumer.ftc.gov",
-   "prev_rank": null,
+   "avg_best_position": 2.0,
+   "change": "down2",
+   "domain": "visa.com",
+   "prev_rank": 43,
    "questions": 1,
    "rank": 45
   },
   {
    "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "finra.org",
-   "prev_rank": null,
+   "change": "up20",
+   "domain": "53.com",
+   "prev_rank": 66,
    "questions": 1,
    "rank": 46
   },
   {
    "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "hefcu.com",
-   "prev_rank": null,
+   "change": "down10",
+   "domain": "federalreserve.gov",
+   "prev_rank": 37,
    "questions": 1,
    "rank": 47
   },
   {
    "avg_best_position": 3.0,
    "change": "new",
-   "domain": "lendkey.com",
+   "domain": "intuit.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 48
   },
   {
    "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "makecentsmakesense.nebraska.gov",
-   "prev_rank": null,
+   "change": "down1",
+   "domain": "lendkey.com",
+   "prev_rank": 48,
    "questions": 1,
    "rank": 49
   },
   {
    "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "myfico.com",
-   "prev_rank": null,
+   "change": "down1",
+   "domain": "makecentsmakesense.nebraska.gov",
+   "prev_rank": 49,
    "questions": 1,
    "rank": 50
   },
   {
    "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "onlinebanking.53.com",
-   "prev_rank": null,
+   "change": "down11",
+   "domain": "ndbf.nebraska.gov",
+   "prev_rank": 40,
    "questions": 1,
    "rank": 51
   },
   {
    "avg_best_position": 3.0,
    "change": "new",
-   "domain": "stlouisfed.org",
+   "domain": "principal.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 52
   },
   {
    "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "us.cibc.com",
-   "prev_rank": null,
+   "change": "up1",
+   "domain": "usaaef.org",
+   "prev_rank": 54,
    "questions": 1,
    "rank": 53
   },
   {
-   "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "usaaef.org",
-   "prev_rank": null,
+   "avg_best_position": 4.0,
+   "change": "up13",
+   "domain": "aba.com",
+   "prev_rank": 67,
    "questions": 1,
    "rank": 54
   },
   {
-   "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "voya.com",
-   "prev_rank": null,
+   "avg_best_position": 4.0,
+   "change": "up15",
+   "domain": "broadviewfcu.com",
+   "prev_rank": 70,
    "questions": 1,
    "rank": 55
   },
   {
-   "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "wellsfargo.com",
-   "prev_rank": null,
+   "avg_best_position": 4.0,
+   "change": "up15",
+   "domain": "cnbc.com",
+   "prev_rank": 71,
    "questions": 1,
    "rank": 56
   },
   {
    "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "cnn.com",
-   "prev_rank": null,
+   "change": "down11",
+   "domain": "finra.org",
+   "prev_rank": 46,
    "questions": 1,
    "rank": 57
   },
   {
    "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "employeefiduciary.com",
-   "prev_rank": null,
+   "change": "up4",
+   "domain": "key.com",
+   "prev_rank": 62,
    "questions": 1,
    "rank": 58
   },
   {
    "avg_best_position": 4.0,
    "change": "new",
-   "domain": "finance.aaa.com",
+   "domain": "kunesforddelavan.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 59
   },
   {
    "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "fortune.com",
-   "prev_rank": null,
+   "change": "down42",
+   "domain": "tiaa.org",
+   "prev_rank": 18,
    "questions": 1,
    "rank": 60
   },
   {
-   "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "iccu.com",
-   "prev_rank": null,
+   "avg_best_position": 5.0,
+   "change": "up8",
+   "domain": "bankfirstfed.com",
+   "prev_rank": 69,
    "questions": 1,
    "rank": 61
   },
   {
-   "avg_best_position": 4.0,
+   "avg_best_position": 5.0,
    "change": "new",
-   "domain": "key.com",
+   "domain": "clearviewfcu.org",
    "prev_rank": null,
    "questions": 1,
    "rank": 62
   },
   {
-   "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "liveoak.bank",
-   "prev_rank": null,
+   "avg_best_position": 5.0,
+   "change": "down18",
+   "domain": "consumer.ftc.gov",
+   "prev_rank": 45,
    "questions": 1,
    "rank": 63
   },
   {
-   "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "santanderbank.com",
-   "prev_rank": null,
+   "avg_best_position": 5.0,
+   "change": "up34",
+   "domain": "curisfinancial.org",
+   "prev_rank": 98,
    "questions": 1,
    "rank": 64
   },
   {
-   "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "thepeoples.com",
-   "prev_rank": null,
+   "avg_best_position": 5.0,
+   "change": "up25",
+   "domain": "familycu.com",
+   "prev_rank": 90,
    "questions": 1,
    "rank": 65
   },
   {
    "avg_best_position": 5.0,
    "change": "new",
-   "domain": "53.com",
+   "domain": "milliman.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 66
   },
   {
    "avg_best_position": 5.0,
-   "change": "new",
-   "domain": "aba.com",
-   "prev_rank": null,
+   "change": "up46",
+   "domain": "newyorklife.com",
+   "prev_rank": 113,
    "questions": 1,
    "rank": 67
   },
   {
    "avg_best_position": 5.0,
-   "change": "new",
-   "domain": "abbank.com",
-   "prev_rank": null,
+   "change": "down13",
+   "domain": "voya.com",
+   "prev_rank": 55,
    "questions": 1,
    "rank": 68
   },
   {
    "avg_best_position": 5.0,
-   "change": "new",
-   "domain": "bankfirstfed.com",
-   "prev_rank": null,
+   "change": "up39",
+   "domain": "wealthsimple.com",
+   "prev_rank": 108,
    "questions": 1,
    "rank": 69
   },
   {
-   "avg_best_position": 5.0,
-   "change": "new",
-   "domain": "broadviewfcu.com",
-   "prev_rank": null,
+   "avg_best_position": 6.0,
+   "change": "up8",
+   "domain": "cnb.com",
+   "prev_rank": 78,
    "questions": 1,
    "rank": 70
   },
   {
-   "avg_best_position": 5.0,
-   "change": "new",
-   "domain": "cnbc.com",
-   "prev_rank": null,
+   "avg_best_position": 6.0,
+   "change": "down38",
+   "domain": "efcu.org",
+   "prev_rank": 33,
    "questions": 1,
    "rank": 71
   },
   {
-   "avg_best_position": 5.0,
+   "avg_best_position": 6.0,
    "change": "new",
-   "domain": "fscb.com",
+   "domain": "firstcitizens.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 72
   },
   {
-   "avg_best_position": 5.0,
-   "change": "new",
-   "domain": "sofi.com",
-   "prev_rank": null,
+   "avg_best_position": 6.0,
+   "change": "up9",
+   "domain": "ncoa.org",
+   "prev_rank": 82,
    "questions": 1,
    "rank": 73
   },
   {
-   "avg_best_position": 5.0,
+   "avg_best_position": 6.0,
    "change": "new",
-   "domain": "support.gusto.com",
+   "domain": "stash.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 74
   },
   {
-   "avg_best_position": 5.0,
-   "change": "new",
-   "domain": "tha.org",
-   "prev_rank": null,
+   "avg_best_position": 7.0,
+   "change": "up11",
+   "domain": "arthurstatebank.com",
+   "prev_rank": 86,
    "questions": 1,
    "rank": 75
   },
   {
-   "avg_best_position": 5.0,
-   "change": "new",
-   "domain": "us.hsbc.com",
-   "prev_rank": null,
+   "avg_best_position": 7.0,
+   "change": "up11",
+   "domain": "capitalbank.com",
+   "prev_rank": 87,
    "questions": 1,
    "rank": 76
   },
   {
-   "avg_best_position": 6.0,
-   "change": "new",
-   "domain": "cars.usnews.com",
-   "prev_rank": null,
+   "avg_best_position": 7.0,
+   "change": "up11",
+   "domain": "creditcards.wellsfargo.com",
+   "prev_rank": 88,
    "questions": 1,
    "rank": 77
   },
   {
-   "avg_best_position": 6.0,
-   "change": "new",
-   "domain": "cnb.com",
-   "prev_rank": null,
+   "avg_best_position": 7.0,
+   "change": "up11",
+   "domain": "creditkarma.com",
+   "prev_rank": 89,
    "questions": 1,
    "rank": 78
   },
   {
-   "avg_best_position": 6.0,
-   "change": "new",
-   "domain": "firstdirect.com",
-   "prev_rank": null,
+   "avg_best_position": 7.0,
+   "change": "down32",
+   "domain": "hefcu.com",
+   "prev_rank": 47,
    "questions": 1,
    "rank": 79
   },
   {
-   "avg_best_position": 6.0,
-   "change": "new",
-   "domain": "marcus.com",
-   "prev_rank": null,
+   "avg_best_position": 7.0,
+   "change": "up15",
+   "domain": "kohlercu.com",
+   "prev_rank": 95,
    "questions": 1,
    "rank": 80
   },
   {
-   "avg_best_position": 6.0,
-   "change": "new",
-   "domain": "mefa.org",
-   "prev_rank": null,
+   "avg_best_position": 7.0,
+   "change": "up2",
+   "domain": "ne.bank",
+   "prev_rank": 83,
    "questions": 1,
    "rank": 81
   },
   {
-   "avg_best_position": 6.0,
-   "change": "new",
-   "domain": "ncoa.org",
-   "prev_rank": null,
+   "avg_best_position": 7.0,
+   "change": "down51",
+   "domain": "regions.com",
+   "prev_rank": 31,
    "questions": 1,
    "rank": 82
   },
   {
-   "avg_best_position": 6.0,
+   "avg_best_position": 8.0,
    "change": "new",
-   "domain": "ne.bank",
+   "domain": "smartasset.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 83
   },
   {
-   "avg_best_position": 6.0,
-   "change": "new",
-   "domain": "openbank.us",
-   "prev_rank": null,
+   "avg_best_position": 9.0,
+   "change": "up19",
+   "domain": "bankwithunited.com",
+   "prev_rank": 103,
    "questions": 1,
    "rank": 84
   },
   {
-   "avg_best_position": 6.0,
-   "change": "new",
-   "domain": "passumpsicbank.com",
-   "prev_rank": null,
+   "avg_best_position": 9.0,
+   "change": "up21",
+   "domain": "moaa.org",
+   "prev_rank": 106,
    "questions": 1,
    "rank": 85
   },
   {
-   "avg_best_position": 7.0,
+   "avg_best_position": 9.0,
    "change": "new",
-   "domain": "arthurstatebank.com",
+   "domain": "quora.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 86
   },
   {
-   "avg_best_position": 7.0,
-   "change": "new",
-   "domain": "capitalbank.com",
-   "prev_rank": null,
+   "avg_best_position": 10.0,
+   "change": "up24",
+   "domain": "incharge.org",
+   "prev_rank": 111,
    "questions": 1,
    "rank": 87
   },
   {
-   "avg_best_position": 7.0,
+   "avg_best_position": 10.0,
    "change": "new",
-   "domain": "creditcards.wellsfargo.com",
+   "domain": "justanswer.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 88
   },
   {
-   "avg_best_position": 7.0,
-   "change": "new",
-   "domain": "creditkarma.com",
-   "prev_rank": null,
+   "avg_best_position": 10.0,
+   "change": "up23",
+   "domain": "myfsbonline.com",
+   "prev_rank": 112,
    "questions": 1,
    "rank": 89
   },
   {
-   "avg_best_position": 7.0,
+   "avg_best_position": 10.0,
    "change": "new",
-   "domain": "familycu.com",
+   "domain": "pickyourbank.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 90
   },
   {
-   "avg_best_position": 7.0,
+   "avg_best_position": 11.0,
    "change": "new",
-   "domain": "flexfunds.com",
+   "domain": "stonex.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 91
   },
   {
-   "avg_best_position": 7.0,
-   "change": "new",
+   "avg_best_position": 12.0,
+   "change": "same",
    "domain": "harvardfcu.org",
-   "prev_rank": null,
+   "prev_rank": 92,
    "questions": 1,
    "rank": 92
   },
   {
-   "avg_best_position": 7.0,
+   "avg_best_position": 12.0,
    "change": "new",
-   "domain": "hcu.coop",
+   "domain": "moneyhelper.org.uk",
    "prev_rank": null,
    "questions": 1,
    "rank": 93
   },
   {
-   "avg_best_position": 7.0,
+   "avg_best_position": 38.0,
    "change": "new",
-   "domain": "iowastudentloan.org",
+   "domain": "empower.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 94
   },
   {
-   "avg_best_position": 7.0,
+   "avg_best_position": 39.0,
    "change": "new",
-   "domain": "kohlercu.com",
+   "domain": "linkedin.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 95
   },
   {
-   "avg_best_position": 7.0,
+   "avg_best_position": 42.0,
    "change": "new",
-   "domain": "totalbank.com",
+   "domain": "tiktok.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 96
-  },
-  {
-   "avg_best_position": 8.0,
-   "change": "new",
-   "domain": "ace.aaa.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 97
-  },
-  {
-   "avg_best_position": 8.0,
-   "change": "new",
-   "domain": "curisfinancial.org",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 98
-  },
-  {
-   "avg_best_position": 8.0,
-   "change": "new",
-   "domain": "huntington.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 99
-  },
-  {
-   "avg_best_position": 8.0,
-   "change": "new",
-   "domain": "texasfirst.bank",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 100
-  },
-  {
-   "avg_best_position": 8.0,
-   "change": "new",
-   "domain": "troweprice.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 101
-  },
-  {
-   "avg_best_position": 8.0,
-   "change": "new",
-   "domain": "westernsouthern.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 102
-  },
-  {
-   "avg_best_position": 9.0,
-   "change": "new",
-   "domain": "bankwithunited.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 103
-  },
-  {
-   "avg_best_position": 9.0,
-   "change": "new",
-   "domain": "blackrock.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 104
-  },
-  {
-   "avg_best_position": 9.0,
-   "change": "new",
-   "domain": "kunesstoughton.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 105
-  },
-  {
-   "avg_best_position": 9.0,
-   "change": "new",
-   "domain": "moaa.org",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 106
-  },
-  {
-   "avg_best_position": 9.0,
-   "change": "new",
-   "domain": "northwesternmutual.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 107
-  },
-  {
-   "avg_best_position": 9.0,
-   "change": "new",
-   "domain": "wealthsimple.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 108
-  },
-  {
-   "avg_best_position": 10.0,
-   "change": "new",
-   "domain": "bomninchevrolet.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 109
-  },
-  {
-   "avg_best_position": 10.0,
-   "change": "new",
-   "domain": "inb.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 110
-  },
-  {
-   "avg_best_position": 10.0,
-   "change": "new",
-   "domain": "incharge.org",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 111
-  },
-  {
-   "avg_best_position": 10.0,
-   "change": "new",
-   "domain": "myfsbonline.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 112
-  },
-  {
-   "avg_best_position": 10.0,
-   "change": "new",
-   "domain": "newyorklife.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 113
-  },
-  {
-   "avg_best_position": 10.0,
-   "change": "new",
-   "domain": "realsimple.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 114
-  },
-  {
-   "avg_best_position": 10.0,
-   "change": "new",
-   "domain": "scu.org",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 115
-  },
-  {
-   "avg_best_position": 11.0,
-   "change": "new",
-   "domain": "usa.gov",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 116
-  },
-  {
-   "avg_best_position": 12.0,
-   "change": "new",
-   "domain": "esfcu.org",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 117
-  },
-  {
-   "avg_best_position": 13.0,
-   "change": "new",
-   "domain": "onepay.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 118
-  },
-  {
-   "avg_best_position": 14.0,
-   "change": "new",
-   "domain": "peopledrivencu.org",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 119
   }
  ],
  "stats": {
   "avg_cites": 8.97,
   "covered": 30,
-  "domains": 119,
+  "domains": 96,
   "tracked": 30
  },
- "week": "2026-11-29"
+ "week": "2026-11-30"
 }

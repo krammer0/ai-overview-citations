@@ -1,14 +1,5 @@
 {
  "domains": {
-  "1password.com": [
-   {
-    "position": [
-     3
-    ],
-    "query": "what is a password manager for business",
-    "slug": "what-is-a-password-manager-for-business"
-   }
-  ],
   "2n.pl": [
    {
     "position": [
@@ -21,7 +12,7 @@
   "a-lign.com": [
    {
     "position": [
-     5
+     4
     ],
     "query": "what is soc 2 compliance",
     "slug": "what-is-soc-2-compliance"
@@ -30,20 +21,10 @@
   "adp.com": [
    {
     "position": [
-     3
+     5
     ],
     "query": "what is employee onboarding software",
     "slug": "what-is-employee-onboarding-software"
-   }
-  ],
-  "advancedbusinesssolutions.com": [
-   {
-    "position": [
-     18,
-     19
-    ],
-    "query": "what is a password manager for business",
-    "slug": "what-is-a-password-manager-for-business"
    }
   ],
   "amplitude.com": [
@@ -67,14 +48,14 @@
   "asana.com": [
    {
     "position": [
-     1
+     2
     ],
     "query": "how to choose project management software",
     "slug": "how-to-choose-project-management-software"
    },
    {
     "position": [
-     2
+     1
     ],
     "query": "what is the difference between asana and trello",
     "slug": "what-is-the-difference-between-asana-and-trello"
@@ -83,17 +64,10 @@
   "atlassian.com": [
    {
     "position": [
-     3
+     1
     ],
     "query": "what is a knowledge base software",
     "slug": "what-is-a-knowledge-base-software"
-   },
-   {
-    "position": [
-     2
-    ],
-    "query": "what is employee onboarding software",
-    "slug": "what-is-employee-onboarding-software"
    },
    {
     "position": [
@@ -101,15 +75,6 @@
     ],
     "query": "what is product analytics",
     "slug": "what-is-product-analytics"
-   }
-  ],
-  "auth0.com": [
-   {
-    "position": [
-     11
-    ],
-    "query": "what is single sign on sso",
-    "slug": "what-is-single-sign-on-sso"
    }
   ],
   "aws.amazon.com": [
@@ -122,17 +87,10 @@
    },
    {
     "position": [
-     3
+     5
     ],
     "query": "what is endpoint security software",
     "slug": "what-is-endpoint-security-software"
-   },
-   {
-    "position": [
-     7
-    ],
-    "query": "what is single sign on sso",
-    "slug": "what-is-single-sign-on-sso"
    }
   ],
   "azure.microsoft.com": [
@@ -151,15 +109,6 @@
     ],
     "query": "what is saas pricing",
     "slug": "what-is-saas-pricing"
-   }
-  ],
-  "brynq.com": [
-   {
-    "position": [
-     13
-    ],
-    "query": "what is employee onboarding software",
-    "slug": "what-is-employee-onboarding-software"
    }
   ],
   "business.adobe.com": [
@@ -189,33 +138,6 @@
     "slug": "what-is-an-applicant-tracking-system"
    }
   ],
-  "chargebee.com": [
-   {
-    "position": [
-     7
-    ],
-    "query": "how to reduce saas churn",
-    "slug": "how-to-reduce-saas-churn"
-   }
-  ],
-  "checkpoint.com": [
-   {
-    "position": [
-     9
-    ],
-    "query": "what is endpoint security software",
-    "slug": "what-is-endpoint-security-software"
-   }
-  ],
-  "ciotech.us": [
-   {
-    "position": [
-     7
-    ],
-    "query": "what is the difference between slack and microsoft teams",
-    "slug": "what-is-the-difference-between-slack-and-microsoft-teams"
-   }
-  ],
   "clientsuccess.com": [
    {
     "position": [
@@ -235,28 +157,19 @@
    },
    {
     "position": [
-     2
+     4
     ],
     "query": "how much does a crm cost",
     "slug": "how-much-does-a-crm-cost"
    }
   ],
-  "community.managetrix.com": [
+  "cotera.co": [
    {
     "position": [
-     8
+     6
     ],
-    "query": "what is employee onboarding software",
-    "slug": "what-is-employee-onboarding-software"
-   }
-  ],
-  "compono.com": [
-   {
-    "position": [
-     9
-    ],
-    "query": "what is employee onboarding software",
-    "slug": "what-is-employee-onboarding-software"
+    "query": "what is the difference between asana and trello",
+    "slug": "what-is-the-difference-between-asana-and-trello"
    }
   ],
   "coursera.org": [
@@ -269,7 +182,7 @@
    },
    {
     "position": [
-     6
+     4
     ],
     "query": "what is an erp system",
     "slug": "what-is-an-erp-system"
@@ -278,7 +191,7 @@
   "crmswitch.com": [
    {
     "position": [
-     9
+     10
     ],
     "query": "what is the difference between hubspot and salesforce",
     "slug": "what-is-the-difference-between-hubspot-and-salesforce"
@@ -287,16 +200,17 @@
   "crowdstrike.com": [
    {
     "position": [
-     4
+     2
     ],
     "query": "what is endpoint security software",
     "slug": "what-is-endpoint-security-software"
    }
   ],
-  "customerscore.io": [
+  "customergauge.com": [
    {
     "position": [
-     13
+     33,
+     34
     ],
     "query": "how to reduce saas churn",
     "slug": "how-to-reduce-saas-churn"
@@ -305,7 +219,7 @@
   "databricks.com": [
    {
     "position": [
-     3
+     4
     ],
     "query": "what is a customer data platform",
     "slug": "what-is-a-customer-data-platform"
@@ -321,46 +235,19 @@
   "datadoghq.com": [
    {
     "position": [
-     9
+     10
     ],
     "query": "what is product analytics",
     "slug": "what-is-product-analytics"
    }
   ],
-  "digitalmarketinginstitute.com": [
-   {
-    "position": [
-     8
-    ],
-    "query": "what is marketing automation software",
-    "slug": "what-is-marketing-automation-software"
-   }
-  ],
-  "drata.com": [
-   {
-    "position": [
-     8
-    ],
-    "query": "what is soc 2 compliance",
-    "slug": "what-is-soc-2-compliance"
-   }
-  ],
   "efficient.app": [
    {
     "position": [
-     7
+     8
     ],
     "query": "what is the difference between asana and trello",
     "slug": "what-is-the-difference-between-asana-and-trello"
-   }
-  ],
-  "egain.com": [
-   {
-    "position": [
-     5
-    ],
-    "query": "what is a knowledge base software",
-    "slug": "what-is-a-knowledge-base-software"
    }
   ],
   "en.wikipedia.org": [
@@ -373,7 +260,7 @@
    },
    {
     "position": [
-     3
+     2
     ],
     "query": "what is a help desk software",
     "slug": "what-is-a-help-desk-software"
@@ -384,41 +271,27 @@
     ],
     "query": "what is an erp system",
     "slug": "what-is-an-erp-system"
-   },
+   }
+  ],
+  "excelsior.edu": [
    {
     "position": [
-     7
+     5
     ],
-    "query": "what is marketing automation software",
-    "slug": "what-is-marketing-automation-software"
-   },
-   {
-    "position": [
-     12
-    ],
-    "query": "what is single sign on sso",
-    "slug": "what-is-single-sign-on-sso"
+    "query": "what is a crm system",
+    "slug": "what-is-a-crm-system"
    }
   ],
   "facebook.com": [
    {
     "position": [
+     9,
      11,
-     13,
-     14
-    ],
-    "query": "what is a password manager for business",
-    "slug": "what-is-a-password-manager-for-business"
-   },
-   {
-    "position": [
-     10,
+     14,
      15,
      16,
      17,
-     18,
-     27,
-     29
+     28
     ],
     "query": "what is no code software",
     "slug": "what-is-no-code-software"
@@ -427,23 +300,25 @@
   "finance.yahoo.com": [
    {
     "position": [
-     1
+     3
     ],
     "query": "how much does a crm cost",
     "slug": "how-much-does-a-crm-cost"
    }
   ],
+  "flock.com": [
+   {
+    "position": [
+     9
+    ],
+    "query": "best tool for team communication",
+    "slug": "best-tool-for-team-communication"
+   }
+  ],
   "forbes.com": [
    {
     "position": [
-     7
-    ],
-    "query": "best crm for small business",
-    "slug": "best-crm-for-small-business"
-   },
-   {
-    "position": [
-     3
+     5
     ],
     "query": "what is the difference between asana and trello",
     "slug": "what-is-the-difference-between-asana-and-trello"
@@ -473,7 +348,7 @@
    },
    {
     "position": [
-     2
+     1
     ],
     "query": "what is soc 2 compliance",
     "slug": "what-is-soc-2-compliance"
@@ -491,7 +366,7 @@
   "fullstory.com": [
    {
     "position": [
-     5
+     7
     ],
     "query": "what is product analytics",
     "slug": "what-is-product-analytics"
@@ -500,17 +375,10 @@
   "g2.com": [
    {
     "position": [
-     6
+     5
     ],
     "query": "best crm for small business",
     "slug": "best-crm-for-small-business"
-   },
-   {
-    "position": [
-     16
-    ],
-    "query": "best video conferencing software for business",
-    "slug": "best-video-conferencing-software-for-business"
    }
   ],
   "gainsight.com": [
@@ -525,25 +393,10 @@
   "gartner.com": [
    {
     "position": [
-     17,
-     18
-    ],
-    "query": "best video conferencing software for business",
-    "slug": "best-video-conferencing-software-for-business"
-   },
-   {
-    "position": [
      3
     ],
     "query": "what is customer success software",
     "slug": "what-is-customer-success-software"
-   },
-   {
-    "position": [
-     7
-    ],
-    "query": "what is endpoint security software",
-    "slug": "what-is-endpoint-security-software"
    }
   ],
   "geeksforgeeks.org": [
@@ -555,20 +408,10 @@
     "slug": "what-is-a-data-warehouse"
    }
   ],
-  "getvoip.com": [
-   {
-    "position": [
-     3,
-     4
-    ],
-    "query": "best video conferencing software for business",
-    "slug": "best-video-conferencing-software-for-business"
-   }
-  ],
   "glassbox.com": [
    {
     "position": [
-     7
+     8
     ],
     "query": "what is product analytics",
     "slug": "what-is-product-analytics"
@@ -577,7 +420,7 @@
   "gong.io": [
    {
     "position": [
-     3
+     2
     ],
     "query": "what is a sales engagement platform",
     "slug": "what-is-a-sales-engagement-platform"
@@ -603,7 +446,7 @@
   "heap.io": [
    {
     "position": [
-     10
+     6
     ],
     "query": "what is product analytics",
     "slug": "what-is-product-analytics"
@@ -612,43 +455,25 @@
   "helpdesk.com": [
    {
     "position": [
-     1
+     3
     ],
     "query": "what is a help desk software",
     "slug": "what-is-a-help-desk-software"
    }
   ],
-  "hexnode.com": [
-   {
-    "position": [
-     16
-    ],
-    "query": "what is a password manager for business",
-    "slug": "what-is-a-password-manager-for-business"
-   }
-  ],
   "hightouch.com": [
    {
     "position": [
-     9
+     6
     ],
     "query": "what is a customer data platform",
     "slug": "what-is-a-customer-data-platform"
    }
   ],
-  "hiringthing.com": [
-   {
-    "position": [
-     4
-    ],
-    "query": "what is employee onboarding software",
-    "slug": "what-is-employee-onboarding-software"
-   }
-  ],
   "hostinger.com": [
    {
     "position": [
-     14
+     13
     ],
     "query": "what is no code software",
     "slug": "what-is-no-code-software"
@@ -687,7 +512,7 @@
    },
    {
     "position": [
-     2
+     3
     ],
     "query": "what is endpoint security software",
     "slug": "what-is-endpoint-security-software"
@@ -719,20 +544,12 @@
     "slug": "what-is-an-applicant-tracking-system"
    }
   ],
-  "infor.com": [
-   {
-    "position": [
-     31
-    ],
-    "query": "what is no code software",
-    "slug": "what-is-no-code-software"
-   }
-  ],
   "instagram.com": [
    {
     "position": [
      23,
-     28
+     27,
+     29
     ],
     "query": "what is no code software",
     "slug": "what-is-no-code-software"
@@ -741,7 +558,7 @@
   "isolvedhcm.com": [
    {
     "position": [
-     24
+     19
     ],
     "query": "how does payroll software work",
     "slug": "how-does-payroll-software-work"
@@ -750,25 +567,25 @@
   "justworks.com": [
    {
     "position": [
-     19
+     20
     ],
     "query": "how does payroll software work",
     "slug": "how-does-payroll-software-work"
    }
   ],
+  "kissflow.com": [
+   {
+    "position": [
+     32
+    ],
+    "query": "what is no code software",
+    "slug": "what-is-no-code-software"
+   }
+  ],
   "knowledgebase.com": [
    {
     "position": [
-     1
-    ],
-    "query": "what is a knowledge base software",
-    "slug": "what-is-a-knowledge-base-software"
-   }
-  ],
-  "knowledgeowl.com": [
-   {
-    "position": [
-     4
+     6
     ],
     "query": "what is a knowledge base software",
     "slug": "what-is-a-knowledge-base-software"
@@ -783,26 +600,17 @@
     "slug": "what-is-saas-pricing"
    }
   ],
-  "layer3labs.io": [
-   {
-    "position": [
-     21
-    ],
-    "query": "best video conferencing software for business",
-    "slug": "best-video-conferencing-software-for-business"
-   }
-  ],
   "learn.microsoft.com": [
    {
     "position": [
-     17
+     18
     ],
     "query": "best tool for team communication",
     "slug": "best-tool-for-team-communication"
    },
    {
     "position": [
-     3
+     6
     ],
     "query": "what is single sign on sso",
     "slug": "what-is-single-sign-on-sso"
@@ -811,7 +619,7 @@
   "linkedin.com": [
    {
     "position": [
-     5
+     32
     ],
     "query": "how to reduce saas churn",
     "slug": "how-to-reduce-saas-churn"
@@ -820,24 +628,8 @@
     "position": [
      8
     ],
-    "query": "what is a knowledge base software",
-    "slug": "what-is-a-knowledge-base-software"
-   },
-   {
-    "position": [
-     9
-    ],
     "query": "what is no code software",
     "slug": "what-is-no-code-software"
-   }
-  ],
-  "lumos.com": [
-   {
-    "position": [
-     12
-    ],
-    "query": "what is employee onboarding software",
-    "slug": "what-is-employee-onboarding-software"
    }
   ],
   "manageengine.com": [
@@ -861,7 +653,7 @@
   "microsoft.com": [
    {
     "position": [
-     1
+     4
     ],
     "query": "what is a crm system",
     "slug": "what-is-a-crm-system"
@@ -875,7 +667,7 @@
    },
    {
     "position": [
-     4
+     3
     ],
     "query": "what is marketing automation software",
     "slug": "what-is-marketing-automation-software"
@@ -893,7 +685,7 @@
   "moveworks.com": [
    {
     "position": [
-     30
+     19
     ],
     "query": "what is no code software",
     "slug": "what-is-no-code-software"
@@ -902,19 +694,10 @@
   "netchex.com": [
    {
     "position": [
-     26
+     21
     ],
     "query": "how does payroll software work",
     "slug": "how-does-payroll-software-work"
-   }
-  ],
-  "nooks.ai": [
-   {
-    "position": [
-     5
-    ],
-    "query": "what is a sales engagement platform",
-    "slug": "what-is-a-sales-engagement-platform"
    }
   ],
   "npifinancial.com": [
@@ -926,19 +709,19 @@
     "slug": "what-is-saas-pricing"
    }
   ],
-  "nytimes.com": [
+  "nutshell.com": [
    {
     "position": [
-     8
+     6
     ],
-    "query": "what is a password manager for business",
-    "slug": "what-is-a-password-manager-for-business"
+    "query": "how much does a crm cost",
+    "slug": "how-much-does-a-crm-cost"
    }
   ],
   "okta.com": [
    {
     "position": [
-     4
+     3
     ],
     "query": "what is single sign on sso",
     "slug": "what-is-single-sign-on-sso"
@@ -956,7 +739,7 @@
   "opexengine.com": [
    {
     "position": [
-     12
+     23
     ],
     "query": "how to reduce saas churn",
     "slug": "how-to-reduce-saas-churn"
@@ -965,20 +748,13 @@
   "optro.ai": [
    {
     "position": [
-     7
+     6
     ],
     "query": "what is soc 2 compliance",
     "slug": "what-is-soc-2-compliance"
    }
   ],
   "oracle.com": [
-   {
-    "position": [
-     5
-    ],
-    "query": "what is a customer data platform",
-    "slug": "what-is-a-customer-data-platform"
-   },
    {
     "position": [
      2
@@ -997,7 +773,10 @@
   "oysterhr.com": [
    {
     "position": [
-     25
+     26,
+     27,
+     28,
+     29
     ],
     "query": "how does payroll software work",
     "slug": "how-does-payroll-software-work"
@@ -1015,14 +794,14 @@
   "paloaltonetworks.com": [
    {
     "position": [
-     5
+     4
     ],
     "query": "what is endpoint security software",
     "slug": "what-is-endpoint-security-software"
    },
    {
     "position": [
-     1
+     2
     ],
     "query": "what is soc 2 compliance",
     "slug": "what-is-soc-2-compliance"
@@ -1050,39 +829,35 @@
   "pcmag.com": [
    {
     "position": [
-     2
+     1
     ],
     "query": "best accounting software for small business",
     "slug": "best-accounting-software-for-small-business"
    },
    {
     "position": [
-     3
+     4
     ],
     "query": "best crm for small business",
     "slug": "best-crm-for-small-business"
    },
    {
     "position": [
-     7,
-     8,
-     9,
-     10,
-     11
+     1
     ],
     "query": "best video conferencing software for business",
     "slug": "best-video-conferencing-software-for-business"
    },
    {
     "position": [
-     2
+     1
     ],
     "query": "what is a help desk software",
     "slug": "what-is-a-help-desk-software"
    },
    {
     "position": [
-     4
+     2
     ],
     "query": "what is a password manager for business",
     "slug": "what-is-a-password-manager-for-business"
@@ -1107,7 +882,7 @@
   "peoplemanagingpeople.com": [
    {
     "position": [
-     18
+     17
     ],
     "query": "best tool for team communication",
     "slug": "best-tool-for-team-communication"
@@ -1122,19 +897,49 @@
     "slug": "what-is-a-data-warehouse"
    }
   ],
-  "projectinsight.com": [
+  "pmi.org": [
    {
     "position": [
-     5
+     1
     ],
     "query": "how to choose project management software",
     "slug": "how-to-choose-project-management-software"
    }
   ],
-  "quickbooks.intuit.com": [
+  "productfruits.com": [
+   {
+    "position": [
+     38,
+     39,
+     40,
+     41
+    ],
+    "query": "how to reduce saas churn",
+    "slug": "how-to-reduce-saas-churn"
+   }
+  ],
+  "proofpoint.com": [
    {
     "position": [
      1
+    ],
+    "query": "what is a password manager for business",
+    "slug": "what-is-a-password-manager-for-business"
+   }
+  ],
+  "public.com": [
+   {
+    "position": [
+     5
+    ],
+    "query": "how much does a crm cost",
+    "slug": "how-much-does-a-crm-cost"
+   }
+  ],
+  "quickbooks.intuit.com": [
+   {
+    "position": [
+     4
     ],
     "query": "best accounting software for small business",
     "slug": "best-accounting-software-for-small-business"
@@ -1143,47 +948,35 @@
   "quora.com": [
    {
     "position": [
-     20,
-     21
-    ],
-    "query": "best tool for team communication",
-    "slug": "best-tool-for-team-communication"
-   },
-   {
-    "position": [
-     19,
-     20
-    ],
-    "query": "best video conferencing software for business",
-    "slug": "best-video-conferencing-software-for-business"
-   },
-   {
-    "position": [
-     22,
-     23
+     24,
+     25
     ],
     "query": "how does payroll software work",
     "slug": "how-does-payroll-software-work"
    },
    {
     "position": [
-     17
+     27,
+     28,
+     29,
+     30,
+     31
     ],
-    "query": "what is a password manager for business",
-    "slug": "what-is-a-password-manager-for-business"
+    "query": "how to reduce saas churn",
+    "slug": "how-to-reduce-saas-churn"
    }
   ],
   "reddit.com": [
    {
     "position": [
-     1
+     7
     ],
     "query": "best crm for small business",
     "slug": "best-crm-for-small-business"
    },
    {
     "position": [
-     1
+     3
     ],
     "query": "best email marketing platform",
     "slug": "best-email-marketing-platform"
@@ -1200,51 +993,48 @@
    },
    {
     "position": [
-     1,
-     2,
-     12,
-     13
-    ],
-    "query": "best video conferencing software for business",
-    "slug": "best-video-conferencing-software-for-business"
-   },
-   {
-    "position": [
-     20,
-     21
+     22,
+     23
     ],
     "query": "how does payroll software work",
     "slug": "how-does-payroll-software-work"
    },
    {
     "position": [
-     2
+     4
     ],
     "query": "how to choose project management software",
     "slug": "how-to-choose-project-management-software"
    },
    {
     "position": [
-     1
+     1,
+     2,
+     3,
+     24,
+     25,
+     26
     ],
     "query": "how to reduce saas churn",
     "slug": "how-to-reduce-saas-churn"
    },
    {
     "position": [
-     1,
-     2,
-     7,
-     9,
-     12,
-     15
+     3
     ],
-    "query": "what is a password manager for business",
-    "slug": "what-is-a-password-manager-for-business"
+    "query": "what is a crm system",
+    "slug": "what-is-a-crm-system"
    },
    {
     "position": [
-     1
+     5
+    ],
+    "query": "what is a knowledge base software",
+    "slug": "what-is-a-knowledge-base-software"
+   },
+   {
+    "position": [
+     4
     ],
     "query": "what is a sales engagement platform",
     "slug": "what-is-a-sales-engagement-platform"
@@ -1258,19 +1048,11 @@
    },
    {
     "position": [
-     1
-    ],
-    "query": "what is employee onboarding software",
-    "slug": "what-is-employee-onboarding-software"
-   },
-   {
-    "position": [
      5,
      6,
      7,
-     8,
-     11,
-     13
+     10,
+     12
     ],
     "query": "what is no code software",
     "slug": "what-is-no-code-software"
@@ -1284,17 +1066,10 @@
    },
    {
     "position": [
-     5
+     4
     ],
     "query": "what is single sign on sso",
     "slug": "what-is-single-sign-on-sso"
-   },
-   {
-    "position": [
-     1
-    ],
-    "query": "what is the difference between asana and trello",
-    "slug": "what-is-the-difference-between-asana-and-trello"
    },
    {
     "position": [
@@ -1314,7 +1089,7 @@
   "resources.workable.com": [
    {
     "position": [
-     7
+     1
     ],
     "query": "what is employee onboarding software",
     "slug": "what-is-employee-onboarding-software"
@@ -1323,7 +1098,9 @@
   "revenera.com": [
    {
     "position": [
-     4
+     35,
+     36,
+     37
     ],
     "query": "how to reduce saas churn",
     "slug": "how-to-reduce-saas-churn"
@@ -1350,7 +1127,7 @@
   "robinhood.com": [
    {
     "position": [
-     3
+     2
     ],
     "query": "how much does a crm cost",
     "slug": "how-much-does-a-crm-cost"
@@ -1359,7 +1136,7 @@
   "rudderstack.com": [
    {
     "position": [
-     8
+     5
     ],
     "query": "what is a customer data platform",
     "slug": "what-is-a-customer-data-platform"
@@ -1368,7 +1145,8 @@
   "saastr.com": [
    {
     "position": [
-     11
+     4,
+     5
     ],
     "query": "how to reduce saas churn",
     "slug": "how-to-reduce-saas-churn"
@@ -1379,12 +1157,26 @@
     "position": [
      1
     ],
+    "query": "what is a crm system",
+    "slug": "what-is-a-crm-system"
+   },
+   {
+    "position": [
+     1
+    ],
     "query": "what is a customer data platform",
     "slug": "what-is-a-customer-data-platform"
    },
    {
     "position": [
-     2
+     4
+    ],
+    "query": "what is a knowledge base software",
+    "slug": "what-is-a-knowledge-base-software"
+   },
+   {
+    "position": [
+     1
     ],
     "query": "what is a sales engagement platform",
     "slug": "what-is-a-sales-engagement-platform"
@@ -1398,30 +1190,23 @@
    },
    {
     "position": [
-     3
+     4
     ],
     "query": "what is marketing automation software",
     "slug": "what-is-marketing-automation-software"
    },
    {
     "position": [
-     19
+     18
     ],
     "query": "what is no code software",
     "slug": "what-is-no-code-software"
-   },
-   {
-    "position": [
-     5
-    ],
-    "query": "what is the difference between slack and microsoft teams",
-    "slug": "what-is-the-difference-between-slack-and-microsoft-teams"
    }
   ],
   "salesloft.com": [
    {
     "position": [
-     4
+     3
     ],
     "query": "what is a sales engagement platform",
     "slug": "what-is-a-sales-engagement-platform"
@@ -1437,25 +1222,16 @@
    },
    {
     "position": [
-     5
+     6
     ],
     "query": "what is an erp system",
     "slug": "what-is-an-erp-system"
    }
   ],
-  "sas.com": [
-   {
-    "position": [
-     5
-    ],
-    "query": "what is marketing automation software",
-    "slug": "what-is-marketing-automation-software"
-   }
-  ],
   "secureframe.com": [
    {
     "position": [
-     3
+     7
     ],
     "query": "what is soc 2 compliance",
     "slug": "what-is-soc-2-compliance"
@@ -1471,8 +1247,8 @@
    },
    {
     "position": [
-     32,
-     33
+     30,
+     31
     ],
     "query": "what is no code software",
     "slug": "what-is-no-code-software"
@@ -1490,29 +1266,14 @@
   "slack.com": [
    {
     "position": [
-     19
-    ],
-    "query": "best tool for team communication",
-    "slug": "best-tool-for-team-communication"
-   },
-   {
-    "position": [
-     5,
-     6
-    ],
-    "query": "best video conferencing software for business",
-    "slug": "best-video-conferencing-software-for-business"
-   },
-   {
-    "position": [
-     4
+     3
     ],
     "query": "how to choose project management software",
     "slug": "how-to-choose-project-management-software"
    },
    {
     "position": [
-     6
+     3
     ],
     "query": "what is a knowledge base software",
     "slug": "what-is-a-knowledge-base-software"
@@ -1526,40 +1287,13 @@
     "slug": "what-is-the-difference-between-slack-and-microsoft-teams"
    }
   ],
-  "snowflake.com": [
+  "stockanalysis.com": [
    {
     "position": [
-     10
+     1
     ],
-    "query": "what is a customer data platform",
-    "slug": "what-is-a-customer-data-platform"
-   }
-  ],
-  "solarwinds.com": [
-   {
-    "position": [
-     8
-    ],
-    "query": "what is a help desk software",
-    "slug": "what-is-a-help-desk-software"
-   }
-  ],
-  "sophos.com": [
-   {
-    "position": [
-     10
-    ],
-    "query": "what is endpoint security software",
-    "slug": "what-is-endpoint-security-software"
-   }
-  ],
-  "staysafeonline.org": [
-   {
-    "position": [
-     5
-    ],
-    "query": "what is a password manager for business",
-    "slug": "what-is-a-password-manager-for-business"
+    "query": "how much does a crm cost",
+    "slug": "how-much-does-a-crm-cost"
    }
   ],
   "stripe.com": [
@@ -1571,15 +1305,6 @@
     "slug": "what-is-saas-pricing"
    }
   ],
-  "sysaid.com": [
-   {
-    "position": [
-     6
-    ],
-    "query": "what is a help desk software",
-    "slug": "what-is-a-help-desk-software"
-   }
-  ],
   "tableau.com": [
    {
     "position": [
@@ -1589,10 +1314,19 @@
     "slug": "what-is-a-data-warehouse"
    }
   ],
+  "taskrhino.ca": [
+   {
+    "position": [
+     11
+    ],
+    "query": "what is the difference between asana and trello",
+    "slug": "what-is-the-difference-between-asana-and-trello"
+   }
+  ],
   "tasksboard.com": [
    {
     "position": [
-     6
+     4
     ],
     "query": "what is the difference between asana and trello",
     "slug": "what-is-the-difference-between-asana-and-trello"
@@ -1601,7 +1335,7 @@
   "tax.thomsonreuters.com": [
    {
     "position": [
-     4
+     5
     ],
     "query": "what is an erp system",
     "slug": "what-is-an-erp-system"
@@ -1610,7 +1344,7 @@
   "tealium.com": [
    {
     "position": [
-     4
+     3
     ],
     "query": "what is a customer data platform",
     "slug": "what-is-a-customer-data-platform"
@@ -1619,7 +1353,8 @@
   "techrepublic.com": [
    {
     "position": [
-     7
+     7,
+     19
     ],
     "query": "best tool for team communication",
     "slug": "best-tool-for-team-communication"
@@ -1628,37 +1363,19 @@
   "thedigitalprojectmanager.com": [
    {
     "position": [
-     16
+     8
     ],
     "query": "best tool for team communication",
     "slug": "best-tool-for-team-communication"
    }
   ],
-  "thesmallbusinessexpo.com": [
+  "theproductivityzone.com": [
    {
     "position": [
-     6
+     10
     ],
-    "query": "what is a password manager for business",
-    "slug": "what-is-a-password-manager-for-business"
-   }
-  ],
-  "tomshardware.com": [
-   {
-    "position": [
-     22
-    ],
-    "query": "best video conferencing software for business",
-    "slug": "best-video-conferencing-software-for-business"
-   }
-  ],
-  "trimble.com": [
-   {
-    "position": [
-     3
-    ],
-    "query": "how to choose project management software",
-    "slug": "how-to-choose-project-management-software"
+    "query": "what is the difference between asana and trello",
+    "slug": "what-is-the-difference-between-asana-and-trello"
    }
   ],
   "uk.adp.com": [
@@ -1673,15 +1390,6 @@
     "slug": "how-does-payroll-software-work"
    }
   ],
-  "ukg.com": [
-   {
-    "position": [
-     14
-    ],
-    "query": "what is employee onboarding software",
-    "slug": "what-is-employee-onboarding-software"
-   }
-  ],
   "uschamber.com": [
    {
     "position": [
@@ -1692,7 +1400,7 @@
    },
    {
     "position": [
-     2
+     6
     ],
     "query": "best crm for small business",
     "slug": "best-crm-for-small-business"
@@ -1701,23 +1409,16 @@
   "ventureharbour.com": [
    {
     "position": [
-     4
+     2
     ],
     "query": "best email marketing platform",
     "slug": "best-email-marketing-platform"
-   },
-   {
-    "position": [
-     6
-    ],
-    "query": "what is marketing automation software",
-    "slug": "what-is-marketing-automation-software"
    }
   ],
   "vexcosolutions.com": [
    {
     "position": [
-     5
+     9
     ],
     "query": "what is the difference between hubspot and salesforce",
     "slug": "what-is-the-difference-between-hubspot-and-salesforce"
@@ -1750,10 +1451,19 @@
     "slug": "what-is-an-applicant-tracking-system"
    }
   ],
-  "xero.com": [
+  "xecutethevision.com": [
    {
     "position": [
      4
+    ],
+    "query": "what is employee onboarding software",
+    "slug": "what-is-employee-onboarding-software"
+   }
+  ],
+  "xero.com": [
+   {
+    "position": [
+     2
     ],
     "query": "best accounting software for small business",
     "slug": "best-accounting-software-for-small-business"
@@ -1762,15 +1472,16 @@
   "youtube.com": [
    {
     "position": [
-     4,
-     5
+     2,
+     3,
+     8
     ],
     "query": "best crm for small business",
     "slug": "best-crm-for-small-business"
    },
    {
     "position": [
-     2,
+     1,
      5
     ],
     "query": "best email marketing platform",
@@ -1778,14 +1489,13 @@
    },
    {
     "position": [
-     8,
-     9,
      10,
      11,
      12,
      13,
      14,
-     15
+     15,
+     16
     ],
     "query": "best tool for team communication",
     "slug": "best-tool-for-team-communication"
@@ -1808,57 +1518,43 @@
    },
    {
     "position": [
+     5,
      6,
      7,
-     8,
-     9,
-     10
+     8
     ],
     "query": "how to choose project management software",
     "slug": "how-to-choose-project-management-software"
    },
    {
     "position": [
-     2,
-     3,
      6,
+     7,
      8,
      9,
-     10
+     10,
+     11,
+     12,
+     13,
+     14,
+     15,
+     16,
+     17,
+     18,
+     19,
+     20,
+     21,
+     22
     ],
     "query": "how to reduce saas churn",
     "slug": "how-to-reduce-saas-churn"
    },
    {
     "position": [
-     6
+     2
     ],
-    "query": "what is a customer data platform",
-    "slug": "what-is-a-customer-data-platform"
-   },
-   {
-    "position": [
-     5,
-     7,
-     9,
-     10
-    ],
-    "query": "what is a help desk software",
-    "slug": "what-is-a-help-desk-software"
-   },
-   {
-    "position": [
-     7
-    ],
-    "query": "what is a knowledge base software",
-    "slug": "what-is-a-knowledge-base-software"
-   },
-   {
-    "position": [
-     10
-    ],
-    "query": "what is a password manager for business",
-    "slug": "what-is-a-password-manager-for-business"
+    "query": "what is a crm system",
+    "slug": "what-is-a-crm-system"
    },
    {
     "position": [
@@ -1887,25 +1583,14 @@
    },
    {
     "position": [
-     5,
-     6,
-     10,
-     11
+     2,
+     3
     ],
     "query": "what is employee onboarding software",
     "slug": "what-is-employee-onboarding-software"
    },
    {
     "position": [
-     6,
-     8
-    ],
-    "query": "what is endpoint security software",
-    "slug": "what-is-endpoint-security-software"
-   },
-   {
-    "position": [
-     12,
      20,
      21,
      22,
@@ -1918,8 +1603,8 @@
    },
    {
     "position": [
-     6,
-     8,
+     5,
+     9,
      12
     ],
     "query": "what is product analytics",
@@ -1937,44 +1622,34 @@
    {
     "position": [
      2,
-     6,
-     8,
-     9,
-     10
+     5
     ],
     "query": "what is single sign on sso",
     "slug": "what-is-single-sign-on-sso"
    },
    {
     "position": [
-     4,
-     6,
-     9,
-     10,
-     11,
-     12
+     3,
+     5
     ],
     "query": "what is soc 2 compliance",
     "slug": "what-is-soc-2-compliance"
    },
    {
     "position": [
-     5,
-     8,
+     2,
+     7,
      9,
-     10,
-     11,
-     12,
-     13
+     12
     ],
     "query": "what is the difference between asana and trello",
     "slug": "what-is-the-difference-between-asana-and-trello"
    },
    {
     "position": [
-     6,
+     5,
      7,
-     10,
+     8,
      11,
      12
     ],
@@ -1984,9 +1659,9 @@
    {
     "position": [
      4,
-     8,
-     9,
-     10
+     5,
+     7,
+     8
     ],
     "query": "what is the difference between slack and microsoft teams",
     "slug": "what-is-the-difference-between-slack-and-microsoft-teams"
@@ -1995,7 +1670,7 @@
   "zapier.com": [
    {
     "position": [
-     3
+     4
     ],
     "query": "best email marketing platform",
     "slug": "best-email-marketing-platform"
@@ -2010,14 +1685,6 @@
    },
    {
     "position": [
-     14,
-     15
-    ],
-    "query": "best video conferencing software for business",
-    "slug": "best-video-conferencing-software-for-business"
-   },
-   {
-    "position": [
      7
     ],
     "query": "what is customer success software",
@@ -2025,21 +1692,21 @@
    },
    {
     "position": [
-     4
+     3
     ],
     "query": "what is the difference between asana and trello",
     "slug": "what-is-the-difference-between-asana-and-trello"
    },
    {
     "position": [
-     8
+     6
     ],
     "query": "what is the difference between hubspot and salesforce",
     "slug": "what-is-the-difference-between-hubspot-and-salesforce"
    },
    {
     "position": [
-     11
+     9
     ],
     "query": "what is the difference between slack and microsoft teams",
     "slug": "what-is-the-difference-between-slack-and-microsoft-teams"
@@ -2053,16 +1720,49 @@
     "query": "what is a knowledge base software",
     "slug": "what-is-a-knowledge-base-software"
    }
+  ],
+  "zoho.com": [
+   {
+    "position": [
+     1
+    ],
+    "query": "best crm for small business",
+    "slug": "best-crm-for-small-business"
+   }
   ]
  },
  "questions": [
   {
    "citations": [
     {
-     "domain": "microsoft.com",
+     "domain": "salesforce.com",
      "position": 1,
-     "title": "Microsoft",
+     "title": "Salesforce",
+     "url": "https://www.salesforce.com/crm/video/"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 2,
+     "title": "YouTube · Educationleaves",
+     "url": "https://www.youtube.com/watch?v=H6htt_I2Ddk&t=4"
+    },
+    {
+     "domain": "reddit.com",
+     "position": 3,
+     "title": "Reddit r/CRM",
+     "url": "https://www.reddit.com/r/CRM/comments/1f0yp7n/can_anybody_explain_what_is_crm/"
+    },
+    {
+     "domain": "microsoft.com",
+     "position": 4,
+     "title": "Microsoft Dynamics 365",
      "url": "https://www.microsoft.com/en-us/dynamics-365/resources/what-is-crm"
+    },
+    {
+     "domain": "excelsior.edu",
+     "position": 5,
+     "title": "Excelsior",
+     "url": "https://www.excelsior.edu/article/what-is-a-crm-system/"
     }
    ],
    "query": "what is a crm system",
@@ -2071,46 +1771,52 @@
   {
    "citations": [
     {
-     "domain": "reddit.com",
+     "domain": "zoho.com",
      "position": 1,
-     "title": "Best and inexpensive CRM for small business",
-     "url": "https://www.reddit.com/r/CRM/comments/1e5141p/best_and_inexpensive_crm_for_small_business/"
+     "title": "Zoho",
+     "url": "https://www.zoho.com/crm/small-business-crm-software/"
     },
     {
-     "domain": "uschamber.com",
+     "domain": "youtube.com",
      "position": 2,
-     "title": "CRM for Small Business: Top Free or Low-Cost Options | CO- by US Chamber of Commerce",
-     "url": "https://www.uschamber.com/co/start/strategy/low-cost-crm-tools"
-    },
-    {
-     "domain": "pcmag.com",
-     "position": 3,
-     "title": "The Best Small Business CRM Software We've Tested for 2026 | PCMag",
-     "url": "https://www.pcmag.com/picks/the-best-small-business-crm-software"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 4,
-     "title": "YouTube · StartupWise",
-     "url": "https://www.youtube.com/watch?v=GObnsNMNakQ&t=74"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 5,
      "title": "YouTube · Consumer Desire",
      "url": "https://www.youtube.com/watch?v=wkTtcnYWoAM&t=714"
     },
     {
+     "domain": "youtube.com",
+     "position": 3,
+     "title": "YouTube · StartupWise",
+     "url": "https://www.youtube.com/watch?v=GObnsNMNakQ&t=74"
+    },
+    {
+     "domain": "pcmag.com",
+     "position": 4,
+     "title": "PCMag",
+     "url": "https://www.pcmag.com/picks/the-best-small-business-crm-software"
+    },
+    {
      "domain": "g2.com",
-     "position": 6,
+     "position": 5,
      "title": "G2",
      "url": "https://www.g2.com/categories/crm/small-business"
     },
     {
-     "domain": "forbes.com",
+     "domain": "uschamber.com",
+     "position": 6,
+     "title": "U.S. Chamber of Commerce",
+     "url": "https://www.uschamber.com/co/start/strategy/low-cost-crm-tools"
+    },
+    {
+     "domain": "reddit.com",
      "position": 7,
-     "title": "10 Best Small Business CRM Software Of 2026 – Forbes Advisor",
-     "url": "https://www.forbes.com/advisor/business/software/best-crm-small-business/"
+     "title": "Reddit",
+     "url": "https://www.reddit.com/r/CRM/comments/1e5141p/best_and_inexpensive_crm_for_small_business/"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 8,
+     "title": "YouTube · Secure Online",
+     "url": "https://www.youtube.com/watch?v=-cTLzxdnmgw&t=538"
     }
    ],
    "query": "best crm for small business",
@@ -2119,64 +1825,52 @@
   {
    "citations": [
     {
-     "domain": "asana.com",
+     "domain": "pmi.org",
      "position": 1,
-     "title": "How to Choose the Best Project Management Software [2026] • Asana",
+     "title": "PMI",
+     "url": "https://www.pmi.org/learning/library/how-choose-project-management-software-10014"
+    },
+    {
+     "domain": "asana.com",
+     "position": 2,
+     "title": "Asana",
      "url": "https://asana.com/resources/project-management-software-buyers-guide"
     },
     {
-     "domain": "reddit.com",
-     "position": 2,
-     "title": "How do I pick a project management software? - Reddit",
-     "url": "https://www.reddit.com/r/projectmanagement/comments/1fsajz2/how_do_i_pick_a_project_management_software/"
-    },
-    {
-     "domain": "trimble.com",
-     "position": 3,
-     "title": "5 tips to choose project management software - Trimble",
-     "url": "https://www.trimble.com/en/blog/construction/article/5-tips-for-choosing-your-project-management-software"
-    },
-    {
      "domain": "slack.com",
-     "position": 4,
+     "position": 3,
      "title": "Slack",
      "url": "https://slack.com/blog/productivity/how-to-choose-project-management-software-and-set-your-team-up-for-success"
     },
     {
-     "domain": "projectinsight.com",
+     "domain": "reddit.com",
+     "position": 4,
+     "title": "Reddit",
+     "url": "https://www.reddit.com/r/projectmanagement/comments/1fsajz2/how_do_i_pick_a_project_management_software/"
+    },
+    {
+     "domain": "youtube.com",
      "position": 5,
-     "title": "Project Insight",
-     "url": "https://projectinsight.com/blogs/project-insight-news/10-things-to-look-for-when-choosing-project-management-software"
+     "title": "YouTube · TechRepublic",
+     "url": "https://www.youtube.com/watch?v=MA2B-EZL0hY"
     },
     {
      "domain": "youtube.com",
      "position": 6,
-     "title": "YouTube · CodeLucky",
-     "url": "https://www.youtube.com/watch?v=2Wy80LGzzow&t=13"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 7,
      "title": "",
      "url": "https://www.youtube.com/watch?v=DcEcXq9Zrxw&t=5"
     },
     {
      "domain": "youtube.com",
-     "position": 8,
+     "position": 7,
      "title": "",
-     "url": "https://www.youtube.com/watch?v=MA2B-EZL0hY"
+     "url": "https://www.youtube.com/watch?v=2CPcky1KQJo&vl=en-US"
     },
     {
      "domain": "youtube.com",
-     "position": 9,
-     "title": "Best Project Management Software for Small Business, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=VbE1YZCM2ko&t=126"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 10,
-     "title": "How to Choose Project Management Software: CELO's Key Criteria, Video, watch on YouTube",
-     "url": "https://www.youtube.com/shorts/ZGLrBHbWmwU"
+     "position": 8,
+     "title": "How to Choose the Right Project Management Software for Your Team",
+     "url": "https://www.youtube.com/watch?v=DcEcXq9Zrxw"
     }
    ],
    "query": "how to choose project management software",
@@ -2185,82 +1879,76 @@
   {
    "citations": [
     {
-     "domain": "reddit.com",
-     "position": 1,
-     "title": "Trello vs Asana vs Monday.com vs Another suggestion - Reddit",
-     "url": "https://www.reddit.com/r/startups/comments/1ahmxdj/trello_vs_asana_vs_mondaycom_vs_another_suggestion/"
-    },
-    {
      "domain": "asana.com",
-     "position": 2,
+     "position": 1,
      "title": "Asana vs. Trello - See Trello Alternatives • Asana",
      "url": "https://asana.com/compare/asana-vs-trello"
     },
     {
-     "domain": "forbes.com",
-     "position": 3,
-     "title": "Asana Vs. Trello – Forbes Advisor",
-     "url": "https://www.forbes.com/advisor/business/software/asana-vs-trello/"
+     "domain": "youtube.com",
+     "position": 2,
+     "title": "Trello vs Asana | Side by Side Comparison - Which is best?, Video, watch on YouTube",
+     "url": "https://www.youtube.com/watch?v=EGXPQXmS-o4&t=77"
     },
     {
      "domain": "zapier.com",
-     "position": 4,
+     "position": 3,
      "title": "Trello vs. Asana: Which PM tool is better? | Zapier",
      "url": "https://zapier.com/blog/trello-vs-asana/"
     },
     {
-     "domain": "youtube.com",
-     "position": 5,
-     "title": "Trello vs Asana: Choose Best Project Management Tool for you !, Video, watch on YouTube",
-     "url": "https://www.youtube.com/shorts/En4S2Et4QV4"
-    },
-    {
      "domain": "tasksboard.com",
-     "position": 6,
-     "title": "Trello vs Asana: Full Comparison for 2026 - TasksBoard",
+     "position": 4,
+     "title": "TasksBoard",
      "url": "https://tasksboard.com/blog/trello-vs-asana-comparison"
     },
     {
-     "domain": "efficient.app",
+     "domain": "forbes.com",
+     "position": 5,
+     "title": "Forbes Advisor",
+     "url": "https://www.forbes.com/advisor/business/software/asana-vs-trello/"
+    },
+    {
+     "domain": "cotera.co",
+     "position": 6,
+     "title": "Cotera",
+     "url": "https://cotera.co/articles/asana-vs-trello-comparison"
+    },
+    {
+     "domain": "youtube.com",
      "position": 7,
+     "title": "YouTube · KnowHow Academy",
+     "url": "https://www.youtube.com/shorts/En4S2Et4QV4"
+    },
+    {
+     "domain": "efficient.app",
+     "position": 8,
      "title": "Asana vs Trello: Which Should You Choose? | Efficient App",
      "url": "https://efficient.app/compare/asana-vs-trello"
     },
     {
      "domain": "youtube.com",
-     "position": 8,
-     "title": "Trello vs Asana - Which Project Management tool is better (2024 ... by DeepLaughs on YouTube - Segment Duration: 1 minute 46 seconds - Starts at: 5 minutes 58 seconds - Total Duration: 8 minutes 1 second",
-     "url": "https://www.youtube.com/watch?v=7z0sFMKkP64&t=358"
-    },
-    {
-     "domain": "youtube.com",
      "position": 9,
-     "title": "Trello vs Asana - Which is Better?",
-     "url": "https://www.youtube.com/watch?v=2b7djEE8NKI"
+     "title": "Asana Vs Trello ⚡Choose The Right Project Management Tool With ..., Video, watch on YouTube",
+     "url": "https://www.youtube.com/shorts/tZWG4Imba0c"
     },
     {
-     "domain": "youtube.com",
+     "domain": "theproductivityzone.com",
      "position": 10,
-     "title": "Asana vs Trello vs ClickUp: Stop Making This Mistake",
-     "url": "https://www.youtube.com/watch?v=SOo9I2niTJ4"
+     "title": "Trello vs. Asana: Why I Finally Switched from Trello to Asana",
+     "url": "https://theproductivityzone.com/trello-vs-asana/"
     },
     {
-     "domain": "youtube.com",
+     "domain": "taskrhino.ca",
      "position": 11,
-     "title": "",
-     "url": "https://www.youtube.com/watch?v=FAn3SNFr0ks&t=140"
+     "title": "Asana vs monday.com vs Trello (2026): Costs, Who Fits - TaskRhino",
+     "url": "https://www.taskrhino.ca/en-us/project-management-software/asana-vs-monday-vs-trello/"
     },
     {
      "domain": "youtube.com",
      "position": 12,
-     "title": "",
-     "url": "https://www.youtube.com/watch?v=2b7djEE8NKI&t=58"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 13,
-     "title": "",
-     "url": "https://www.youtube.com/watch?v=SOo9I2niTJ4&t=25"
+     "title": "Trello vs Asana - Which is Better?",
+     "url": "https://www.youtube.com/watch?v=2b7djEE8NKI"
     }
    ],
    "query": "what is the difference between asana and trello",
@@ -2269,64 +1957,28 @@
   {
    "citations": [
     {
-     "domain": "helpdesk.com",
-     "position": 1,
-     "title": "HelpDesk | AI Help Desk Software & Ticketing System for Support Teams",
-     "url": "https://www.helpdesk.com/"
-    },
-    {
      "domain": "pcmag.com",
-     "position": 2,
-     "title": "The Best IT Help Desk Software We've Tested for 2026 | PCMag",
+     "position": 1,
+     "title": "PCMag",
      "url": "https://www.pcmag.com/picks/the-best-it-help-desk-software"
     },
     {
      "domain": "en.wikipedia.org",
-     "position": 3,
-     "title": "Help desk software - Wikipedia",
+     "position": 2,
+     "title": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Help_desk_software"
+    },
+    {
+     "domain": "helpdesk.com",
+     "position": 3,
+     "title": "HelpDesk",
+     "url": "https://www.helpdesk.com/"
     },
     {
      "domain": "manageengine.com",
      "position": 4,
      "title": "ManageEngine",
      "url": "https://www.manageengine.com/products/service-desk/help-desk-software/what-is-help-desk-software.html"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 5,
-     "title": "Help Desk Software Ticketing System Explained in Less Than 60 Seconds, Video, watch on YouTube",
-     "url": "https://www.youtube.com/shorts/pWj24qqXG1I"
-    },
-    {
-     "domain": "sysaid.com",
-     "position": 6,
-     "title": "What is a Help Desk Software Solution?",
-     "url": "https://www.sysaid.com/glossary/help-desk-software-solution"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 7,
-     "title": "How does HelpDesk work? | HelpDesk Demo, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=OE7BhhHuoDQ"
-    },
-    {
-     "domain": "solarwinds.com",
-     "position": 8,
-     "title": "Help Desk Software - IT Glossary - SolarWinds",
-     "url": "https://www.solarwinds.com/resources/it-glossary/help-desk-software"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 9,
-     "title": "5 Best Helpdesk Software for Support Teams in 2026, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=Ng4rBW2yiDA&t=172"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 10,
-     "title": "7 Best IT Helpdesk Ticketing System Software (Full Demo & Comparison), Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=FsUIOLve3bc"
     }
    ],
    "query": "what is a help desk software",
@@ -2407,76 +2059,46 @@
   {
    "citations": [
     {
-     "domain": "paloaltonetworks.com",
-     "position": 1,
-     "title": "What Is SOC 2 Compliance? - Palo Alto Networks",
-     "url": "https://www.paloaltonetworks.com/cyberpedia/soc-2"
-    },
-    {
      "domain": "fortinet.com",
-     "position": 2,
-     "title": "What is SOC 2 Compliance? Guide to SOC 2 Compliance & Certification | Fortinet",
+     "position": 1,
+     "title": "Fortinet",
      "url": "https://www.fortinet.com/resources/cyberglossary/soc-2-compliance"
     },
     {
-     "domain": "secureframe.com",
-     "position": 3,
-     "title": "What is SOC 2? A Beginners Guide to Compliance | Secureframe",
-     "url": "https://secureframe.com/hub/soc-2/what-is-soc-2"
+     "domain": "paloaltonetworks.com",
+     "position": 2,
+     "title": "Palo Alto Networks",
+     "url": "https://www.paloaltonetworks.com/cyberpedia/soc-2"
     },
     {
      "domain": "youtube.com",
-     "position": 4,
+     "position": 3,
      "title": "YouTube · The Knowledge Academy",
      "url": "https://www.youtube.com/watch?v=9BTziLXh6ZM"
     },
     {
      "domain": "a-lign.com",
-     "position": 5,
+     "position": 4,
      "title": "A-LIGN",
      "url": "https://www.a-lign.com/articles/what-is-soc-2-complete-guide"
     },
     {
      "domain": "youtube.com",
-     "position": 6,
+     "position": 5,
      "title": "YouTube · Christian Khoury",
      "url": "https://www.youtube.com/watch?v=syy-0-EF47o&t=22"
     },
     {
      "domain": "optro.ai",
-     "position": 7,
+     "position": 6,
      "title": "Optro",
      "url": "https://optro.ai/blog/soc-2-framework-guide-the-complete-introduction"
     },
     {
-     "domain": "drata.com",
-     "position": 8,
-     "title": "What is SOC 2 Compliance? A Beginner's Guide",
-     "url": "https://drata.com/learn/soc-2/beginners-guide"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 9,
-     "title": "SOC 2 Explained: It's a Report, Not a Certificate | EasyAudit, Video, watch on YouTube",
-     "url": "https://www.youtube.com/shorts/iMH87dKU-TI"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 10,
-     "title": "What Is SOC 2? The Security Report Your Customers Ask For, Video, watch on YouTube",
-     "url": "https://www.youtube.com/shorts/QxpicaMn1eM"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 11,
-     "title": "Should you start SOC 2 now? 3 signals to check #soc2 #compliance #grc, Video, watch on YouTube",
-     "url": "https://www.youtube.com/shorts/SLZ_UKElJfs"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 12,
-     "title": "SOC 2 Compliance: The Hidden Secret That Could Make or Break ..., Video, watch on YouTube",
-     "url": "https://www.youtube.com/shorts/X2ZQFkYiW0s"
+     "domain": "secureframe.com",
+     "position": 7,
+     "title": "Secureframe",
+     "url": "https://secureframe.com/hub/soc-2/what-is-soc-2"
     }
    ],
    "query": "what is soc 2 compliance",
@@ -2487,74 +2109,38 @@
     {
      "domain": "fortinet.com",
      "position": 1,
-     "title": "What Is Single Sign-on (SSO)? Meaning and How It Works? - Fortinet",
+     "title": "Fortinet",
      "url": "https://www.fortinet.com/resources/cyberglossary/single-sign-on"
     },
     {
      "domain": "youtube.com",
      "position": 2,
-     "title": "What Is Single Sign-on (SSO)? How It Works, Video, watch on YouTube",
+     "title": "YouTube · ByteByteGo",
      "url": "https://www.youtube.com/watch?v=O1cRJWYF-g4&t=8"
     },
     {
-     "domain": "learn.microsoft.com",
-     "position": 3,
-     "title": "What is single sign-on in Microsoft Entra ID?",
-     "url": "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/what-is-single-sign-on"
-    },
-    {
      "domain": "okta.com",
-     "position": 4,
+     "position": 3,
      "title": "Okta",
      "url": "https://www.okta.com/blog/identity-security/single-sign-on-sso/"
     },
     {
      "domain": "reddit.com",
-     "position": 5,
+     "position": 4,
      "title": "Reddit's r/sysadmin",
      "url": "https://www.reddit.com/r/sysadmin/comments/7mwsf9/what_is_single_sign_on_sso/"
     },
     {
      "domain": "youtube.com",
-     "position": 6,
+     "position": 5,
      "title": "SSO video overview",
      "url": "https://www.youtube.com/watch?v=O1cRJWYF-g4"
     },
     {
-     "domain": "aws.amazon.com",
-     "position": 7,
-     "title": "What is SSO? - Single Sign-On Explained - AWS",
-     "url": "https://aws.amazon.com/what-is/sso/"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 8,
-     "title": "What Is Single Sign-On (SSO) and How It Works #systemdesign #sso, Video, watch on YouTube",
-     "url": "https://www.youtube.com/shorts/6z-Of3jhEJ4?vl=en-US"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 9,
-     "title": "Single Sign-On (SSO) Explained in Under 60 Seconds!, Video, watch on YouTube",
-     "url": "https://www.youtube.com/shorts/J6u57Th5RpY"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 10,
-     "title": "How Single Sign On (SSO) works!, Video, watch on YouTube",
-     "url": "https://www.youtube.com/shorts/ul4hAGpqpcg"
-    },
-    {
-     "domain": "auth0.com",
-     "position": 11,
-     "title": "What Is Single Sign-On Authentication (SSO) And How Does It Work?",
-     "url": "https://auth0.com/blog/what-is-and-how-does-single-sign-on-work/"
-    },
-    {
-     "domain": "en.wikipedia.org",
-     "position": 12,
-     "title": "Single sign-on - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Single_sign-on"
+     "domain": "learn.microsoft.com",
+     "position": 6,
+     "title": "What is single sign-on in Microsoft Entra ID?",
+     "url": "https://learn.microsoft.com/en-us/entra/identity/enterprise-apps/what-is-single-sign-on"
     }
    ],
    "query": "what is single sign on sso",
@@ -2637,7 +2223,7 @@
     {
      "domain": "uk.adp.com",
      "position": 13,
-     "title": "How payroll software works: features, types and benefits\n\nADP UK\nhttps://uk.adp.com › what-does-payroll-software-do",
+     "title": "How payroll software works: features, types and benefits\n\nADP\nhttps://uk.adp.com › what-does-payroll-software-do",
      "url": "https://uk.adp.com/resources/adp-articles-and-insights/articles/w/what-does-payroll-software-do.aspx"
     },
     {
@@ -2671,52 +2257,70 @@
      "url": "https://www.payrollgrade.com/how-payroll-software-works/#:~:text=Payroll%20software%20generally%20works%20by,saving%20the%20completed%20payroll%20records."
     },
     {
-     "domain": "justworks.com",
+     "domain": "isolvedhcm.com",
      "position": 19,
+     "title": "Understanding Payroll Software\n\nisolved HCM\nhttps://www.isolvedhcm.com › resources › articles › un...",
+     "url": "https://www.isolvedhcm.com/resources/articles/understanding-payroll-software"
+    },
+    {
+     "domain": "justworks.com",
+     "position": 20,
      "title": "A Small Business Guide to Payroll Software and How it ...\n\nJustworks\nhttps://www.justworks.com › blog › how-payroll-softw...",
      "url": "https://www.justworks.com/blog/how-payroll-software-works-a-guide-for-small-businesses"
     },
     {
+     "domain": "netchex.com",
+     "position": 21,
+     "title": "How Does Payroll Software Work?\n\nNetchex\nhttps://netchex.com › Blog › Payroll & Tax",
+     "url": "https://netchex.com/blog/how-does-payroll-software-work/"
+    },
+    {
      "domain": "reddit.com",
-     "position": 20,
+     "position": 22,
      "title": "How do companies with thousands of employees do payroll?\nReddit · \nr/Accounting\n · \n30+ comments\n · \n8 years ago",
      "url": "https://www.reddit.com/r/Accounting/comments/96p6bi/how_do_companies_with_thousands_of_employees_do/"
     },
     {
      "domain": "reddit.com",
-     "position": 21,
+     "position": 23,
      "title": "What Is A Payroll Management System, And How Can It Benefit A Company?\nReddit · \nr/payrollsystem\n · \n2 comments\n · \n3 years ago",
      "url": "https://www.reddit.com/r/payrollsystem/comments/11zb8oo/what_is_a_payroll_management_system_and_how_can/"
     },
     {
      "domain": "quora.com",
-     "position": 22,
+     "position": 24,
      "title": "How does payroll software help in streamlining payroll processes?\nQuora · \n30+ answers\n · \n3 years ago",
      "url": "https://www.quora.com/How-does-payroll-software-help-in-streamlining-payroll-processes"
     },
     {
      "domain": "quora.com",
-     "position": 23,
+     "position": 25,
      "title": "",
      "url": "https://www.quora.com/How-does-payroll-software-help-in-streamlining-payroll-processes?top_ans=1477743679647699"
     },
     {
-     "domain": "isolvedhcm.com",
-     "position": 24,
-     "title": "Understanding Payroll Software\n\nisolved HCM\nhttps://www.isolvedhcm.com › resources › articles › un...",
-     "url": "https://www.isolvedhcm.com/resources/articles/understanding-payroll-software"
-    },
-    {
      "domain": "oysterhr.com",
-     "position": 25,
+     "position": 26,
      "title": "What is a payroll system? How does it work?\n\nOyster HR\nhttps://www.oysterhr.com › glossary › payroll-system",
      "url": "https://www.oysterhr.com/glossary/payroll-system"
     },
     {
-     "domain": "netchex.com",
-     "position": 26,
-     "title": "How Does Payroll Software Work?\n\nNetchex\nhttps://netchex.com › Blog › Payroll & Tax",
-     "url": "https://netchex.com/blog/how-does-payroll-software-work/"
+     "domain": "oysterhr.com",
+     "position": 27,
+     "title": "Payroll System",
+     "url": "https://www.oysterhr.com/glossary/payroll-system#:~:text=Payroll%20system,-As%20your%20business%20grows%2C"
+    },
+    {
+     "domain": "oysterhr.com",
+     "position": 28,
+     "title": "Pros Of Payroll Management...",
+     "url": "https://www.oysterhr.com/glossary/payroll-system#:~:text=Pros%20of%20payroll%20management%20systems"
+    },
+    {
+     "domain": "oysterhr.com",
+     "position": 29,
+     "title": "Related Terms",
+     "url": "https://www.oysterhr.com/glossary/payroll-system#:~:text=Related%20Terms"
     }
    ],
    "query": "how does payroll software work",
@@ -2725,28 +2329,28 @@
   {
    "citations": [
     {
-     "domain": "quickbooks.intuit.com",
+     "domain": "pcmag.com",
      "position": 1,
-     "title": "Best Accounting Software for Small Businesses | QuickBooks",
-     "url": "https://quickbooks.intuit.com/accounting/"
+     "title": "PCMag",
+     "url": "https://www.pcmag.com/picks/the-best-small-business-accounting-software"
     },
     {
-     "domain": "pcmag.com",
+     "domain": "xero.com",
      "position": 2,
-     "title": "The Best Small Business Accounting Software We've Tested for 2026 | PCMag",
-     "url": "https://www.pcmag.com/picks/the-best-small-business-accounting-software"
+     "title": "Xero",
+     "url": "https://www.xero.com/us/accounting-software/"
     },
     {
      "domain": "uschamber.com",
      "position": 3,
-     "title": "Best Free Accounting Software for Small Businesses in 2026",
+     "title": "U.S. Chamber of Commerce",
      "url": "https://www.uschamber.com/co/run/finance/free-accounting-tools-for-small-businesses"
     },
     {
-     "domain": "xero.com",
+     "domain": "quickbooks.intuit.com",
      "position": 4,
-     "title": "Xero",
-     "url": "https://www.xero.com/us/accounting-software/"
+     "title": "QuickBooks",
+     "url": "https://quickbooks.intuit.com/accounting/"
     },
     {
      "domain": "waveapps.com",
@@ -2791,22 +2395,22 @@
      "url": "https://www.microsoft.com/en-us/dynamics-365/resources/what-is-erp"
     },
     {
-     "domain": "tax.thomsonreuters.com",
+     "domain": "coursera.org",
      "position": 4,
+     "title": "Coursera's ERP overview",
+     "url": "https://www.coursera.org/articles/what-is-erp"
+    },
+    {
+     "domain": "tax.thomsonreuters.com",
+     "position": 5,
      "title": "What an ERP system is and how it impacts your business",
      "url": "https://tax.thomsonreuters.com/blog/what-is-an-erp-system-and-why-does-it-matter-for-your-business/"
     },
     {
      "domain": "sap.com",
-     "position": 5,
+     "position": 6,
      "title": "What is ERP? The Essential Guide | SAP",
      "url": "https://www.sap.com/resources/what-is-erp"
-    },
-    {
-     "domain": "coursera.org",
-     "position": 6,
-     "title": "What Is ERP? Understanding Enterprise Resource Planning",
-     "url": "https://www.coursera.org/articles/what-is-erp"
     },
     {
      "domain": "youtube.com",
@@ -2847,50 +2451,26 @@
     {
      "domain": "hubspot.com",
      "position": 1,
-     "title": "Marketing Automation Guide | What is Marketing Automation?",
+     "title": "HubSpot",
      "url": "https://www.hubspot.com/products/marketing/marketing-automation-information"
     },
     {
      "domain": "ibm.com",
      "position": 2,
-     "title": "What is marketing automation? | IBM",
+     "title": "IBM",
      "url": "https://www.ibm.com/think/topics/marketing-automation"
     },
     {
-     "domain": "salesforce.com",
-     "position": 3,
-     "title": "What is Marketing Automation? | Salesforce",
-     "url": "https://www.salesforce.com/marketing/automation/guide/"
-    },
-    {
      "domain": "microsoft.com",
-     "position": 4,
+     "position": 3,
      "title": "Microsoft",
      "url": "https://www.microsoft.com/en-us/dynamics-365/topics/marketing/what-is-marketing-automation"
     },
     {
-     "domain": "sas.com",
-     "position": 5,
-     "title": "What is marketing automation? | SAS",
-     "url": "https://www.sas.com/en_us/insights/articles/marketing/what-is-marketing-automation.html"
-    },
-    {
-     "domain": "ventureharbour.com",
-     "position": 6,
-     "title": "7 Best Marketing Automation Software (2026)",
-     "url": "https://ventureharbour.com/marketing-automation-software/"
-    },
-    {
-     "domain": "en.wikipedia.org",
-     "position": 7,
-     "title": "Marketing automation - Wikipedia",
-     "url": "https://en.wikipedia.org/wiki/Marketing_automation"
-    },
-    {
-     "domain": "digitalmarketinginstitute.com",
-     "position": 8,
-     "title": "The Ultimate Guide to Marketing Automation | Digital Marketing Institute",
-     "url": "https://digitalmarketinginstitute.com/blog/the-ultimate-guide-to-marketing-automation"
+     "domain": "salesforce.com",
+     "position": 4,
+     "title": "Salesforce",
+     "url": "https://www.salesforce.com/marketing/automation/guide/"
     }
    ],
    "query": "what is marketing automation software",
@@ -2899,28 +2479,28 @@
   {
    "citations": [
     {
-     "domain": "reddit.com",
-     "position": 1,
-     "title": "What's the best email marketing platform to consider? - Reddit",
-     "url": "https://www.reddit.com/r/DigitalMarketing/comments/1qauudt/whats_the_best_email_marketing_platform_to/"
-    },
-    {
      "domain": "youtube.com",
-     "position": 2,
-     "title": "The 5 Best Email Marketing Platforms for 2026, Video, watch on YouTube",
+     "position": 1,
+     "title": "YouTube · Santrel Media",
      "url": "https://www.youtube.com/watch?v=EYia33AqZoo&t=48"
     },
     {
-     "domain": "zapier.com",
-     "position": 3,
-     "title": "The 8 Best Free Email Marketing Services in 2026 | Zapier",
-     "url": "https://zapier.com/blog/free-email-marketing-software/"
-    },
-    {
      "domain": "ventureharbour.com",
-     "position": 4,
+     "position": 2,
      "title": "Venture Harbour",
      "url": "https://ventureharbour.com/email-marketing-software-tools-one-best/"
+    },
+    {
+     "domain": "reddit.com",
+     "position": 3,
+     "title": "Reddit · r/DigitalMarketing",
+     "url": "https://www.reddit.com/r/DigitalMarketing/comments/1qauudt/whats_the_best_email_marketing_platform_to/"
+    },
+    {
+     "domain": "zapier.com",
+     "position": 4,
+     "title": "Zapier",
+     "url": "https://zapier.com/blog/free-email-marketing-software/"
     },
     {
      "domain": "youtube.com",
@@ -2937,62 +2517,44 @@
     {
      "domain": "salesforce.com",
      "position": 1,
-     "title": "What is a Customer Data Platform (CDP)? | Salesforce",
+     "title": "Salesforce",
      "url": "https://www.salesforce.com/marketing/data/what-is-a-customer-data-platform/"
     },
     {
      "domain": "en.wikipedia.org",
      "position": 2,
-     "title": "Customer data platform - Wikipedia",
+     "title": "Wikipedia",
      "url": "https://en.wikipedia.org/wiki/Customer_data_platform"
     },
     {
-     "domain": "databricks.com",
-     "position": 3,
-     "title": "What Is a Customer Data Platform (CDP)?",
-     "url": "https://www.databricks.com/discover/enterprise-data-platform/cdp"
-    },
-    {
      "domain": "tealium.com",
-     "position": 4,
-     "title": "What is a Customer Data Platform (CDP)? - Tealium",
+     "position": 3,
+     "title": "Tealium",
      "url": "https://tealium.com/resource/fundamentals/what-is-a-cdp/"
     },
     {
-     "domain": "oracle.com",
-     "position": 5,
-     "title": "customer data platform (CDP) - Oracle",
-     "url": "https://www.oracle.com/cx/customer-data-platform/what-is-cdp/"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 6,
-     "title": "What is a Customer Data Platform (CDP)? | Twilio Segment, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=6dn4H6Qrauc&t=98"
-    },
-    {
-     "domain": "business.adobe.com",
-     "position": 7,
-     "title": "Customer data platforms: How CDPs work and what makes Adobe different",
-     "url": "https://business.adobe.com/blog/basics/what-is-a-customer-data-platform"
+     "domain": "databricks.com",
+     "position": 4,
+     "title": "Databricks",
+     "url": "https://www.databricks.com/discover/enterprise-data-platform/cdp"
     },
     {
      "domain": "rudderstack.com",
-     "position": 8,
-     "title": "What is a Customer Data Platform (CDP)?",
+     "position": 5,
+     "title": "RudderStack",
      "url": "https://www.rudderstack.com/blog/what-is-a-customer-data-platform-cdp/"
     },
     {
      "domain": "hightouch.com",
-     "position": 9,
-     "title": "What Is a Customer Data Platform (CDP)? The Complete Guide | Hightouch",
+     "position": 6,
+     "title": "Hightouch",
      "url": "https://hightouch.com/blog/what-is-a-customer-data-platform-cdp"
     },
     {
-     "domain": "snowflake.com",
-     "position": 10,
-     "title": "What Is a Customer Data Platform (CDP)?",
-     "url": "https://www.snowflake.com/en/fundamentals/customer-data-platform/"
+     "domain": "business.adobe.com",
+     "position": 7,
+     "title": "Adobe for Business",
+     "url": "https://business.adobe.com/blog/basics/what-is-a-customer-data-platform"
     }
    ],
    "query": "what is a customer data platform",
@@ -3021,44 +2583,44 @@
     {
      "domain": "atlassian.com",
      "position": 4,
-     "title": "Product analytics | Atlassian",
+     "title": "Atlassian",
      "url": "https://www.atlassian.com/agile/product-management/product-analytics"
     },
     {
-     "domain": "fullstory.com",
+     "domain": "youtube.com",
      "position": 5,
+     "title": "YouTube · Pendo",
+     "url": "https://www.youtube.com/watch?v=6_RI9oWH1ZY&t=6"
+    },
+    {
+     "domain": "heap.io",
+     "position": 6,
+     "title": "www.heap.io",
+     "url": "https://www.heap.io/topics/what-is-product-analytics"
+    },
+    {
+     "domain": "fullstory.com",
+     "position": 7,
      "title": "What is Product Analytics? A Guide for Modern Digital Teams - Fullstory",
      "url": "https://www.fullstory.com/blog/product-analytics/"
     },
     {
-     "domain": "youtube.com",
-     "position": 6,
-     "title": "Product analytics, explained: How to become data-driven, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=6_RI9oWH1ZY&t=6"
-    },
-    {
      "domain": "glassbox.com",
-     "position": 7,
+     "position": 8,
      "title": "What Is Product Analytics? The Complete Guide - Glassbox",
      "url": "https://www.glassbox.com/product-analytics/"
     },
     {
      "domain": "youtube.com",
-     "position": 8,
+     "position": 9,
      "title": "One-Hour Product Analytics Tutorial, Video, watch on YouTube",
      "url": "https://www.youtube.com/watch?v=5O4ST-R5ZVw&t=19"
     },
     {
      "domain": "datadoghq.com",
-     "position": 9,
+     "position": 10,
      "title": "Product Analytics | Datadog",
      "url": "https://www.datadoghq.com/product/product-analytics/"
-    },
-    {
-     "domain": "heap.io",
-     "position": 10,
-     "title": "What is Product Analytics?",
-     "url": "https://www.heap.io/topics/what-is-product-analytics"
     },
     {
      "domain": "pendo.io",
@@ -3099,56 +2661,56 @@
     {
      "domain": "forbes.com",
      "position": 4,
-     "title": "Salesforce vs. HubSpot (2026 Comparison) – Forbes Advisor",
+     "title": "Forbes",
      "url": "https://www.forbes.com/advisor/business/software/salesforce-vs-hubspot/"
     },
     {
-     "domain": "vexcosolutions.com",
+     "domain": "youtube.com",
      "position": 5,
-     "title": "HubSpot vs Salesforce: comparison and verdict",
-     "url": "https://vexcosolutions.com/en/blog/hubspot-vs-salesforce-comparison/"
+     "title": "YouTube · CRM Central",
+     "url": "https://www.youtube.com/watch?v=-G5tJLlI65Y"
     },
     {
-     "domain": "youtube.com",
+     "domain": "zapier.com",
      "position": 6,
-     "title": "HubSpot vs Salesforce - Which CRM Software Should You Use?, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=-G5tJLlI65Y"
+     "title": "Zapier",
+     "url": "https://zapier.com/blog/hubspot-vs-salesforce/"
     },
     {
      "domain": "youtube.com",
      "position": 7,
-     "title": "Hubspot vs Salesforce: The Best Tools for Marketing Automation, Video, watch on YouTube",
+     "title": "",
      "url": "https://www.youtube.com/watch?v=t00_wunUJ5E"
     },
     {
-     "domain": "zapier.com",
+     "domain": "youtube.com",
      "position": 8,
-     "title": "HubSpot vs. Salesforce: Which is right for you?",
-     "url": "https://zapier.com/blog/hubspot-vs-salesforce/"
+     "title": "",
+     "url": "https://www.youtube.com/watch?v=jvp0U6vQF8I&vl=en&t=20"
+    },
+    {
+     "domain": "vexcosolutions.com",
+     "position": 9,
+     "title": "HubSpot vs Salesforce: comparison and verdict",
+     "url": "https://vexcosolutions.com/en/blog/hubspot-vs-salesforce-comparison/"
     },
     {
      "domain": "crmswitch.com",
-     "position": 9,
+     "position": 10,
      "title": "HubSpot vs Salesforce Comparison - CRM Switch",
      "url": "https://crmswitch.com/hubspot-vs-salesforce/"
     },
     {
      "domain": "youtube.com",
-     "position": 10,
+     "position": 11,
      "title": "HubSpot vs. Salesforce: Why “Move-In Ready” Beats Building from Scratch 🏡, Video, watch on YouTube",
      "url": "https://www.youtube.com/shorts/b16TLkckNpM"
     },
     {
      "domain": "youtube.com",
-     "position": 11,
+     "position": 12,
      "title": "Salesforce vs HubSpot (2025) | Which One is actually Better?",
      "url": "https://www.youtube.com/watch?v=jvp0U6vQF8I&vl=en"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 12,
-     "title": "",
-     "url": "https://www.youtube.com/watch?v=jvp0U6vQF8I&vl=en&t=20"
     }
    ],
    "query": "what is the difference between hubspot and salesforce",
@@ -3159,80 +2721,248 @@
     {
      "domain": "reddit.com",
      "position": 1,
-     "title": "How to reduce SaaS churn (after analyzing 100+ companies ...",
+     "title": "How to reduce SaaS churn (after analyzing 100 ...\n\nReddit · r/CustomerSuccess\n10+ comments · 9 months ago",
      "url": "https://www.reddit.com/r/CustomerSuccess/comments/1r8e5nq/how_to_reduce_saas_churn_after_analyzing_100/"
     },
     {
-     "domain": "youtube.com",
+     "domain": "reddit.com",
      "position": 2,
-     "title": "How to Reduce SaaS Churn (4-Step Framework), Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=erbZSj6irUI"
+     "title": "Customer Success people—what actually works to ...",
+     "url": "https://www.reddit.com/r/CustomerSuccess/comments/1j6jtd8/customer_success_peoplewhat_actually_works_to/"
     },
     {
-     "domain": "youtube.com",
+     "domain": "reddit.com",
      "position": 3,
-     "title": "How to Reduce SaaS Churn to 0% (flow revealed), Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=HrOp5FtcoxM&t=6"
+     "title": "How we're trying to reduce SaaS churn (and what we ...",
+     "url": "https://www.reddit.com/r/SaaS/comments/1nt0kgy/how_were_trying_to_reduce_saas_churn_and_what/"
     },
     {
-     "domain": "revenera.com",
+     "domain": "saastr.com",
      "position": 4,
-     "title": "Revenera",
-     "url": "https://www.revenera.com/blog/software-monetization/saas-churn-rate-ultimate-survival-guide/"
+     "title": "Dear SaaStr: How Can I Reduce Our Churn Rate in SaaS?\n\nsaastr.com\nhttps://www.saastr.com › can-reduce-saas-churn-rate",
+     "url": "https://www.saastr.com/can-reduce-saas-churn-rate/"
     },
     {
-     "domain": "linkedin.com",
+     "domain": "saastr.com",
      "position": 5,
-     "title": "LinkedIn · Revenera",
-     "url": "https://www.linkedin.com/pulse/why-churn-silent-killer-saas-how-stop-revenera-fskae"
+     "title": "Read more",
+     "url": "https://www.saastr.com/can-reduce-saas-churn-rate/#:~:text=%234.%20Visit%20More%20Customers%20in,them%20in%20person.%20More%20here."
     },
     {
      "domain": "youtube.com",
      "position": 6,
-     "title": "YouTube · Oskar Bader | DesignWithValue",
-     "url": "https://www.youtube.com/watch?v=dNZBBug2gRI&t=10"
+     "title": "How to Reduce SaaS Churn (4-Step Framework)\nYouTube · Henry Purchase\nJan 13, 2026",
+     "url": "https://www.youtube.com/watch?v=erbZSj6irUI"
     },
     {
-     "domain": "chargebee.com",
+     "domain": "youtube.com",
      "position": 7,
-     "title": "Chargebee",
-     "url": "https://www.chargebee.com/blog/the-craft-and-craftiness-of-interpreting-saas-churn/"
+     "title": "From 0 seconds, SaaS Churn. 1 of 7.",
+     "url": "https://www.youtube.com/watch?v=erbZSj6irUI&t=0"
     },
     {
      "domain": "youtube.com",
      "position": 8,
-     "title": "",
-     "url": "https://www.youtube.com/watch?v=mDiVVA7DAh8"
+     "title": "From 43 seconds, Churn example. 2 of 7.",
+     "url": "https://www.youtube.com/watch?v=erbZSj6irUI&t=43"
     },
     {
      "domain": "youtube.com",
      "position": 9,
-     "title": "How to Reduce SaaS Churn by Making Your Product ..., Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=NynuI7Z-3CI&t=41"
+     "title": "From 1 minute, 41 seconds, Step 1. 3 of 7.",
+     "url": "https://www.youtube.com/watch?v=erbZSj6irUI&t=101"
     },
     {
      "domain": "youtube.com",
      "position": 10,
-     "title": "Reduce Customer Churn: 7 Proven Strategies, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=Y97yobE5S98&t=24"
+     "title": "From 4 minutes, 17 seconds, Step 2. 4 of 7.",
+     "url": "https://www.youtube.com/watch?v=erbZSj6irUI&t=257"
     },
     {
-     "domain": "saastr.com",
+     "domain": "youtube.com",
      "position": 11,
-     "title": "Dear SaaStr: How Can I Reduce Our Churn Rate in SaaS?",
-     "url": "https://www.saastr.com/can-reduce-saas-churn-rate/"
+     "title": "From 6 minutes, 37 seconds, Step 3. 5 of 7.",
+     "url": "https://www.youtube.com/watch?v=erbZSj6irUI&t=397"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 12,
+     "title": "From 8 minutes, 25 seconds, Step 4. 6 of 7.",
+     "url": "https://www.youtube.com/watch?v=erbZSj6irUI&t=505"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 13,
+     "title": "From 10 minutes, 1 second, Conclusion. 7 of 7.",
+     "url": "https://www.youtube.com/watch?v=erbZSj6irUI&t=601"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 14,
+     "title": "How to Reduce SaaS Churn Without Building More Features\nYouTube · Oskar Bader | DesignWithValue\n1 month ago",
+     "url": "https://www.youtube.com/watch?v=dNZBBug2gRI"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 15,
+     "title": "From 0 seconds, How to reduce SaaS churn without building new features. 1 of 7.",
+     "url": "https://www.youtube.com/watch?v=dNZBBug2gRI&t=0"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 16,
+     "title": "From 17 seconds, Tip 1: Fix your journey to value to activate & keep your users. 2 of 7.",
+     "url": "https://www.youtube.com/watch?v=dNZBBug2gRI&t=17"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 17,
+     "title": "From 2 minutes, 23 seconds, Tip 2: Track login activity to prevent churn before it even happens. 3 of 7.",
+     "url": "https://www.youtube.com/watch?v=dNZBBug2gRI&t=143"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 18,
+     "title": "From 3 minutes, 33 seconds, Tip 3: Stop selling to customers who always churn. 4 of 7.",
+     "url": "https://www.youtube.com/watch?v=dNZBBug2gRI&t=213"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 19,
+     "title": "From 5 minutes, 5 seconds, Tip 4: Use an annual plan to keep customers longer. 5 of 7.",
+     "url": "https://www.youtube.com/watch?v=dNZBBug2gRI&t=305"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 20,
+     "title": "From 6 minutes, 22 seconds, Tip 5: Offer a pause option to encourage customers to return.. 6 of 7.",
+     "url": "https://www.youtube.com/watch?v=dNZBBug2gRI&t=382"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 21,
+     "title": "From 7 minutes, 48 seconds, Your next step. 7 of 7.",
+     "url": "https://www.youtube.com/watch?v=dNZBBug2gRI&t=468"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 22,
+     "title": "Reduce Customer Churn: 7 Proven Strategies\nYouTube · TK Kader\nDec 22, 2024",
+     "url": "https://www.youtube.com/watch?v=Y97yobE5S98"
     },
     {
      "domain": "opexengine.com",
-     "position": 12,
-     "title": "8 Strategies to Reduce SaaS Churn - OPEXEngine",
+     "position": 23,
+     "title": "8 Strategies to Reduce SaaS Churn\n\nOPEXEngine\nhttps://www.opexengine.com › post › 8-strategies-to-re...",
      "url": "https://www.opexengine.com/post/8-strategies-to-reduce-saas-churn"
     },
     {
-     "domain": "customerscore.io",
-     "position": 13,
-     "title": "How to Reduce Churn in SaaS: 8 Strategies That Work",
-     "url": "https://www.customerscore.io/blog/churn-prevention-in-saas-8-strategies-that-actually-work-backed-by-data"
+     "domain": "reddit.com",
+     "position": 24,
+     "title": "",
+     "url": "https://www.reddit.com/r/CustomerSuccess/comments/1j6jtd8/customer_success_peoplewhat_actually_works_to/mgp5te3/"
+    },
+    {
+     "domain": "reddit.com",
+     "position": 25,
+     "title": "",
+     "url": "https://www.reddit.com/r/CustomerSuccess/comments/1j6jtd8/customer_success_peoplewhat_actually_works_to/mgpdlqv/"
+    },
+    {
+     "domain": "reddit.com",
+     "position": 26,
+     "title": "",
+     "url": "https://www.reddit.com/r/CustomerSuccess/comments/1j6jtd8/customer_success_peoplewhat_actually_works_to/mgpz9n2/"
+    },
+    {
+     "domain": "quora.com",
+     "position": 27,
+     "title": "How do you reduce churn in a B2B SaaS company?\nQuora · \n40+ answers\n · \n6 months ago",
+     "url": "https://www.quora.com/How-do-you-reduce-churn-in-a-B2B-SaaS-company"
+    },
+    {
+     "domain": "quora.com",
+     "position": 28,
+     "title": "",
+     "url": "https://www.quora.com/How-do-you-reduce-churn-in-a-B2B-SaaS-company?top_ans=58696989"
+    },
+    {
+     "domain": "quora.com",
+     "position": 29,
+     "title": "",
+     "url": "https://www.quora.com/How-do-you-reduce-churn-in-a-B2B-SaaS-company?top_ans=143129680"
+    },
+    {
+     "domain": "quora.com",
+     "position": 30,
+     "title": "",
+     "url": "https://www.quora.com/How-do-you-reduce-churn-in-a-B2B-SaaS-company?top_ans=117523327"
+    },
+    {
+     "domain": "quora.com",
+     "position": 31,
+     "title": "How to reduce SaaS churn from customers who don't get value from your ...\nQuora · \n30+ answers\n · \n3 years ago",
+     "url": "https://www.quora.com/How-do-you-reduce-SaaS-churn-from-customers-who-don-t-get-value-from-your-service-or-app-without-losing-paying-clients"
+    },
+    {
+     "domain": "linkedin.com",
+     "position": 32,
+     "title": "Why Churn is the Silent Killer of SaaS (and How to Stop it)\n\nLinkedIn · Revenera\n3 reactions · 7 months ago",
+     "url": "https://www.linkedin.com/pulse/why-churn-silent-killer-saas-how-stop-revenera-fskae"
+    },
+    {
+     "domain": "customergauge.com",
+     "position": 33,
+     "title": "8 Proven Strategies to Reduce B2B Customer Churn\n\nCustomerGauge\nhttps://customergauge.com › Blog Index",
+     "url": "https://customergauge.com/blog/strategies-to-reduce-customer-churn"
+    },
+    {
+     "domain": "customergauge.com",
+     "position": 34,
+     "title": "Read more",
+     "url": "https://customergauge.com/blog/strategies-to-reduce-customer-churn#:~:text=To%20reduce%20customer%20churn%2C%20measure,of%20feedback%20within%2048%20hours."
+    },
+    {
+     "domain": "revenera.com",
+     "position": 35,
+     "title": "SaaS Churn Rate: Your Ultimate Survival Guide\n\nRevenera\nhttps://www.revenera.com › blog › software-monetization",
+     "url": "https://www.revenera.com/blog/software-monetization/saas-churn-rate-ultimate-survival-guide/"
+    },
+    {
+     "domain": "revenera.com",
+     "position": 36,
+     "title": "Monitoring Your SaaS Churn...",
+     "url": "https://www.revenera.com/blog/software-monetization/saas-churn-rate-ultimate-survival-guide/#%C2%A70"
+    },
+    {
+     "domain": "revenera.com",
+     "position": 37,
+     "title": "Churn Analytics: Prediction...",
+     "url": "https://www.revenera.com/blog/software-monetization/saas-churn-rate-ultimate-survival-guide/#%C2%A74"
+    },
+    {
+     "domain": "productfruits.com",
+     "position": 38,
+     "title": "Which Tools Help Reduce Churn Rate? 9 SaaS Solutions\n\nProduct Fruits\nhttps://productfruits.com › blog › which-tools-help-red...",
+     "url": "https://productfruits.com/blog/which-tools-help-reduce-churn-rate"
+    },
+    {
+     "domain": "productfruits.com",
+     "position": 39,
+     "title": "Why Churn Happens - And...",
+     "url": "https://productfruits.com/blog/which-tools-help-reduce-churn-rate#:~:text=Why%20Churn%20Happens%20%2D%20and%20Where%20Tools%20Intervene,-Before%20choosing%20tools%2C%20it"
+    },
+    {
+     "domain": "productfruits.com",
+     "position": 40,
+     "title": "Settings",
+     "url": "https://productfruits.com/blog/which-tools-help-reduce-churn-rate#:~:text=Settings,-CC%2Fsubtitles"
+    },
+    {
+     "domain": "productfruits.com",
+     "position": 41,
+     "title": "3. Gainsight: Best For...",
+     "url": "https://productfruits.com/blog/which-tools-help-reduce-churn-rate#:~:text=3.%20Gainsight%3A%20Best%20for%20Enterprise%20Customer%20Success,-What%20it%20is%3A%20Gainsight"
     }
    ],
    "query": "how to reduce saas churn",
@@ -3307,136 +3037,10 @@
   {
    "citations": [
     {
-     "domain": "reddit.com",
+     "domain": "pcmag.com",
      "position": 1,
-     "title": "Which online meeting platform is better..?\n\nReddit · r/RealEstateTechnology\n20+ comments · 1 year ago",
-     "url": "https://www.reddit.com/r/RealEstateTechnology/comments/1lnqws3/which_online_meeting_platform_is_better/"
-    },
-    {
-     "domain": "reddit.com",
-     "position": 2,
-     "title": "29 answers",
-     "url": "https://www.reddit.com/r/RealEstateTechnology/comments/1lnqws3/which_online_meeting_platform_is_better/n0ht5di/"
-    },
-    {
-     "domain": "getvoip.com",
-     "position": 3,
-     "title": "We Compared 7 Best Video Conferencing Apps\n\nGetVoIP\nhttps://getvoip.com › web-conferencing",
-     "url": "https://getvoip.com/web-conferencing/"
-    },
-    {
-     "domain": "getvoip.com",
-     "position": 4,
-     "title": "Read more",
-     "url": "https://getvoip.com/web-conferencing/#:~:text=Overview%20of%20Best%20Video%20Conferencing,Apps&text=My%20Favorite%20Platform%20for%20Usability,%2D%20Dialpad&text=My%20Favorite%20Platform%20for%20SMBs,%2D%20GoTo%20Meeting&text=My%20Favorite%20Platform%20for%20Healthcare,Professionals%20%2D%20RingCentral"
-    },
-    {
-     "domain": "slack.com",
-     "position": 5,
-     "title": "The Best Video Conferencing Platforms of 2026\n\nSlack\nhttps://slack.com › blog › collaboration › video-conferen...",
-     "url": "https://slack.com/blog/collaboration/video-conferencing-platforms"
-    },
-    {
-     "domain": "slack.com",
-     "position": 6,
-     "title": "Read more",
-     "url": "https://slack.com/blog/collaboration/video-conferencing-platforms#:~:text=Popular%20video%20conferencing%20platforms%20include,when%20choosing%20video%20conferencing%20software."
-    },
-    {
-     "domain": "pcmag.com",
-     "position": 7,
-     "title": "The Best Video Conferencing Software for 2026\n\nPCMag\nhttps://www.pcmag.com › picks › the-best-video-confer...",
+     "title": "PCMag",
      "url": "https://www.pcmag.com/picks/the-best-video-conferencing-software"
-    },
-    {
-     "domain": "pcmag.com",
-     "position": 8,
-     "title": "Read more",
-     "url": "https://www.pcmag.com/picks/the-best-video-conferencing-software#:~:text=Best%20Overall,Zoom%20Workplace&text=Competitive%20price&text=Best%20for%20Growing%20Businesses,Webex%20by%20Cisco&text=Competitive%20price&text=Best%20for%20Google%20Workspace%20Users"
-    },
-    {
-     "domain": "pcmag.com",
-     "position": 9,
-     "title": "Our Top Tested Picks",
-     "url": "https://www.pcmag.com/picks/the-best-video-conferencing-software#our-top-tested-picks"
-    },
-    {
-     "domain": "pcmag.com",
-     "position": 10,
-     "title": "What Is Video Conferencing...",
-     "url": "https://www.pcmag.com/picks/the-best-video-conferencing-software#what-is-video-conferencing-software"
-    },
-    {
-     "domain": "pcmag.com",
-     "position": 11,
-     "title": "How Much Does Video...",
-     "url": "https://www.pcmag.com/picks/the-best-video-conferencing-software#how-much-does-video-conferencing-software-cost"
-    },
-    {
-     "domain": "reddit.com",
-     "position": 12,
-     "title": "What Video Conferencing companies do you use?\n\nReddit · r/sysadmin\n10+ comments · 7 years ago",
-     "url": "https://www.reddit.com/r/sysadmin/comments/ctklqp/what_video_conferencing_companies_do_you_use/"
-    },
-    {
-     "domain": "reddit.com",
-     "position": 13,
-     "title": "11 answers",
-     "url": "https://www.reddit.com/r/sysadmin/comments/ctklqp/what_video_conferencing_companies_do_you_use/exlezzb/"
-    },
-    {
-     "domain": "zapier.com",
-     "position": 14,
-     "title": "The best video conferencing software for teams in 2026\n\nZapier\nhttps://zapier.com › App picks › Best apps",
-     "url": "https://zapier.com/blog/best-video-conferencing-apps/"
-    },
-    {
-     "domain": "zapier.com",
-     "position": 15,
-     "title": "Read more",
-     "url": "https://zapier.com/blog/best-video-conferencing-apps/#:~:text=Zoom%20for%20reliable%2C%20large%20video,team%20chat%20and%20video%20conferencing"
-    },
-    {
-     "domain": "g2.com",
-     "position": 16,
-     "title": "Best Video Conferencing Software for Small Business\n\nG2\nhttps://www.g2.com › categories › small-business",
-     "url": "https://www.g2.com/categories/video-conferencing/small-business"
-    },
-    {
-     "domain": "gartner.com",
-     "position": 17,
-     "title": "Best Meeting Solutions Reviews 2026 | Gartner Peer Insights\n\nGartner\nhttps://www.gartner.com › reviews › market › meeting-...",
-     "url": "https://www.gartner.com/reviews/market/meeting-solutions"
-    },
-    {
-     "domain": "gartner.com",
-     "position": 18,
-     "title": "Read more",
-     "url": "https://www.gartner.com/reviews/market/meeting-solutions#:~:text=Microsoft%20Skype%20for%20Business%20Online,and%20online%20meetings%20for%20organizations."
-    },
-    {
-     "domain": "quora.com",
-     "position": 19,
-     "title": "What are the best video conferencing apps for companies?\n\nQuora\n30+ answers · 6 years ago",
-     "url": "https://www.quora.com/What-are-the-best-video-conferencing-apps-for-companies"
-    },
-    {
-     "domain": "quora.com",
-     "position": 20,
-     "title": "35 answers",
-     "url": "https://www.quora.com/What-are-the-best-video-conferencing-apps-for-companies?top_ans=226745174"
-    },
-    {
-     "domain": "layer3labs.io",
-     "position": 21,
-     "title": "Automatic speaker tracking · Room-by-room ScalabilityLayer3Labs",
-     "url": "https://www.layer3labs.io/gear/reviews/owl-labs-meeting-4-360-conference-speakerphone"
-    },
-    {
-     "domain": "tomshardware.com",
-     "position": 22,
-     "title": "Images are bright and evenly-lit · Voice sounded crisp, clear, and relatively fullTom's Hardware",
-     "url": "https://www.tomshardware.com/peripherals/webcams/logitech-mx-brio-review"
     }
    ],
    "query": "best video conferencing software for business",
@@ -3447,62 +3051,32 @@
     {
      "domain": "fortinet.com",
      "position": 1,
-     "title": "What is Endpoint Security? How Does It Work? | Fortinet",
+     "title": "Fortinet",
      "url": "https://www.fortinet.com/resources/cyberglossary/what-is-endpoint-security"
     },
     {
-     "domain": "ibm.com",
-     "position": 2,
-     "title": "What Is Endpoint Security? | IBM",
-     "url": "https://www.ibm.com/think/topics/endpoint-security"
-    },
-    {
-     "domain": "aws.amazon.com",
-     "position": 3,
-     "title": "What is Endpoint Security? - Endpoint Protection Explained - AWS",
-     "url": "https://aws.amazon.com/what-is/endpoint-security/"
-    },
-    {
      "domain": "crowdstrike.com",
-     "position": 4,
+     "position": 2,
      "title": "CrowdStrike",
      "url": "https://www.crowdstrike.com/en-us/cybersecurity-101/endpoint-security/endpoint-protection-software/"
     },
     {
+     "domain": "ibm.com",
+     "position": 3,
+     "title": "IBM",
+     "url": "https://www.ibm.com/think/topics/endpoint-security"
+    },
+    {
      "domain": "paloaltonetworks.com",
-     "position": 5,
+     "position": 4,
      "title": "Palo Alto Networks",
      "url": "https://www.paloaltonetworks.com/cyberpedia/what-is-endpoint-security-software"
     },
     {
-     "domain": "youtube.com",
-     "position": 6,
-     "title": "Endpoint Security Explained: Benefits and How it Works, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=izHS7DPSuhE&vl=en&t=2"
-    },
-    {
-     "domain": "gartner.com",
-     "position": 7,
-     "title": "Best Endpoint Protection Reviews 2026 | Gartner Peer Insights",
-     "url": "https://www.gartner.com/reviews/market/endpoint-protection"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 8,
-     "title": "Cybersecurity Basics: Endpoint Security Explained - How Hackers ..., Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=Sn9RXlbuVb8&vl=en&t=10"
-    },
-    {
-     "domain": "checkpoint.com",
-     "position": 9,
-     "title": "Endpoint Security - Check Point Software",
-     "url": "https://www.checkpoint.com/solutions/endpoint-security/"
-    },
-    {
-     "domain": "sophos.com",
-     "position": 10,
-     "title": "What Is Endpoint Security?",
-     "url": "https://www.sophos.com/en-us/cybersecurity-explained/what-is-endpoint-security"
+     "domain": "aws.amazon.com",
+     "position": 5,
+     "title": "Amazon Web Services (AWS)",
+     "url": "https://aws.amazon.com/what-is/endpoint-security/"
     }
    ],
    "query": "what is endpoint security software",
@@ -3511,118 +3085,16 @@
   {
    "citations": [
     {
-     "domain": "reddit.com",
+     "domain": "proofpoint.com",
      "position": 1,
-     "title": "Best overall password manager for a small business?\n\nReddit · r/PasswordManagers\n50+ comments · 1 year ago",
-     "url": "https://www.reddit.com/r/PasswordManagers/comments/1oy1tu4/best_overall_password_manager_for_a_small_business/"
-    },
-    {
-     "domain": "reddit.com",
-     "position": 2,
-     "title": "51 answers",
-     "url": "https://www.reddit.com/r/PasswordManagers/comments/1oy1tu4/best_overall_password_manager_for_a_small_business/np2bm06/"
-    },
-    {
-     "domain": "1password.com",
-     "position": 3,
-     "title": "Password Manager for Business Security\n\n1Password\nhttps://1password.com › business-security",
-     "url": "https://1password.com/business-security"
+     "title": "Proofpoint",
+     "url": "https://www.proofpoint.com/us/threat-reference/password-manager"
     },
     {
      "domain": "pcmag.com",
-     "position": 4,
-     "title": "The Best Business Password Managers for 2026\n\nPCMag\nhttps://www.pcmag.com › ... › Password Managers",
+     "position": 2,
+     "title": "PCMag",
      "url": "https://www.pcmag.com/picks/the-best-password-managers-for-businesses"
-    },
-    {
-     "domain": "staysafeonline.org",
-     "position": 5,
-     "title": "What Is a Password Manager? Time to Log in Safer\n\nNational Cybersecurity Alliance\nhttps://www.staysafeonline.org › articles › password-ma...",
-     "url": "https://www.staysafeonline.org/articles/password-managers"
-    },
-    {
-     "domain": "thesmallbusinessexpo.com",
-     "position": 6,
-     "title": "What Is A Password Manager And Can You Trust It?\n\nSmall Business Expo\nhttps://www.thesmallbusinessexpo.com › blog › what-is-...",
-     "url": "https://www.thesmallbusinessexpo.com/blog/what-is-a-password-manager/"
-    },
-    {
-     "domain": "reddit.com",
-     "position": 7,
-     "title": "Password manager for a small business managing client ...\n\nReddit · r/smallbusiness\n20+ comments · 2 months ago",
-     "url": "https://www.reddit.com/r/smallbusiness/comments/1w9r6b5/password_manager_for_a_small_business_managing/"
-    },
-    {
-     "domain": "nytimes.com",
-     "position": 8,
-     "title": "The 2 Best Password Managers of 2026 | Reviews by Wirecutter\n4 weeks ago\nMax Eddy · The New York Times\nWriter for Wirecutter",
-     "url": "https://www.nytimes.com/wirecutter/reviews/best-password-managers/"
-    },
-    {
-     "domain": "reddit.com",
-     "position": 9,
-     "title": "Password Managers\nPopular comment · Personally, I prefer Bitwarden. It's cheap and cheerful and works really well. I did use Keeper before 2021 but since then I've been with Bitwarden ever since.\n20+ upvotes\n.\n270+ comments · 3 weeks ago\nr/sysadmin\nReddit",
-     "url": "https://www.reddit.com/r/sysadmin/comments/1xrmvba/password_managers/"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 10,
-     "title": "Passbolt Review | The Best Open Source Password Manager for Teams?YouTube·Cybernews·Aug 31, 2026",
-     "url": "https://www.youtube.com/watch?v=lagV2c556GM"
-    },
-    {
-     "domain": "facebook.com",
-     "position": 11,
-     "title": "Improving small business password management with shared vaults\n2 weeks ago\nFacebook",
-     "url": "https://www.facebook.com/61590802230901/posts/-small-business-tech-tiphow-does-your-business-share-passwords-if-the-answer-is-/122138593005360074/"
-    },
-    {
-     "domain": "reddit.com",
-     "position": 12,
-     "title": "Top 3 password managers for startups (I tried them so you don't have to)\nPopular comment · Passwork It was in the news only a month ago: https://www.occrp.org/en/investigation/european-password-manager-shares-origins-and-updates-with-state-certified-russian-firm\n5 upvotes\n.\n10+ comments · Sep 1, 2026\nr/PasswordManagers\nReddit",
-     "url": "https://www.reddit.com/r/PasswordManagers/comments/1w42dnd/top_3_password_managers_for_startups_i_tried_them/"
-    },
-    {
-     "domain": "facebook.com",
-     "position": 13,
-     "title": "Do you use a password manager for small business security\n1 month ago\nFacebook",
-     "url": "https://www.facebook.com/61592212858458/posts/tech-tip-of-the-day-stop-reusing-the-same-password-everywhere-if-your-business-e/122116207491407095/"
-    },
-    {
-     "domain": "facebook.com",
-     "position": 14,
-     "title": "🎬: Password Managers— ⁉️: Explain what password managers do & its Benefits…? * Explain the concept of a Master password & Discuss the Risks…? 🧠: Submit Your Answers…and compare them with the Demo below 👇! 💥: #PasswordManager #Cybersec\n6 reactions · Sep 11, 2026\nCYBER SECURITY (Kali Linux)\nFacebook",
-     "url": "https://www.facebook.com/groups/494596534740263/posts/2139693006897266/"
-    },
-    {
-     "domain": "reddit.com",
-     "position": 15,
-     "title": "Password Manager's, What's The Deal?\nReddit · \nr/PasswordManagers\n · \n40+ comments\n · \n1 year ago",
-     "url": "https://www.reddit.com/r/PasswordManagers/comments/1nn5dqg/password_managers_whats_the_deal/"
-    },
-    {
-     "domain": "hexnode.com",
-     "position": 16,
-     "title": "What exactly are password managers and are they really safe?\nHexnode · \n11 months ago",
-     "url": "https://www.hexnode.com/forums/topic/what-exactly-are-password-managers-and-are-they-really-safe/"
-    },
-    {
-     "domain": "quora.com",
-     "position": 17,
-     "title": "Should every business require their employees to use a centralized ...\nQuora · \n30+ answers\n · \n7 months ago",
-     "url": "https://www.quora.com/Should-every-business-require-their-employees-to-use-a-centralized-password-manager"
-    },
-    {
-     "domain": "advancedbusinesssolutions.com",
-     "position": 18,
-     "title": "Business Password Managers: What They Are & Why You ...\n\nAdvanced Business Solutions\nhttps://advancedbusinesssolutions.com › blog › business...",
-     "url": "https://advancedbusinesssolutions.com/blog/business-password-manager-guide/"
-    },
-    {
-     "domain": "advancedbusinesssolutions.com",
-     "position": 19,
-     "title": "Read more",
-     "url": "https://advancedbusinesssolutions.com/blog/business-password-manager-guide/#:~:text=A%20business%20password%20manager%20is,leaders%20and%20not%20just%20IT."
     }
    ],
    "query": "what is a password manager for business",
@@ -3631,22 +3103,40 @@
   {
    "citations": [
     {
-     "domain": "finance.yahoo.com",
+     "domain": "stockanalysis.com",
      "position": 1,
-     "title": "META_TITLE_QUOTE",
+     "title": "StockAnalysis.com",
+     "url": "https://stockanalysis.com/stocks/crm/"
+    },
+    {
+     "domain": "robinhood.com",
+     "position": 2,
+     "title": "Robinhood",
+     "url": "https://robinhood.com/us/en/stocks/CRM/"
+    },
+    {
+     "domain": "finance.yahoo.com",
+     "position": 3,
+     "title": "Yahoo Finance",
      "url": "https://finance.yahoo.com/quote/CRM/"
     },
     {
      "domain": "cnbc.com",
-     "position": 2,
+     "position": 4,
      "title": "CNBC",
-     "url": "https://www.cnbc.com/quotes/CRM"
+     "url": "https://www.cnbc.com/quotes//CRM"
     },
     {
-     "domain": "robinhood.com",
-     "position": 3,
-     "title": "Robinhood",
-     "url": "https://robinhood.com/us/en/stocks/CRM/"
+     "domain": "public.com",
+     "position": 5,
+     "title": "Buy Salesforce Stock – CRM Stock Quote Today & Investment Insights - Public.com",
+     "url": "https://public.com/stocks/crm"
+    },
+    {
+     "domain": "nutshell.com",
+     "position": 6,
+     "title": "CRM Software Pricing in 2026: How Much Do Leading CRMs Cost?",
+     "url": "https://www.nutshell.com/crm/resources/how-much-does-crm-cost"
     }
    ],
    "query": "how much does a crm cost",
@@ -3655,52 +3145,40 @@
   {
    "citations": [
     {
-     "domain": "knowledgebase.com",
+     "domain": "atlassian.com",
      "position": 1,
-     "title": "Knowledge Base Software & Hosted Help Center for Your Customers",
-     "url": "https://www.knowledgebase.com/"
+     "title": "Atlassian",
+     "url": "https://www.atlassian.com/itsm/knowledge-management/what-is-a-knowledge-base"
     },
     {
      "domain": "zendesk.com",
      "position": 2,
-     "title": "What is a knowledge base and how do you make it useful?",
+     "title": "Zendesk",
      "url": "https://www.zendesk.com/blog/help-center/knowledge-base/knowledge-base/"
     },
     {
-     "domain": "atlassian.com",
-     "position": 3,
-     "title": "Knowledge Base Guide: Examples, Templates & Best Practices",
-     "url": "https://www.atlassian.com/itsm/knowledge-management/what-is-a-knowledge-base"
-    },
-    {
-     "domain": "knowledgeowl.com",
-     "position": 4,
-     "title": "KnowledgeOwl",
-     "url": "https://www.knowledgeowl.com/knowledge-base-software"
-    },
-    {
-     "domain": "egain.com",
-     "position": 5,
-     "title": "What is Knowledge Base Software | Why You Need One - eGain",
-     "url": "https://www.egain.com/what-is-knowledge-base-software/"
-    },
-    {
      "domain": "slack.com",
+     "position": 3,
+     "title": "Slack",
+     "url": "https://slack.com/blog/collaboration/what-is-knowledge-base"
+    },
+    {
+     "domain": "salesforce.com",
+     "position": 4,
+     "title": "Salesforce",
+     "url": "https://www.salesforce.com/service/knowledge-base/software/"
+    },
+    {
+     "domain": "reddit.com",
+     "position": 5,
+     "title": "Reddit",
+     "url": "https://www.reddit.com/r/SoftwareEngineering/comments/rkgqeq/what_tool_do_you_use_for_internal_knowledge_base/"
+    },
+    {
+     "domain": "knowledgebase.com",
      "position": 6,
-     "title": "Knowledge Base Software Solutions: The Ultimate Guide | Slack",
-     "url": "https://slack.com/blog/productivity/10-knowledge-base-management-tools-to-level-up-collaboration-and-customer-support"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 7,
-     "title": "What is a Knowledge Base?, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=B7WIBknBZYQ"
-    },
-    {
-     "domain": "linkedin.com",
-     "position": 8,
-     "title": "What is a knowledge base? How to build a great one. | Patsy Nearkhou ..., Video, watch on LinkedIn",
-     "url": "https://www.linkedin.com/videos/patsy-nearkhou_first-things-first-what-is-a-knowledge-activity-7333808077172879361--ZBi"
+     "title": "KnowledgeBase",
+     "url": "https://www.knowledgebase.com/"
     }
    ],
    "query": "what is a knowledge base software",
@@ -3783,7 +3261,7 @@
     {
      "domain": "reddit.com",
      "position": 1,
-     "title": "What tools do you use to communicate/keep in sync with ...\n\nReddit · r/Tech4LocalBusiness\n30+ comments · 9 months ago",
+     "title": "What tools do you use to communicate/keep in sync with ...\n\nReddit · r/Tech4LocalBusiness\n30+ comments · 10 months ago",
      "url": "https://www.reddit.com/r/Tech4LocalBusiness/comments/1quduce/what_tools_do_you_use_to_communicatekeep_in_sync/"
     },
     {
@@ -3823,88 +3301,76 @@
      "url": "https://www.techrepublic.com/forums/discussions/what-internal-communication-tools-work-best-for-frontline-teams/"
     },
     {
-     "domain": "youtube.com",
+     "domain": "thedigitalprojectmanager.com",
      "position": 8,
+     "title": "10 Best Team Collaboration Tools Reviewed For 2026\n\nThe Digital Project Manager\nhttps://thedigitalprojectmanager.com › Tools",
+     "url": "https://thedigitalprojectmanager.com/tools/best-team-collaboration-tools/"
+    },
+    {
+     "domain": "flock.com",
+     "position": 9,
+     "title": "Flock: Team Messenger & Online Collaboration Platform\n\nflock.co\nhttps://www.flock.com",
+     "url": "https://www.flock.com/"
+    },
+    {
+     "domain": "youtube.com",
+     "position": 10,
      "title": "7 Best Team Communication Tools for Faster Collaboration\nYouTube · ClickUp\nNov 18, 2025",
      "url": "https://www.youtube.com/watch?v=TcYu0KitqWA&vl=en"
     },
     {
      "domain": "youtube.com",
-     "position": 9,
+     "position": 11,
      "title": "6 Best Collaboration Tools for Remote Teams in 2026\nYouTube · LucidLink\nFeb 5, 2026",
      "url": "https://www.youtube.com/watch?v=nZacX1oxGXw"
     },
     {
      "domain": "youtube.com",
-     "position": 10,
+     "position": 12,
      "title": "From 0 seconds, Intro. 1 of 5.",
      "url": "https://www.youtube.com/watch?v=nZacX1oxGXw&t=0"
     },
     {
      "domain": "youtube.com",
-     "position": 11,
+     "position": 13,
      "title": "From 29 seconds, Part 1: What to look for with collaboration platforms. 2 of 5.",
      "url": "https://www.youtube.com/watch?v=nZacX1oxGXw&t=29"
     },
     {
      "domain": "youtube.com",
-     "position": 12,
+     "position": 14,
      "title": "From 54 seconds, Part 2: The best team collaboration tools in 2026. 3 of 5.",
      "url": "https://www.youtube.com/watch?v=nZacX1oxGXw&t=54"
     },
     {
      "domain": "youtube.com",
-     "position": 13,
+     "position": 15,
      "title": "From 1 minute, 51 seconds, Part 3: Why large files change everything. 4 of 5.",
      "url": "https://www.youtube.com/watch?v=nZacX1oxGXw&t=111"
     },
     {
      "domain": "youtube.com",
-     "position": 14,
+     "position": 16,
      "title": "From 2 minutes, 24 seconds, Part 4: Choosing the right collaboration stack. 5 of 5.",
      "url": "https://www.youtube.com/watch?v=nZacX1oxGXw&t=144"
     },
     {
-     "domain": "youtube.com",
-     "position": 15,
-     "title": "15 Best Team Communication Tools (2025)\nYouTube · Vartika Kashyap\nFeb 18, 2025",
-     "url": "https://www.youtube.com/watch?v=uudmh5VWEVM"
-    },
-    {
-     "domain": "thedigitalprojectmanager.com",
-     "position": 16,
-     "title": "10 Best Team Collaboration Tools Reviewed For 2026\n\nThe Digital Project Manager\nhttps://thedigitalprojectmanager.com › Tools",
-     "url": "https://thedigitalprojectmanager.com/tools/best-team-collaboration-tools/"
-    },
-    {
-     "domain": "learn.microsoft.com",
-     "position": 17,
-     "title": "Want advice for best communication Tool - Microsoft Q&A\n\nMicrosoft Learn\nhttps://learn.microsoft.com › en-us › answers › questions",
-     "url": "https://learn.microsoft.com/en-us/answers/questions/2156581/want-advice-for-best-communication-tool"
-    },
-    {
      "domain": "peoplemanagingpeople.com",
-     "position": 18,
+     "position": 17,
      "title": "10 Best Team Communication Apps for Collaboration in 2026\n\nPeople Managing People\nhttps://peoplemanagingpeople.com › Tools",
      "url": "https://peoplemanagingpeople.com/tools/best-team-communication-app/"
     },
     {
-     "domain": "slack.com",
+     "domain": "learn.microsoft.com",
+     "position": 18,
+     "title": "Want advice for best communication Tool - Microsoft Q&A\n\nMicrosoft Learn\nhttps://learn.microsoft.com › en-us › answers › questions",
+     "url": "https://learn.microsoft.com/en-us/answers/questions/2156581/want-advice-for-best-communication-tool"
+    },
+    {
+     "domain": "techrepublic.com",
      "position": 19,
-     "title": "Slack | AI Work Platform & Productivity Tools | Slack\n\nSlack\nhttps://slack.com",
-     "url": "https://slack.com/"
-    },
-    {
-     "domain": "quora.com",
-     "position": 20,
-     "title": "What tool do you use to communicate in your team?\n\nQuora\n30+ answers · 9 years ago",
-     "url": "https://www.quora.com/What-tool-do-you-use-to-communicate-in-your-team"
-    },
-    {
-     "domain": "quora.com",
-     "position": 21,
-     "title": "34 answers",
-     "url": "https://www.quora.com/What-tool-do-you-use-to-communicate-in-your-team?top_ans=1477743897403269"
+     "title": "Which team communication software is used in corporates?\n\nTechRepublic\nhttps://www.techrepublic.com › ... › IT Employment",
+     "url": "https://www.techrepublic.com/forums/discussions/which-team-communication-software-is-used-in-corporates/"
     }
    ],
    "query": "best tool for team communication",
@@ -3915,7 +3381,7 @@
     {
      "domain": "reddit.com",
      "position": 1,
-     "title": "Slack Vs. MS Teams: Is Slack ACTUALLY better? - Reddit",
+     "title": "Slack Vs. MS Teams: Is Slack ACTUALLY better? : r/sysadmin",
      "url": "https://www.reddit.com/r/sysadmin/comments/1hyfg9k/slack_vs_ms_teams_is_slack_actually_better/"
     },
     {
@@ -3933,14 +3399,14 @@
     {
      "domain": "youtube.com",
      "position": 4,
-     "title": "YouTube · Daniel | Tech & Data",
-     "url": "https://www.youtube.com/watch?v=3dCDAxDu3oM&vl=en-US&t=70"
+     "title": "YouTube · Merchant Mind",
+     "url": "https://www.youtube.com/watch?v=4q_C82saWy4&t=122"
     },
     {
-     "domain": "salesforce.com",
+     "domain": "youtube.com",
      "position": 5,
-     "title": "Salesforce",
-     "url": "https://www.salesforce.com/in/compare/slack-vs-teams/"
+     "title": "YouTube · Be Productive",
+     "url": "https://www.youtube.com/watch?v=2RX9IxRKc7k"
     },
     {
      "domain": "pcmag.com",
@@ -3949,32 +3415,20 @@
      "url": "https://www.pcmag.com/comparisons/slack-vs-teams-which-app-rules-the-digital-office"
     },
     {
-     "domain": "ciotech.us",
+     "domain": "youtube.com",
      "position": 7,
-     "title": "CIO Technology Solutions",
-     "url": "https://www.ciotech.us/slack-vs-microsoft-teams-2026-smbs/"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 8,
-     "title": "",
-     "url": "https://www.youtube.com/watch?v=2RX9IxRKc7k"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 9,
      "title": "",
      "url": "https://www.youtube.com/watch?v=utSH8q99u7M"
     },
     {
      "domain": "youtube.com",
-     "position": 10,
+     "position": 8,
      "title": "",
-     "url": "https://www.youtube.com/watch?v=4q_C82saWy4&t=122"
+     "url": "https://www.youtube.com/watch?v=cQRSeG_43yU&t=46"
     },
     {
      "domain": "zapier.com",
-     "position": 11,
+     "position": 9,
      "title": "Slack vs. Teams: Which is best? [2026]",
      "url": "https://zapier.com/blog/slack-vs-microsoft-teams/"
     }
@@ -4077,86 +3531,86 @@
     {
      "domain": "reddit.com",
      "position": 6,
-     "title": "Read more",
-     "url": "https://www.reddit.com/r/nocode/comments/1j8oemu/the_ultimate_list_to_coding_nocode_and_lowcode/#:~:text=AppSheet%20%2D%20Google's%20no%2Dcode%20platform,platform%20built%20on%20Oracle%20Database."
-    },
-    {
-     "domain": "reddit.com",
-     "position": 7,
      "title": "thoughts on \"no code\" app development? : r ...",
      "url": "https://www.reddit.com/r/learnprogramming/comments/x3911w/thoughts_on_no_code_app_development/"
     },
     {
      "domain": "reddit.com",
-     "position": 8,
+     "position": 7,
      "title": "Everything You know about No-code Development? : r ...",
      "url": "https://www.reddit.com/r/lowcode/comments/opx415/everything_you_know_about_nocode_development/"
     },
     {
      "domain": "linkedin.com",
-     "position": 9,
+     "position": 8,
      "title": "The future of no-code is code. Now AI writes the code, so you don't have to. \"No-code\" made a promise: you could get working software without writing it yourself. That's still true! But instead of clicking through boxes on a screen you have an agent write the cod\n140+ reactions · 1 week ago\nWade Foster · LinkedIn\nCo-founder & CEO at Zapier",
      "url": "https://www.linkedin.com/posts/wadefoster_the-future-of-no-code-is-code-now-ai-writes-activity-7528818046086483968-nm4O"
     },
     {
      "domain": "facebook.com",
-     "position": 10,
+     "position": 9,
      "title": "No-code vs code-based business automation explained\n3 weeks ago\nIsaac Abiodun · Facebook\nInternet personality",
      "url": "https://www.facebook.com/61592460207774/posts/have-you-ever-wondered-how-businesses-automate-tasks-without-writing-a-single-li/122124220683415340/"
     },
     {
      "domain": "reddit.com",
-     "position": 11,
+     "position": 10,
      "title": "I built a no-code platform for running a business. 10 free spots on the Advanced plan if you want to try it\nPopular comment · That's a lot. The sales page is a lot The docs page is the longest docs page I've ever seen. Bold choice putting everything on a single page. Is this your mvp? Have you validated this against anybody or any industry? A hospital and a construction company have two very different sets of standards of data maintenence that have to be followed. Are you compliant with those across every industry this thing is built for? Generally speaking, there's a reason there isn't a singular \"does nearly everything for everybody\" tool...\n2 upvotes\n.\n10+ comments · 2 weeks ago\nr/founder\nReddit",
      "url": "https://www.reddit.com/r/founder/comments/1xuabgg/i_built_a_nocode_platform_for_running_a_business/"
     },
     {
-     "domain": "youtube.com",
-     "position": 12,
-     "title": "The No-Code Roadmap: How I Approach PrototypingYouTube·Google Cloud Tech·Oct 20, 2026",
-     "url": "https://www.youtube.com/watch?v=8AqIPjUAqeQ&vl=en-US"
+     "domain": "facebook.com",
+     "position": 11,
+     "title": "0:26\nHinbun App\n1 month ago\nFacebook",
+     "url": "https://www.facebook.com/61582418695934/posts/-wait-you-built-an-app-without-coding-who-coded-it-nobody-i-used-malpera-what-ab/122146397955080623/"
     },
     {
      "domain": "reddit.com",
-     "position": 13,
+     "position": 12,
      "title": "Building a no-code/low-code tool that lets you keep the generated app\nPopular comment · What unique problem are you trying to solve?\n1 upvote\n.\n10+ comments · Sep 29, 2026\nr/nocode\nReddit",
      "url": "https://www.reddit.com/r/nocode/comments/1wtlpi4/building_a_nocodelowcode_tool_that_lets_you_keep/"
     },
     {
      "domain": "hostinger.com",
-     "position": 14,
+     "position": 13,
      "title": "The best no-code platforms for apps, websites and automation\n1 month ago\nSimon Lim\nHostinger",
      "url": "https://www.hostinger.com/my/tutorials/best-no-code-platforms/"
     },
     {
      "domain": "facebook.com",
-     "position": 15,
+     "position": 14,
      "title": "Managely Cloud ERP\n1 month ago\nFacebook",
      "url": "https://www.facebook.com/61566488944984/posts/software-should-adapt-to-you-not-the-other-way-around-for-years-weve-been-promis/122250175310549631/"
     },
     {
      "domain": "facebook.com",
-     "position": 16,
+     "position": 15,
      "title": "Ai agents and no-code building explained\n1 month ago\nFacebook",
      "url": "https://www.facebook.com/61580952894566/posts/ai-agents-and-no-code-building-the-next-big-shift-for-years-ai-meant-asking-a-qu/122150848275031763/"
     },
     {
      "domain": "facebook.com",
-     "position": 17,
+     "position": 16,
      "title": "0:13\nGoogle just released two free tools that let anyone build a real app or website without writing a single line of code. If you’ve ever had an app idea and stopped because you “can’t code,” this is for you. ㅤ Here’s what they do: ㅤ 1st: Google Stitch. You describe\n70+ reactions · 1 month ago\nrealbrunosouza\nFacebook",
      "url": "https://www.facebook.com/realbrunosouza/posts/google-just-released-two-free-tools-that-let-anyone-build-a-real-app-or-website-/1702310101897354/"
     },
     {
      "domain": "facebook.com",
-     "position": 18,
+     "position": 17,
      "title": "Mughal Interiors\n1 month ago\nFacebook",
      "url": "https://www.facebook.com/61572064717459/posts/what-if-you-could-build-a-working-web-app-without-coding-everything-from-scratch/122131117670735490/"
     },
     {
      "domain": "salesforce.com",
-     "position": 19,
+     "position": 18,
      "title": "What is No-Code Development? The Complete Guide\n\nSalesforce\nhttps://www.salesforce.com › platform › what-is-no-code",
      "url": "https://www.salesforce.com/platform/low-code-development-platform/what-is-no-code/"
+    },
+    {
+     "domain": "moveworks.com",
+     "position": 19,
+     "title": "What is No-Code?\n\nMoveworks\nhttps://www.moveworks.com › Resources › AI Glossary",
+     "url": "https://www.moveworks.com/us/en/resources/ai-terms-glossary/no-code"
     },
     {
      "domain": "youtube.com",
@@ -4179,8 +3633,8 @@
     {
      "domain": "instagram.com",
      "position": 23,
-     "title": "Anthropic just gave Claude the one job everyone said AI would ... by Cooper Simson | Actionable AI | Agents | AI Content on Instagram. Play on Instagram. 1:03",
-     "url": "https://www.instagram.com/reel/DgOd0rEJGOM/"
+     "title": "Comment EMERGENT and I'll send you five apps you can build ... by Zeel Nikhil Jain on Instagram. Play on Instagram. 0:41",
+     "url": "https://www.instagram.com/reel/DgV09o5zWOD/"
     },
     {
      "domain": "youtube.com",
@@ -4191,56 +3645,50 @@
     {
      "domain": "youtube.com",
      "position": 25,
-     "title": "A Non-Coder Builds an App in Minutes | No-Code App Building\nYouTube · Simplilearn",
-     "url": "https://www.youtube.com/shorts/M0LDJJoqDkI"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 26,
      "title": "No-Code: What it is and the Limitless Possibilities of Building ...\nYouTube · Christian Peverelli",
      "url": "https://www.youtube.com/watch?v=jz_R2ywXw0U"
     },
     {
-     "domain": "facebook.com",
-     "position": 27,
-     "title": "Claude can now turn anything it builds in a chat into a real app ... by Nicksadler.io on Facebook. Play on Facebook. 0:31",
-     "url": "https://www.facebook.com/nicksadler.io/videos/claude-can-now-turn-anything-it-builds-in-a-chat-into-a-real-app-you-install-on-/3032018613803321/"
+     "domain": "youtube.com",
+     "position": 26,
+     "title": "A Non-Coder Builds an App in Minutes | No-Code App Building\nYouTube · Simplilearn",
+     "url": "https://www.youtube.com/shorts/M0LDJJoqDkI"
     },
     {
      "domain": "instagram.com",
-     "position": 28,
+     "position": 27,
      "title": "🚨 This may be crazy, but by 2027 I think every piece of software ... by Abhijay Arora Vuyyuru | AI, Tech & Careers on Instagram. Play on Instagram. 1:17",
      "url": "https://www.instagram.com/reel/DgQmfwryFqM/"
     },
     {
      "domain": "facebook.com",
-     "position": 29,
+     "position": 28,
      "title": "Claude 6 Prompts for No-Code Micro-SaaS Cash Flow While ... by Bruno Souza on Facebook. Play on Facebook. 0:13",
      "url": "https://www.facebook.com/realbrunosouza/videos/if-youre-in-your-20s-30s-or-40s-and-stuck-at-a-9-5-this-is-how-you-start-buildin/1127186696978688/"
     },
     {
-     "domain": "moveworks.com",
-     "position": 30,
-     "title": "What is No-Code?\n\nMoveworks\nhttps://www.moveworks.com › Resources › AI Glossary",
-     "url": "https://www.moveworks.com/us/en/resources/ai-terms-glossary/no-code"
-    },
-    {
-     "domain": "infor.com",
-     "position": 31,
-     "title": "What is Low-Code/No-Code Development?\n\nInfor\nhttps://www.infor.com › ... › Application development",
-     "url": "https://www.infor.com/platform/application-development/what-is-low-code-no-code-development"
+     "domain": "instagram.com",
+     "position": 29,
+     "title": "Want to get better at using AI? Learn how to prompt effectively! ... by Michael Lin on Instagram. Play on Instagram. 0:15",
+     "url": "https://www.instagram.com/reel/DgQspA8h6EZ/"
     },
     {
      "domain": "servicenow.com",
-     "position": 32,
+     "position": 30,
      "title": "What is no code?\n\nServiceNow\nhttps://www.servicenow.com › platform › what-is-no-c...",
      "url": "https://www.servicenow.com/platform/what-is-no-code.html"
     },
     {
      "domain": "servicenow.com",
-     "position": 33,
+     "position": 31,
      "title": "Read more",
      "url": "https://www.servicenow.com/platform/what-is-no-code.html#:~:text=No%2Dcode%20technologies%20are%20development%20tools,without%20needing%20any%20coding%20expertise."
+    },
+    {
+     "domain": "kissflow.com",
+     "position": 32,
+     "title": "What Is No-Code? Complete Enterprise Guide 2026\n\nKissflow\nhttps://kissflow.com › No-Code",
+     "url": "https://kissflow.com/no-code/what-is-no-code/"
     }
    ],
    "query": "what is no code software",
@@ -4249,34 +3697,28 @@
   {
    "citations": [
     {
-     "domain": "reddit.com",
-     "position": 1,
-     "title": "What's a good sales engagement platform? - Reddit",
-     "url": "https://www.reddit.com/r/sales/comments/1m2el8l/whats_a_good_sales_engagement_platform/"
-    },
-    {
      "domain": "salesforce.com",
-     "position": 2,
-     "title": "Best Sales Engagement Platform - Salesforce",
+     "position": 1,
+     "title": "Salesforce",
      "url": "https://www.salesforce.com/sales/engagement-platform/"
     },
     {
      "domain": "gong.io",
-     "position": 3,
-     "title": "Create the Best Sales Engagement Platform for Modern Selling - Gong",
+     "position": 2,
+     "title": "Gong - Revenue AI",
      "url": "https://www.gong.io/sales-engagement-platform"
     },
     {
      "domain": "salesloft.com",
-     "position": 4,
+     "position": 3,
      "title": "Salesloft",
      "url": "https://www.salesloft.com/resources/blog/what-is-sales-engagement"
     },
     {
-     "domain": "nooks.ai",
-     "position": 5,
-     "title": "What is a Sales Engagement Platform (SEP) & Sales Sequencing in the AI ...",
-     "url": "https://www.nooks.ai/blog-posts/what-is-a-sales-engagement-platform-sales-sequencing-in-the-ai-era"
+     "domain": "reddit.com",
+     "position": 4,
+     "title": "Reddit",
+     "url": "https://www.reddit.com/r/sales/comments/1m2el8l/whats_a_good_sales_engagement_platform/"
     }
    ],
    "query": "what is a sales engagement platform",
@@ -4285,88 +3727,34 @@
   {
    "citations": [
     {
-     "domain": "reddit.com",
-     "position": 1,
-     "title": "What are people using for employee onboarding in 2026?",
-     "url": "https://www.reddit.com/r/ITManagers/comments/1sg3tc9/what_are_people_using_for_employee_onboarding_in/"
-    },
-    {
-     "domain": "atlassian.com",
-     "position": 2,
-     "title": "9 Best Employee Onboarding Software Tools | Atlassian",
-     "url": "https://www.atlassian.com/itsm/esm/onboarding-software"
-    },
-    {
-     "domain": "adp.com",
-     "position": 3,
-     "title": "Employee Onboarding Services & Software | ADP",
-     "url": "https://www.adp.com/resources/articles-and-insights/articles/o/onboarding-services"
-    },
-    {
-     "domain": "hiringthing.com",
-     "position": 4,
-     "title": "HiringThing",
-     "url": "https://www.hiringthing.com/company/glossary/employee-onboarding-software-definition/"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 5,
-     "title": "YouTube · HR Toolbox",
-     "url": "https://www.youtube.com/watch?v=jjZkdgrdfE0&t=263"
-    },
-    {
-     "domain": "youtube.com",
-     "position": 6,
-     "title": "YouTube · Business Solution",
-     "url": "https://www.youtube.com/watch?v=Zm4NJUS8Jdc&t=207"
-    },
-    {
      "domain": "resources.workable.com",
-     "position": 7,
+     "position": 1,
      "title": "Workable",
      "url": "https://resources.workable.com/hr-toolkit/hr-terms/what-is-employee-onboarding-software"
     },
     {
-     "domain": "community.managetrix.com",
-     "position": 8,
-     "title": "What is employee onboarding software and which one should ...",
-     "url": "https://community.managetrix.com/threads/what-is-employee-onboarding-software-and-which-one-should-i-choose.122/"
-    },
-    {
-     "domain": "compono.com",
-     "position": 9,
-     "title": "What is onboarding software? What it does and why it matters",
-     "url": "https://www.compono.com/hr-glossary/onboarding-software"
+     "domain": "youtube.com",
+     "position": 2,
+     "title": "YouTube · Business Solution",
+     "url": "https://www.youtube.com/watch?v=Zm4NJUS8Jdc&t=207"
     },
     {
      "domain": "youtube.com",
-     "position": 10,
-     "title": "Top 4 Employee Onboarding Platforms 2025 Review, Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=We7e9twcl0c"
+     "position": 3,
+     "title": "YouTube · HR Toolbox",
+     "url": "https://www.youtube.com/watch?v=8Q8XPCciYRY&t=451"
     },
     {
-     "domain": "youtube.com",
-     "position": 11,
-     "title": "Best Onboarding Software for HR Teams: 5 Tools Compared ..., Video, watch on YouTube",
-     "url": "https://www.youtube.com/watch?v=jWEz3SRispw"
+     "domain": "xecutethevision.com",
+     "position": 4,
+     "title": "XecuteTheVision",
+     "url": "https://xecutethevision.com/blog/f/what-is-employee-onboarding-software"
     },
     {
-     "domain": "lumos.com",
-     "position": 12,
-     "title": "What to Look For in Employee Onboarding Software in 2026",
-     "url": "https://www.lumos.com/identity-matters/onboarding/employee-onboarding-software"
-    },
-    {
-     "domain": "brynq.com",
-     "position": 13,
-     "title": "Onboarding Software: definition, examples, and use - BrynQ",
-     "url": "https://brynq.com/glossary/onboarding-software"
-    },
-    {
-     "domain": "ukg.com",
-     "position": 14,
-     "title": "What is Onboarding Software? | UKG",
-     "url": "https://www.ukg.com/glossary/what-is-onboarding-software"
+     "domain": "adp.com",
+     "position": 5,
+     "title": "ADP",
+     "url": "https://www.adp.com/resources/articles-and-insights/articles/o/onboarding-services"
     }
    ],
    "query": "what is employee onboarding software",
@@ -4375,257 +3763,257 @@
  ],
  "ranking": [
   {
-   "avg_best_position": 5.7,
-   "change": "new",
+   "avg_best_position": 5.26,
+   "change": "same",
    "domain": "youtube.com",
-   "prev_rank": null,
-   "questions": 23,
+   "prev_rank": 1,
+   "questions": 19,
    "rank": 1
   },
   {
-   "avg_best_position": 2.94,
-   "change": "new",
+   "avg_best_position": 4.53,
+   "change": "same",
    "domain": "reddit.com",
-   "prev_rank": null,
-   "questions": 17,
+   "prev_rank": 2,
+   "questions": 15,
    "rank": 2
   },
   {
-   "avg_best_position": 7.43,
-   "change": "new",
-   "domain": "zapier.com",
-   "prev_rank": null,
+   "avg_best_position": 5.29,
+   "change": "up2",
+   "domain": "salesforce.com",
+   "prev_rank": 5,
    "questions": 7,
    "rank": 3
   },
   {
-   "avg_best_position": 4.0,
-   "change": "new",
+   "avg_best_position": 2.5,
+   "change": "same",
    "domain": "pcmag.com",
-   "prev_rank": null,
+   "prev_rank": 4,
    "questions": 6,
    "rank": 4
   },
   {
-   "avg_best_position": 6.33,
-   "change": "new",
-   "domain": "salesforce.com",
-   "prev_rank": null,
+   "avg_best_position": 5.67,
+   "change": "down2",
+   "domain": "zapier.com",
+   "prev_rank": 3,
    "questions": 6,
    "rank": 5
   },
   {
-   "avg_best_position": 6.8,
-   "change": "new",
-   "domain": "en.wikipedia.org",
-   "prev_rank": null,
-   "questions": 5,
+   "avg_best_position": 2.5,
+   "change": "up2",
+   "domain": "ibm.com",
+   "prev_rank": 8,
+   "questions": 4,
    "rank": 6
   },
   {
-   "avg_best_position": 7.2,
-   "change": "new",
-   "domain": "slack.com",
-   "prev_rank": null,
-   "questions": 5,
+   "avg_best_position": 1.0,
+   "change": "up3",
+   "domain": "fortinet.com",
+   "prev_rank": 10,
+   "questions": 3,
    "rank": 7
   },
   {
-   "avg_best_position": 2.25,
-   "change": "new",
-   "domain": "ibm.com",
-   "prev_rank": null,
-   "questions": 4,
+   "avg_best_position": 2.67,
+   "change": "up3",
+   "domain": "hubspot.com",
+   "prev_rank": 11,
+   "questions": 3,
    "rank": 8
   },
   {
-   "avg_best_position": 19.5,
-   "change": "new",
-   "domain": "quora.com",
-   "prev_rank": null,
-   "questions": 4,
+   "avg_best_position": 2.67,
+   "change": "down2",
+   "domain": "slack.com",
+   "prev_rank": 7,
+   "questions": 3,
    "rank": 9
   },
   {
-   "avg_best_position": 1.33,
-   "change": "new",
-   "domain": "fortinet.com",
-   "prev_rank": null,
+   "avg_best_position": 3.33,
+   "change": "up2",
+   "domain": "microsoft.com",
+   "prev_rank": 12,
    "questions": 3,
    "rank": 10
   },
   {
-   "avg_best_position": 2.67,
-   "change": "new",
-   "domain": "hubspot.com",
-   "prev_rank": null,
+   "avg_best_position": 4.67,
+   "change": "down5",
+   "domain": "en.wikipedia.org",
+   "prev_rank": 6,
    "questions": 3,
    "rank": 11
   },
   {
-   "avg_best_position": 2.67,
-   "change": "new",
-   "domain": "microsoft.com",
-   "prev_rank": null,
-   "questions": 3,
+   "avg_best_position": 1.5,
+   "change": "up7",
+   "domain": "asana.com",
+   "prev_rank": 19,
+   "questions": 2,
    "rank": 12
   },
   {
-   "avg_best_position": 2.67,
-   "change": "new",
+   "avg_best_position": 1.5,
+   "change": "same",
    "domain": "oracle.com",
-   "prev_rank": null,
-   "questions": 3,
+   "prev_rank": 13,
+   "questions": 2,
    "rank": 13
   },
   {
-   "avg_best_position": 3.0,
-   "change": "new",
+   "avg_best_position": 2.5,
+   "change": "same",
    "domain": "atlassian.com",
-   "prev_rank": null,
-   "questions": 3,
+   "prev_rank": 14,
+   "questions": 2,
    "rank": 14
   },
   {
-   "avg_best_position": 4.67,
-   "change": "new",
-   "domain": "forbes.com",
-   "prev_rank": null,
-   "questions": 3,
+   "avg_best_position": 3.0,
+   "change": "up11",
+   "domain": "coursera.org",
+   "prev_rank": 26,
+   "questions": 2,
    "rank": 15
   },
   {
-   "avg_best_position": 6.0,
-   "change": "new",
-   "domain": "aws.amazon.com",
-   "prev_rank": null,
-   "questions": 3,
+   "avg_best_position": 3.0,
+   "change": "up8",
+   "domain": "gong.io",
+   "prev_rank": 24,
+   "questions": 2,
    "rank": 16
   },
   {
-   "avg_best_position": 7.33,
-   "change": "new",
-   "domain": "linkedin.com",
-   "prev_rank": null,
-   "questions": 3,
+   "avg_best_position": 3.0,
+   "change": "up5",
+   "domain": "paloaltonetworks.com",
+   "prev_rank": 22,
+   "questions": 2,
    "rank": 17
   },
   {
-   "avg_best_position": 9.0,
-   "change": "new",
-   "domain": "gartner.com",
-   "prev_rank": null,
-   "questions": 3,
+   "avg_best_position": 3.5,
+   "change": "up3",
+   "domain": "databricks.com",
+   "prev_rank": 21,
+   "questions": 2,
    "rank": 18
   },
   {
-   "avg_best_position": 1.5,
-   "change": "new",
-   "domain": "asana.com",
-   "prev_rank": null,
+   "avg_best_position": 3.5,
+   "change": "up4",
+   "domain": "sap.com",
+   "prev_rank": 23,
    "questions": 2,
    "rank": 19
   },
   {
-   "avg_best_position": 2.5,
-   "change": "new",
-   "domain": "uschamber.com",
-   "prev_rank": null,
+   "avg_best_position": 4.5,
+   "change": "down5",
+   "domain": "forbes.com",
+   "prev_rank": 15,
    "questions": 2,
    "rank": 20
   },
   {
-   "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "databricks.com",
-   "prev_rank": null,
+   "avg_best_position": 4.5,
+   "change": "down1",
+   "domain": "uschamber.com",
+   "prev_rank": 20,
    "questions": 2,
    "rank": 21
   },
   {
-   "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "paloaltonetworks.com",
-   "prev_rank": null,
+   "avg_best_position": 5.0,
+   "change": "up3",
+   "domain": "cnbc.com",
+   "prev_rank": 25,
    "questions": 2,
    "rank": 22
   },
   {
-   "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "sap.com",
-   "prev_rank": null,
+   "avg_best_position": 6.5,
+   "change": "down7",
+   "domain": "aws.amazon.com",
+   "prev_rank": 16,
    "questions": 2,
    "rank": 23
   },
   {
-   "avg_best_position": 3.5,
-   "change": "new",
-   "domain": "gong.io",
-   "prev_rank": null,
+   "avg_best_position": 12.0,
+   "change": "up4",
+   "domain": "learn.microsoft.com",
+   "prev_rank": 28,
    "questions": 2,
    "rank": 24
   },
   {
-   "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "cnbc.com",
-   "prev_rank": null,
+   "avg_best_position": 19.5,
+   "change": "up6",
+   "domain": "servicenow.com",
+   "prev_rank": 31,
    "questions": 2,
    "rank": 25
   },
   {
-   "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "coursera.org",
-   "prev_rank": null,
+   "avg_best_position": 20.0,
+   "change": "down9",
+   "domain": "linkedin.com",
+   "prev_rank": 17,
    "questions": 2,
    "rank": 26
   },
   {
-   "avg_best_position": 5.0,
-   "change": "new",
-   "domain": "ventureharbour.com",
-   "prev_rank": null,
+   "avg_best_position": 25.5,
+   "change": "down18",
+   "domain": "quora.com",
+   "prev_rank": 9,
    "questions": 2,
    "rank": 27
   },
   {
-   "avg_best_position": 10.0,
-   "change": "new",
-   "domain": "learn.microsoft.com",
-   "prev_rank": null,
-   "questions": 2,
+   "avg_best_position": 1.0,
+   "change": "up4",
+   "domain": "clientsuccess.com",
+   "prev_rank": 32,
+   "questions": 1,
    "rank": 28
   },
   {
-   "avg_best_position": 10.5,
-   "change": "new",
-   "domain": "facebook.com",
-   "prev_rank": null,
-   "questions": 2,
+   "avg_best_position": 1.0,
+   "change": "up5",
+   "domain": "geeksforgeeks.org",
+   "prev_rank": 34,
+   "questions": 1,
    "rank": 29
   },
   {
-   "avg_best_position": 11.0,
-   "change": "new",
-   "domain": "g2.com",
-   "prev_rank": null,
-   "questions": 2,
+   "avg_best_position": 1.0,
+   "change": "up5",
+   "domain": "gusto.com",
+   "prev_rank": 35,
+   "questions": 1,
    "rank": 30
   },
   {
-   "avg_best_position": 20.5,
-   "change": "new",
-   "domain": "servicenow.com",
-   "prev_rank": null,
-   "questions": 2,
+   "avg_best_position": 1.0,
+   "change": "up7",
+   "domain": "lawinsider.com",
+   "prev_rank": 38,
+   "questions": 1,
    "rank": 31
   },
   {
    "avg_best_position": 1.0,
    "change": "new",
-   "domain": "clientsuccess.com",
+   "domain": "pmi.org",
    "prev_rank": null,
    "questions": 1,
    "rank": 32
@@ -4633,23 +4021,23 @@
   {
    "avg_best_position": 1.0,
    "change": "new",
-   "domain": "finance.yahoo.com",
+   "domain": "proofpoint.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 33
   },
   {
    "avg_best_position": 1.0,
-   "change": "new",
-   "domain": "geeksforgeeks.org",
-   "prev_rank": null,
+   "change": "up58",
+   "domain": "resources.workable.com",
+   "prev_rank": 92,
    "questions": 1,
    "rank": 34
   },
   {
    "avg_best_position": 1.0,
    "change": "new",
-   "domain": "gusto.com",
+   "domain": "stockanalysis.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 35
@@ -4657,833 +4045,689 @@
   {
    "avg_best_position": 1.0,
    "change": "new",
-   "domain": "helpdesk.com",
+   "domain": "zoho.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 36
   },
   {
-   "avg_best_position": 1.0,
-   "change": "new",
-   "domain": "knowledgebase.com",
-   "prev_rank": null,
+   "avg_best_position": 2.0,
+   "change": "up17",
+   "domain": "crowdstrike.com",
+   "prev_rank": 54,
    "questions": 1,
    "rank": 37
   },
   {
-   "avg_best_position": 1.0,
-   "change": "new",
-   "domain": "lawinsider.com",
-   "prev_rank": null,
+   "avg_best_position": 2.0,
+   "change": "up2",
+   "domain": "mixpanel.com",
+   "prev_rank": 40,
    "questions": 1,
    "rank": 38
   },
   {
-   "avg_best_position": 1.0,
-   "change": "new",
-   "domain": "quickbooks.intuit.com",
-   "prev_rank": null,
+   "avg_best_position": 2.0,
+   "change": "up12",
+   "domain": "robinhood.com",
+   "prev_rank": 51,
    "questions": 1,
    "rank": 39
   },
   {
    "avg_best_position": 2.0,
-   "change": "new",
-   "domain": "mixpanel.com",
-   "prev_rank": null,
+   "change": "up1",
+   "domain": "stripe.com",
+   "prev_rank": 41,
    "questions": 1,
    "rank": 40
   },
   {
    "avg_best_position": 2.0,
-   "change": "new",
-   "domain": "stripe.com",
-   "prev_rank": null,
+   "change": "down14",
+   "domain": "ventureharbour.com",
+   "prev_rank": 27,
    "questions": 1,
    "rank": 41
   },
   {
    "avg_best_position": 2.0,
-   "change": "new",
+   "change": "same",
    "domain": "vitally.io",
-   "prev_rank": null,
+   "prev_rank": 42,
    "questions": 1,
    "rank": 42
   },
   {
    "avg_best_position": 2.0,
-   "change": "new",
-   "domain": "zendesk.com",
-   "prev_rank": null,
+   "change": "up22",
+   "domain": "xero.com",
+   "prev_rank": 65,
    "questions": 1,
    "rank": 43
   },
   {
-   "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "1password.com",
-   "prev_rank": null,
+   "avg_best_position": 2.0,
+   "change": "down1",
+   "domain": "zendesk.com",
+   "prev_rank": 43,
    "questions": 1,
    "rank": 44
   },
   {
    "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "adp.com",
-   "prev_rank": null,
+   "change": "up1",
+   "domain": "amplitude.com",
+   "prev_rank": 46,
    "questions": 1,
    "rank": 45
   },
   {
    "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "amplitude.com",
-   "prev_rank": null,
+   "change": "down13",
+   "domain": "finance.yahoo.com",
+   "prev_rank": 33,
    "questions": 1,
    "rank": 46
   },
   {
    "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "getvoip.com",
-   "prev_rank": null,
+   "change": "down29",
+   "domain": "gartner.com",
+   "prev_rank": 18,
    "questions": 1,
    "rank": 47
   },
   {
    "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "indeed.com",
-   "prev_rank": null,
+   "change": "down12",
+   "domain": "helpdesk.com",
+   "prev_rank": 36,
    "questions": 1,
    "rank": 48
   },
   {
    "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "npifinancial.com",
-   "prev_rank": null,
+   "change": "down1",
+   "domain": "indeed.com",
+   "prev_rank": 48,
    "questions": 1,
    "rank": 49
   },
   {
    "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "revopscoop.com",
-   "prev_rank": null,
+   "change": "down1",
+   "domain": "npifinancial.com",
+   "prev_rank": 49,
    "questions": 1,
    "rank": 50
   },
   {
    "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "robinhood.com",
-   "prev_rank": null,
+   "change": "up7",
+   "domain": "okta.com",
+   "prev_rank": 58,
    "questions": 1,
    "rank": 51
   },
   {
    "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "secureframe.com",
-   "prev_rank": null,
+   "change": "down2",
+   "domain": "revopscoop.com",
+   "prev_rank": 50,
    "questions": 1,
    "rank": 52
   },
   {
    "avg_best_position": 3.0,
-   "change": "new",
-   "domain": "trimble.com",
-   "prev_rank": null,
+   "change": "up9",
+   "domain": "salesloft.com",
+   "prev_rank": 62,
    "questions": 1,
    "rank": 53
   },
   {
-   "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "crowdstrike.com",
-   "prev_rank": null,
+   "avg_best_position": 3.0,
+   "change": "up10",
+   "domain": "tealium.com",
+   "prev_rank": 64,
    "questions": 1,
    "rank": 54
   },
   {
    "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "hiringthing.com",
-   "prev_rank": null,
+   "change": "up11",
+   "domain": "a-lign.com",
+   "prev_rank": 66,
    "questions": 1,
    "rank": 55
   },
   {
    "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "knowledgeowl.com",
-   "prev_rank": null,
+   "change": "up1",
+   "domain": "manageengine.com",
+   "prev_rank": 57,
    "questions": 1,
    "rank": 56
   },
   {
    "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "manageengine.com",
-   "prev_rank": null,
+   "change": "up2",
+   "domain": "paddle.com",
+   "prev_rank": 59,
    "questions": 1,
    "rank": 57
   },
   {
    "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "okta.com",
-   "prev_rank": null,
+   "change": "down19",
+   "domain": "quickbooks.intuit.com",
+   "prev_rank": 39,
    "questions": 1,
    "rank": 58
   },
   {
    "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "paddle.com",
-   "prev_rank": null,
+   "change": "up2",
+   "domain": "rival-hr.com",
+   "prev_rank": 61,
    "questions": 1,
    "rank": 59
   },
   {
    "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "revenera.com",
-   "prev_rank": null,
+   "change": "up57",
+   "domain": "saastr.com",
+   "prev_rank": 117,
    "questions": 1,
    "rank": 60
   },
   {
    "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "rival-hr.com",
-   "prev_rank": null,
+   "change": "up20",
+   "domain": "tasksboard.com",
+   "prev_rank": 81,
    "questions": 1,
    "rank": 61
   },
   {
    "avg_best_position": 4.0,
    "change": "new",
-   "domain": "salesloft.com",
+   "domain": "xecutethevision.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 62
   },
   {
-   "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "tax.thomsonreuters.com",
-   "prev_rank": null,
+   "avg_best_position": 5.0,
+   "change": "down18",
+   "domain": "adp.com",
+   "prev_rank": 45,
    "questions": 1,
    "rank": 63
   },
   {
-   "avg_best_position": 4.0,
-   "change": "new",
-   "domain": "tealium.com",
-   "prev_rank": null,
+   "avg_best_position": 5.0,
+   "change": "up3",
+   "domain": "career.uml.edu",
+   "prev_rank": 67,
    "questions": 1,
    "rank": 64
   },
   {
-   "avg_best_position": 4.0,
+   "avg_best_position": 5.0,
    "change": "new",
-   "domain": "xero.com",
+   "domain": "excelsior.edu",
    "prev_rank": null,
    "questions": 1,
    "rank": 65
   },
   {
    "avg_best_position": 5.0,
-   "change": "new",
-   "domain": "a-lign.com",
-   "prev_rank": null,
+   "change": "down36",
+   "domain": "g2.com",
+   "prev_rank": 30,
    "questions": 1,
    "rank": 66
   },
   {
    "avg_best_position": 5.0,
-   "change": "new",
-   "domain": "career.uml.edu",
-   "prev_rank": null,
+   "change": "up3",
+   "domain": "medium.com",
+   "prev_rank": 70,
    "questions": 1,
    "rank": 67
   },
   {
    "avg_best_position": 5.0,
    "change": "new",
-   "domain": "egain.com",
+   "domain": "public.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 68
   },
   {
    "avg_best_position": 5.0,
-   "change": "new",
-   "domain": "fullstory.com",
-   "prev_rank": null,
+   "change": "up31",
+   "domain": "rudderstack.com",
+   "prev_rank": 100,
    "questions": 1,
    "rank": 69
   },
   {
    "avg_best_position": 5.0,
-   "change": "new",
-   "domain": "medium.com",
-   "prev_rank": null,
+   "change": "down7",
+   "domain": "tax.thomsonreuters.com",
+   "prev_rank": 63,
    "questions": 1,
    "rank": 70
   },
   {
    "avg_best_position": 5.0,
-   "change": "new",
-   "domain": "nooks.ai",
-   "prev_rank": null,
+   "change": "up5",
+   "domain": "waveapps.com",
+   "prev_rank": 76,
    "questions": 1,
    "rank": 71
   },
   {
-   "avg_best_position": 5.0,
-   "change": "new",
-   "domain": "projectinsight.com",
-   "prev_rank": null,
+   "avg_best_position": 6.0,
+   "change": "up5",
+   "domain": "2n.pl",
+   "prev_rank": 77,
    "questions": 1,
    "rank": 72
   },
   {
-   "avg_best_position": 5.0,
-   "change": "new",
-   "domain": "sas.com",
-   "prev_rank": null,
+   "avg_best_position": 6.0,
+   "change": "up5",
+   "domain": "azure.microsoft.com",
+   "prev_rank": 78,
    "questions": 1,
    "rank": 73
   },
   {
-   "avg_best_position": 5.0,
+   "avg_best_position": 6.0,
    "change": "new",
-   "domain": "staysafeonline.org",
+   "domain": "cotera.co",
    "prev_rank": null,
    "questions": 1,
    "rank": 74
   },
   {
-   "avg_best_position": 5.0,
-   "change": "new",
-   "domain": "vexcosolutions.com",
-   "prev_rank": null,
+   "avg_best_position": 6.0,
+   "change": "up37",
+   "domain": "heap.io",
+   "prev_rank": 112,
    "questions": 1,
    "rank": 75
   },
   {
-   "avg_best_position": 5.0,
-   "change": "new",
-   "domain": "waveapps.com",
-   "prev_rank": null,
+   "avg_best_position": 6.0,
+   "change": "up32",
+   "domain": "hightouch.com",
+   "prev_rank": 108,
    "questions": 1,
    "rank": 76
   },
   {
    "avg_best_position": 6.0,
-   "change": "new",
-   "domain": "2n.pl",
-   "prev_rank": null,
+   "change": "down40",
+   "domain": "knowledgebase.com",
+   "prev_rank": 37,
    "questions": 1,
    "rank": 77
   },
   {
    "avg_best_position": 6.0,
    "change": "new",
-   "domain": "azure.microsoft.com",
+   "domain": "nutshell.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 78
   },
   {
    "avg_best_position": 6.0,
-   "change": "new",
-   "domain": "shrm.org",
-   "prev_rank": null,
+   "change": "up11",
+   "domain": "optro.ai",
+   "prev_rank": 90,
    "questions": 1,
    "rank": 79
   },
   {
    "avg_best_position": 6.0,
-   "change": "new",
-   "domain": "sysaid.com",
-   "prev_rank": null,
+   "change": "down1",
+   "domain": "shrm.org",
+   "prev_rank": 79,
    "questions": 1,
    "rank": 80
   },
   {
-   "avg_best_position": 6.0,
-   "change": "new",
-   "domain": "tasksboard.com",
-   "prev_rank": null,
+   "avg_best_position": 7.0,
+   "change": "up2",
+   "domain": "business.adobe.com",
+   "prev_rank": 83,
    "questions": 1,
    "rank": 81
   },
   {
-   "avg_best_position": 6.0,
-   "change": "new",
-   "domain": "thesmallbusinessexpo.com",
-   "prev_rank": null,
+   "avg_best_position": 7.0,
+   "change": "up2",
+   "domain": "careers.tufts.edu",
+   "prev_rank": 84,
    "questions": 1,
    "rank": 82
   },
   {
    "avg_best_position": 7.0,
-   "change": "new",
-   "domain": "business.adobe.com",
-   "prev_rank": null,
+   "change": "up5",
+   "domain": "frickecpa.com",
+   "prev_rank": 88,
    "questions": 1,
    "rank": 83
   },
   {
    "avg_best_position": 7.0,
-   "change": "new",
-   "domain": "careers.tufts.edu",
-   "prev_rank": null,
+   "change": "down15",
+   "domain": "fullstory.com",
+   "prev_rank": 69,
    "questions": 1,
    "rank": 84
   },
   {
    "avg_best_position": 7.0,
-   "change": "new",
-   "domain": "chargebee.com",
-   "prev_rank": null,
+   "change": "up6",
+   "domain": "payproglobal.com",
+   "prev_rank": 91,
    "questions": 1,
    "rank": 85
   },
   {
    "avg_best_position": 7.0,
-   "change": "new",
-   "domain": "ciotech.us",
-   "prev_rank": null,
+   "change": "down34",
+   "domain": "secureframe.com",
+   "prev_rank": 52,
    "questions": 1,
    "rank": 86
   },
   {
    "avg_best_position": 7.0,
-   "change": "new",
-   "domain": "efficient.app",
-   "prev_rank": null,
+   "change": "up6",
+   "domain": "tableau.com",
+   "prev_rank": 93,
    "questions": 1,
    "rank": 87
   },
   {
    "avg_best_position": 7.0,
-   "change": "new",
-   "domain": "frickecpa.com",
-   "prev_rank": null,
+   "change": "up6",
+   "domain": "techrepublic.com",
+   "prev_rank": 94,
    "questions": 1,
    "rank": 88
   },
   {
-   "avg_best_position": 7.0,
-   "change": "new",
-   "domain": "glassbox.com",
-   "prev_rank": null,
+   "avg_best_position": 8.0,
+   "change": "up6",
+   "domain": "betterproposals.io",
+   "prev_rank": 95,
    "questions": 1,
    "rank": 89
   },
   {
-   "avg_best_position": 7.0,
-   "change": "new",
-   "domain": "optro.ai",
-   "prev_rank": null,
+   "avg_best_position": 8.0,
+   "change": "down3",
+   "domain": "efficient.app",
+   "prev_rank": 87,
    "questions": 1,
    "rank": 90
   },
   {
-   "avg_best_position": 7.0,
-   "change": "new",
-   "domain": "payproglobal.com",
-   "prev_rank": null,
+   "avg_best_position": 8.0,
+   "change": "down2",
+   "domain": "glassbox.com",
+   "prev_rank": 89,
    "questions": 1,
    "rank": 91
   },
   {
-   "avg_best_position": 7.0,
-   "change": "new",
-   "domain": "resources.workable.com",
-   "prev_rank": null,
+   "avg_best_position": 8.0,
+   "change": "up34",
+   "domain": "thedigitalprojectmanager.com",
+   "prev_rank": 126,
    "questions": 1,
    "rank": 92
   },
   {
-   "avg_best_position": 7.0,
-   "change": "new",
-   "domain": "tableau.com",
-   "prev_rank": null,
+   "avg_best_position": 8.0,
+   "change": "up9",
+   "domain": "workday.com",
+   "prev_rank": 102,
    "questions": 1,
    "rank": 93
   },
   {
-   "avg_best_position": 7.0,
-   "change": "new",
-   "domain": "techrepublic.com",
-   "prev_rank": null,
+   "avg_best_position": 9.0,
+   "change": "up9",
+   "domain": "ardncloudsolutions.com",
+   "prev_rank": 103,
    "questions": 1,
    "rank": 94
   },
   {
-   "avg_best_position": 8.0,
-   "change": "new",
-   "domain": "betterproposals.io",
-   "prev_rank": null,
+   "avg_best_position": 9.0,
+   "change": "down66",
+   "domain": "facebook.com",
+   "prev_rank": 29,
    "questions": 1,
    "rank": 95
   },
   {
-   "avg_best_position": 8.0,
+   "avg_best_position": 9.0,
    "change": "new",
-   "domain": "community.managetrix.com",
+   "domain": "flock.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 96
   },
   {
-   "avg_best_position": 8.0,
-   "change": "new",
-   "domain": "digitalmarketinginstitute.com",
-   "prev_rank": null,
+   "avg_best_position": 9.0,
+   "change": "up12",
+   "domain": "onramp.ai",
+   "prev_rank": 109,
    "questions": 1,
    "rank": 97
   },
   {
-   "avg_best_position": 8.0,
-   "change": "new",
-   "domain": "drata.com",
-   "prev_rank": null,
+   "avg_best_position": 9.0,
+   "change": "up12",
+   "domain": "phoenix.edu",
+   "prev_rank": 110,
    "questions": 1,
    "rank": 98
   },
   {
-   "avg_best_position": 8.0,
-   "change": "new",
-   "domain": "nytimes.com",
-   "prev_rank": null,
+   "avg_best_position": 9.0,
+   "change": "down24",
+   "domain": "vexcosolutions.com",
+   "prev_rank": 75,
    "questions": 1,
    "rank": 99
   },
   {
-   "avg_best_position": 8.0,
-   "change": "new",
-   "domain": "rudderstack.com",
-   "prev_rank": null,
+   "avg_best_position": 10.0,
+   "change": "up6",
+   "domain": "crmswitch.com",
+   "prev_rank": 106,
    "questions": 1,
    "rank": 100
   },
   {
-   "avg_best_position": 8.0,
-   "change": "new",
-   "domain": "solarwinds.com",
-   "prev_rank": null,
+   "avg_best_position": 10.0,
+   "change": "up6",
+   "domain": "datadoghq.com",
+   "prev_rank": 107,
    "questions": 1,
    "rank": 101
   },
   {
-   "avg_best_position": 8.0,
-   "change": "new",
-   "domain": "workday.com",
-   "prev_rank": null,
+   "avg_best_position": 10.0,
+   "change": "up9",
+   "domain": "gainsight.com",
+   "prev_rank": 111,
    "questions": 1,
    "rank": 102
   },
   {
-   "avg_best_position": 9.0,
+   "avg_best_position": 10.0,
    "change": "new",
-   "domain": "ardncloudsolutions.com",
+   "domain": "theproductivityzone.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 103
   },
   {
-   "avg_best_position": 9.0,
-   "change": "new",
-   "domain": "checkpoint.com",
-   "prev_rank": null,
+   "avg_best_position": 11.0,
+   "change": "up12",
+   "domain": "pendo.io",
+   "prev_rank": 116,
    "questions": 1,
    "rank": 104
   },
   {
-   "avg_best_position": 9.0,
+   "avg_best_position": 11.0,
    "change": "new",
-   "domain": "compono.com",
+   "domain": "taskrhino.ca",
    "prev_rank": null,
    "questions": 1,
    "rank": 105
   },
   {
-   "avg_best_position": 9.0,
-   "change": "new",
-   "domain": "crmswitch.com",
-   "prev_rank": null,
+   "avg_best_position": 13.0,
+   "change": "up17",
+   "domain": "hostinger.com",
+   "prev_rank": 123,
    "questions": 1,
    "rank": 106
   },
   {
-   "avg_best_position": 9.0,
-   "change": "new",
-   "domain": "datadoghq.com",
-   "prev_rank": null,
+   "avg_best_position": 13.0,
+   "change": "up15",
+   "domain": "uk.adp.com",
+   "prev_rank": 122,
    "questions": 1,
    "rank": 107
   },
   {
-   "avg_best_position": 9.0,
-   "change": "new",
-   "domain": "hightouch.com",
-   "prev_rank": null,
+   "avg_best_position": 17.0,
+   "change": "up19",
+   "domain": "payrollgrade.com",
+   "prev_rank": 127,
    "questions": 1,
    "rank": 108
   },
   {
-   "avg_best_position": 9.0,
-   "change": "new",
-   "domain": "onramp.ai",
-   "prev_rank": null,
+   "avg_best_position": 17.0,
+   "change": "up20",
+   "domain": "peoplemanagingpeople.com",
+   "prev_rank": 129,
    "questions": 1,
    "rank": 109
   },
   {
-   "avg_best_position": 9.0,
-   "change": "new",
-   "domain": "phoenix.edu",
-   "prev_rank": null,
+   "avg_best_position": 19.0,
+   "change": "up24",
+   "domain": "isolvedhcm.com",
+   "prev_rank": 134,
    "questions": 1,
    "rank": 110
   },
   {
-   "avg_best_position": 10.0,
-   "change": "new",
-   "domain": "gainsight.com",
-   "prev_rank": null,
+   "avg_best_position": 19.0,
+   "change": "up26",
+   "domain": "moveworks.com",
+   "prev_rank": 137,
    "questions": 1,
    "rank": 111
   },
   {
-   "avg_best_position": 10.0,
-   "change": "new",
-   "domain": "heap.io",
-   "prev_rank": null,
+   "avg_best_position": 20.0,
+   "change": "up18",
+   "domain": "justworks.com",
+   "prev_rank": 130,
    "questions": 1,
    "rank": 112
   },
   {
-   "avg_best_position": 10.0,
-   "change": "new",
-   "domain": "snowflake.com",
-   "prev_rank": null,
+   "avg_best_position": 21.0,
+   "change": "up23",
+   "domain": "netchex.com",
+   "prev_rank": 136,
    "questions": 1,
    "rank": 113
   },
   {
-   "avg_best_position": 10.0,
-   "change": "new",
-   "domain": "sophos.com",
-   "prev_rank": null,
+   "avg_best_position": 23.0,
+   "change": "up19",
+   "domain": "instagram.com",
+   "prev_rank": 133,
    "questions": 1,
    "rank": 114
   },
   {
-   "avg_best_position": 11.0,
-   "change": "new",
-   "domain": "auth0.com",
-   "prev_rank": null,
+   "avg_best_position": 23.0,
+   "change": "up4",
+   "domain": "opexengine.com",
+   "prev_rank": 119,
    "questions": 1,
    "rank": 115
   },
   {
-   "avg_best_position": 11.0,
-   "change": "new",
-   "domain": "pendo.io",
-   "prev_rank": null,
+   "avg_best_position": 26.0,
+   "change": "up19",
+   "domain": "oysterhr.com",
+   "prev_rank": 135,
    "questions": 1,
    "rank": 116
   },
   {
-   "avg_best_position": 11.0,
+   "avg_best_position": 32.0,
    "change": "new",
-   "domain": "saastr.com",
+   "domain": "kissflow.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 117
   },
   {
-   "avg_best_position": 12.0,
+   "avg_best_position": 33.0,
    "change": "new",
-   "domain": "lumos.com",
+   "domain": "customergauge.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 118
   },
   {
-   "avg_best_position": 12.0,
-   "change": "new",
-   "domain": "opexengine.com",
-   "prev_rank": null,
+   "avg_best_position": 35.0,
+   "change": "down59",
+   "domain": "revenera.com",
+   "prev_rank": 60,
    "questions": 1,
    "rank": 119
   },
   {
-   "avg_best_position": 13.0,
+   "avg_best_position": 38.0,
    "change": "new",
-   "domain": "brynq.com",
+   "domain": "productfruits.com",
    "prev_rank": null,
    "questions": 1,
    "rank": 120
-  },
-  {
-   "avg_best_position": 13.0,
-   "change": "new",
-   "domain": "customerscore.io",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 121
-  },
-  {
-   "avg_best_position": 13.0,
-   "change": "new",
-   "domain": "uk.adp.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 122
-  },
-  {
-   "avg_best_position": 14.0,
-   "change": "new",
-   "domain": "hostinger.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 123
-  },
-  {
-   "avg_best_position": 14.0,
-   "change": "new",
-   "domain": "ukg.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 124
-  },
-  {
-   "avg_best_position": 16.0,
-   "change": "new",
-   "domain": "hexnode.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 125
-  },
-  {
-   "avg_best_position": 16.0,
-   "change": "new",
-   "domain": "thedigitalprojectmanager.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 126
-  },
-  {
-   "avg_best_position": 17.0,
-   "change": "new",
-   "domain": "payrollgrade.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 127
-  },
-  {
-   "avg_best_position": 18.0,
-   "change": "new",
-   "domain": "advancedbusinesssolutions.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 128
-  },
-  {
-   "avg_best_position": 18.0,
-   "change": "new",
-   "domain": "peoplemanagingpeople.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 129
-  },
-  {
-   "avg_best_position": 19.0,
-   "change": "new",
-   "domain": "justworks.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 130
-  },
-  {
-   "avg_best_position": 21.0,
-   "change": "new",
-   "domain": "layer3labs.io",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 131
-  },
-  {
-   "avg_best_position": 22.0,
-   "change": "new",
-   "domain": "tomshardware.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 132
-  },
-  {
-   "avg_best_position": 23.0,
-   "change": "new",
-   "domain": "instagram.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 133
-  },
-  {
-   "avg_best_position": 24.0,
-   "change": "new",
-   "domain": "isolvedhcm.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 134
-  },
-  {
-   "avg_best_position": 25.0,
-   "change": "new",
-   "domain": "oysterhr.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 135
-  },
-  {
-   "avg_best_position": 26.0,
-   "change": "new",
-   "domain": "netchex.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 136
-  },
-  {
-   "avg_best_position": 30.0,
-   "change": "new",
-   "domain": "moveworks.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 137
-  },
-  {
-   "avg_best_position": 31.0,
-   "change": "new",
-   "domain": "infor.com",
-   "prev_rank": null,
-   "questions": 1,
-   "rank": 138
   }
  ],
  "stats": {
-  "avg_cites": 11.87,
+  "avg_cites": 10.27,
   "covered": 30,
-  "domains": 138,
+  "domains": 120,
   "tracked": 30
  },
- "week": "2026-11-29"
+ "week": "2026-11-30"
 }
